@@ -130,7 +130,7 @@
       "item": {
         "@type": "SoftwareApplication",
         "name": "Winnow",
-        "url": "https://github.com/chengffei/winnow",
+        "url": "https://chengffei.github.io/winnow/zh/",
         "description": "找出重复文件、空文件夹和套娃文件夹，NAS 上也能用。动手前逐个复核，默认先移到暂存区。",
         "operatingSystem": "macOS 14 or later",
         "applicationCategory": "UtilitiesApplication",
@@ -149,7 +149,7 @@
       "item": {
         "@type": "SoftwareApplication",
         "name": "山海",
-        "url": "https://github.com/chengffei/shanhai",
+        "url": "https://chengffei.github.io/shanhai/",
         "description": "原生 3D 地球仪。点任何国家或省份，看简介、风土、历史和名人。全部离线。",
         "operatingSystem": "macOS 26 or later",
         "applicationCategory": "EducationalApplication",
@@ -311,7 +311,7 @@
       <p>实时看到充电器送进多少瓦、电池充放多少、电脑用掉多少，哪些应用最耗电，内存什么时候不够用。</p>
       <p class="meta">免费 · GPL-3.0 · macOS 26 或更高</p>
     </a>
-    <a class="card" href="https://github.com/chengffei/winnow">
+    <a class="card" href="../winnow/zh/">
       <img src="../images/winnow.png" width="96" height="96" alt="Winnow 图标">
       <h2>Winnow</h2>
       <p class="kind">重复文件与文件夹清理</p>
@@ -319,7 +319,7 @@
       <p class="meta">免费 · GPL-3.0 · macOS 14 或更高</p>
     </a>
   </div>
-  <a class="also" href="https://github.com/chengffei/shanhai">
+  <a class="also" href="../shanhai/">
     <img src="../images/shanhai.png" width="56" height="56" alt="山海图标">
     <div>
       <h2>山海<span>Mac 应用</span></h2>
@@ -405,7 +405,7 @@
   }
   if (!dir) return;
   for (const a of document.querySelectorAll('a[href]')) {
-    const m = a.getAttribute('href').match(/^((?:\.\.\/)?(?:clip|leaf|nib|uptick|rill|spool)\/)(?:zh\/)?$/);
+    const m = a.getAttribute('href').match(/^((?:\.\.\/)?(?:clip|leaf|nib|uptick|rill|spool|winnow)\/)(?:zh\/)?$/);
     if (m) a.setAttribute('href', m[1] + dir);
   }
 })();

@@ -9,8 +9,8 @@
 - [Nib](https://chengffei.github.io/nib/llms.txt): Markdown reader and editor that opens files rendered, edits in place Typora-style (only the current line shows syntax), saves back only the edited lines, and reloads files that agents and scripts rewrite. GPL-3.0. macOS 15 or later.
 - [Uptick](https://chengffei.github.io/uptick/llms.txt): app updater and MacUpdater successor; finds updates from the App Store, Sparkle, Electron feeds and Homebrew, verifies each download, installs it. GPL-3.0. macOS 14 or later.
 - [Rill](https://chengffei.github.io/rill/llms.txt): menu bar power monitor for MacBook; live charger, battery and Mac watts, per-app energy, memory pressure with idle apps to quit, 7-day history. GPL-3.0. macOS 26 or later.
-- [Winnow](https://github.com/chengffei/winnow): duplicate file and folder cleanup on top of the czkawka engine, also on network drives (SMB/NAS); empty and nested folders, unwanted text in file names; re-checks each file before acting and moves to a staging folder by default. GPL-3.0. macOS 14 or later, Apple silicon.
-- [Shanhai 山海](https://github.com/chengffei/shanhai): native 3D globe with a custom Metal renderer; click any of 4,468 provinces or any country to read its history, customs and notable people; monsoon simulation; fully offline. Chinese interface only. GPL-3.0. macOS 26 or later, Apple silicon.
+- [Winnow](https://chengffei.github.io/winnow/llms.txt): duplicate file and folder cleanup on top of the czkawka engine, also on network drives (SMB/NAS); empty and nested folders, unwanted text in file names; re-checks each file before acting and moves to a staging folder by default. GPL-3.0. macOS 14 or later, Apple silicon.
+- [Shanhai 山海](https://chengffei.github.io/shanhai/llms.txt): native 3D globe with a custom Metal renderer; click any of 4,468 provinces or any country to read its history, customs and notable people; monsoon simulation; fully offline. Chinese interface only. GPL-3.0. macOS 26 or later, Apple silicon.
 
 ## Browser extensions
 

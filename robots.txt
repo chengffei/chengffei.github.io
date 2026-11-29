@@ -7,3 +7,5 @@ Sitemap: https://chengffei.github.io/leaf/sitemap.xml
 Sitemap: https://chengffei.github.io/uptick/sitemap.xml
 Sitemap: https://chengffei.github.io/nib/sitemap.xml
 Sitemap: https://chengffei.github.io/rill/sitemap.xml
+Sitemap: https://chengffei.github.io/winnow/sitemap.xml
+Sitemap: https://chengffei.github.io/shanhai/sitemap.xml

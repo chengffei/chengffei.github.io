@@ -130,7 +130,7 @@
       "item": {
         "@type": "SoftwareApplication",
         "name": "Winnow",
-        "url": "https://github.com/chengffei/winnow",
+        "url": "https://chengffei.github.io/winnow/",
         "description": "Finds duplicates, empty and nested folders, even on a NAS. Re-checks every file before it moves anything.",
         "operatingSystem": "macOS 14 or later",
         "applicationCategory": "UtilitiesApplication",
@@ -149,7 +149,7 @@
       "item": {
         "@type": "SoftwareApplication",
         "name": "Shanhai",
-        "url": "https://github.com/chengffei/shanhai",
+        "url": "https://chengffei.github.io/shanhai/en/",
         "description": "A native 3D globe. Click any country or province to read its history, customs and people. Fully offline, Chinese interface.",
         "operatingSystem": "macOS 26 or later",
         "applicationCategory": "EducationalApplication",
@@ -311,7 +311,7 @@
       <p>See live watts from the charger, into the battery and used by the Mac, which apps use the most energy, and when memory runs short.</p>
       <p class="meta">Free · GPL-3.0 · macOS 26 or later</p>
     </a>
-    <a class="card" href="https://github.com/chengffei/winnow">
+    <a class="card" href="winnow/">
       <img src="images/winnow.png" width="96" height="96" alt="Winnow app icon">
       <h2>Winnow</h2>
       <p class="kind">Duplicate files and folder cleanup</p>
@@ -319,7 +319,7 @@
       <p class="meta">Free · GPL-3.0 · macOS 14 or later</p>
     </a>
   </div>
-  <a class="also" href="https://github.com/chengffei/shanhai">
+  <a class="also" href="shanhai/en/">
     <img src="images/shanhai.png" width="56" height="56" alt="Shanhai icon">
     <div>
       <h2>Shanhai<span>Mac app, Chinese only</span></h2>
@@ -405,7 +405,7 @@
   }
   if (!dir) return;
   for (const a of document.querySelectorAll('a[href]')) {
-    const m = a.getAttribute('href').match(/^((?:\.\.\/)?(?:clip|leaf|nib|uptick|rill|spool)\/)(?:zh\/)?$/);
+    const m = a.getAttribute('href').match(/^((?:\.\.\/)?(?:clip|leaf|nib|uptick|rill|spool|winnow)\/)(?:zh\/)?$/);
     if (m) a.setAttribute('href', m[1] + dir);
   }
 })();
