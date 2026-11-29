@@ -389,5 +389,24 @@
   tick();
 })();
 </script>
+<script>
+// The app sites come in eight languages; this page only in English and Chinese.
+// Point the app links at the visitor's language when it is one of the other six.
+(() => {
+  const dirs = { ja: 'ja/', ko: 'ko/', fr: 'fr/', de: 'de/', es: 'es/' };
+  let dir = '';
+  for (const l of navigator.languages || [navigator.language]) {
+    const s = (l || '').toLowerCase();
+    if (s.startsWith('zh')) { if (/hant|-tw|-hk|-mo/.test(s)) dir = 'zh-hant/'; break; }
+    if (s.startsWith('en')) break;
+    if (dirs[s.slice(0, 2)]) { dir = dirs[s.slice(0, 2)]; break; }
+  }
+  if (!dir) return;
+  for (const a of document.querySelectorAll('a[href]')) {
+    const m = a.getAttribute('href').match(/^((?:\.\.\/)?(?:clip|leaf|nib|uptick|rill|spool)\/)(?:zh\/)?$/);
+    if (m) a.setAttribute('href', m[1] + dir);
+  }
+})();
+</script>
 </body>
 </html>
