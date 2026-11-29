@@ -7,4 +7,6 @@ Home page for Felix's free, open-source Mac apps and browser extensions: https:/
 - Chrome extensions: [Spool](https://chengffei.github.io/spool/) (site in this repo), [Lodestone](https://github.com/chengffei/chrome-extensions/tree/main/lodestone)
 - Other: [kindle-kit](https://github.com/chengffei/kindle-kit)
 
+The Spool site (`spool/`) is hand-written in English and Simplified Chinese; `python3 scripts/spool_build.py` generates the other six languages from `scripts/spool-i18n/`.
+
 Also serves `robots.txt`, the root sitemap, `llms.txt` and `404.html`. App sites live in each app's own repo and are listed in `robots.txt`.

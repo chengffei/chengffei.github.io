@@ -8,6 +8,12 @@
 <link rel="canonical" href="https://chengffei.github.io/spool/">
 <link rel="alternate" hreflang="en" href="https://chengffei.github.io/spool/">
 <link rel="alternate" hreflang="zh-Hans" href="https://chengffei.github.io/spool/zh/">
+<link rel="alternate" hreflang="zh-Hant" href="https://chengffei.github.io/spool/zh-hant/">
+<link rel="alternate" hreflang="ja" href="https://chengffei.github.io/spool/ja/">
+<link rel="alternate" hreflang="ko" href="https://chengffei.github.io/spool/ko/">
+<link rel="alternate" hreflang="fr" href="https://chengffei.github.io/spool/fr/">
+<link rel="alternate" hreflang="de" href="https://chengffei.github.io/spool/de/">
+<link rel="alternate" hreflang="es" href="https://chengffei.github.io/spool/es/">
 <link rel="alternate" hreflang="x-default" href="https://chengffei.github.io/spool/">
 <link rel="alternate" type="text/plain" title="llms.txt" href="https://chengffei.github.io/spool/llms.txt">
 <meta name="theme-color" content="#f5f5f7">
@@ -22,6 +28,12 @@
 <meta property="og:image:alt" content="Spool icon with the tagline Find the video. Save the file.">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Spool — Free Chrome Video Downloader for HLS, DASH and MP4">
 <meta name="twitter:description" content="Find the video. Save the file. MP4, HLS and DASH merged into one MP4 in your browser. Free, open source, no tracking.">
@@ -206,6 +218,13 @@
     padding: 4px 12px; cursor: pointer;
   }
   .lang-toggle:hover { color: var(--ink); border-color: rgba(0,0,0,.18); }
+  .langs { position: relative; }
+  .langs summary { list-style: none; cursor: pointer; }
+  .langs summary::-webkit-details-marker { display: none; }
+  .langs summary::after { content: " ▾"; font-size: 11px; }
+  .langs-menu { position: absolute; right: 0; top: calc(100% + 8px); z-index: 20; min-width: 140px; display: flex; flex-direction: column; padding: 6px; background: #fff; border: 1px solid rgba(0,0,0,.08); border-radius: 12px; box-shadow: 0 10px 32px rgba(0,0,0,.12); }
+  .langs-menu a { display: block; padding: 7px 12px; border-radius: 8px; font-size: 14px; white-space: nowrap; color: #1d1d1f !important; text-decoration: none; }
+  .langs-menu a:hover { background: #f5f5f7; }
 
   .hero { text-align: center; padding: 88px 24px 56px; }
   .hero .icon { width: 128px; height: 128px; margin: 0 auto 28px; }
@@ -324,7 +343,7 @@
       <a class="hide-sm" href="#install">Install</a>
       <a class="hide-sm" href="#faq">FAQ</a>
       <a href="https://github.com/chengffei/chrome-extensions/tree/main/spool">GitHub</a>
-      <a class="lang-toggle" href="zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+      <details class="langs"><summary class="lang-toggle" aria-label="Language">English</summary><div class="langs-menu"><a href="zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="ja/" hreflang="ja" lang="ja">日本語</a><a href="ko/" hreflang="ko" lang="ko">한국어</a><a href="fr/" hreflang="fr" lang="fr">Français</a><a href="de/" hreflang="de" lang="de">Deutsch</a><a href="es/" hreflang="es" lang="es">Español</a></div></details>
     </div>
   </div>
 </nav>

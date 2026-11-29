@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spool — HLS・DASH・MP4 対応の無料 Chrome 動画保存拡張機能</title>
+<meta name="description" content="Web ページの動画を見つけてファイルに保存する、無料でオープンソースの Chrome 拡張機能。MP4、HLS（m3u8）、DASH、bilibili の最高画質に対応。トラッキングなし。">
+<link rel="canonical" href="https://chengffei.github.io/spool/ja/">
+<link rel="alternate" hreflang="en" href="https://chengffei.github.io/spool/">
+<link rel="alternate" hreflang="zh-Hans" href="https://chengffei.github.io/spool/zh/">
+<link rel="alternate" hreflang="zh-Hant" href="https://chengffei.github.io/spool/zh-hant/">
+<link rel="alternate" hreflang="ja" href="https://chengffei.github.io/spool/ja/">
+<link rel="alternate" hreflang="ko" href="https://chengffei.github.io/spool/ko/">
+<link rel="alternate" hreflang="fr" href="https://chengffei.github.io/spool/fr/">
+<link rel="alternate" hreflang="de" href="https://chengffei.github.io/spool/de/">
+<link rel="alternate" hreflang="es" href="https://chengffei.github.io/spool/es/">
+<link rel="alternate" hreflang="x-default" href="https://chengffei.github.io/spool/">
+<link rel="alternate" type="text/plain" title="llms.txt" href="https://chengffei.github.io/spool/llms.txt">
+<meta name="theme-color" content="#f5f5f7">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spool">
+<meta property="og:url" content="https://chengffei.github.io/spool/ja/">
+<meta property="og:title" content="Spool — HLS・DASH・MP4 対応の無料 Chrome 動画保存拡張機能">
+<meta property="og:description" content="動画を見つけて、ファイルに保存。MP4、HLS、DASH をブラウザ内で 1 つの MP4 に結合します。無料、オープンソース、トラッキングなし。">
+<meta property="og:image" content="https://chengffei.github.io/spool/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Spool のアイコンとキャッチコピー「動画を見つけて、ファイルに保存。」">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Spool — HLS・DASH・MP4 対応の無料 Chrome 動画保存拡張機能">
+<meta name="twitter:description" content="動画を見つけて、ファイルに保存。MP4、HLS、DASH をブラウザ内で 1 つの MP4 に結合します。無料、オープンソース、トラッキングなし。">
+<meta name="twitter:image" content="https://chengffei.github.io/spool/images/og.png">
+<link rel="icon" type="image/png" sizes="64x64" href="../images/favicon.png">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Spool",
+  "alternateName": "Spool 卷轴",
+  "description": "Web ページの動画を見つけてファイルに保存する、無料でオープンソースの Chrome 拡張機能。MP4、HLS（m3u8）、DASH、bilibili の最高画質に対応。トラッキングなし。",
+  "applicationCategory": "BrowserApplication",
+  "applicationSubCategory": "Video downloader",
+  "operatingSystem": "Chrome, Edge (Chromium 116 or later)",
+  "softwareVersion": "0.2.1",
+  "dateModified": "2026-11-01",
+  "downloadUrl": "https://github.com/chengffei/chrome-extensions/archive/refs/heads/main.zip",
+  "installUrl": "https://chengffei.github.io/spool/ja/#install",
+  "inLanguage": "ja",
+  "url": "https://chengffei.github.io/spool/ja/",
+  "screenshot": "https://chengffei.github.io/spool/images/popup.png",
+  "image": "https://chengffei.github.io/spool/images/icon.png",
+  "license": "https://opensource.org/licenses/MIT",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "featureList": [
+    "動画ファイル：MP4、WebM、MOV、MKV、FLV、MP3、M4A を配信されたまま保存します。",
+    "HLS ストリーム：プレイリストのすべての画質に対応。TS・fMP4 セグメント、別トラックの音声、AES-128 もサポート。",
+    "DASH ストリーム：番号またはタイムライン形式の SegmentTemplate、SegmentList、単一ファイルに対応。",
+    "bilibili を最高画質で：ログイン中のアカウントで再生できるすべての画質。大会員なら 4K・8K まで。",
+    "長さを問わない：ダウンロードしながらディスクに書き込むので、2 時間の映画でも短いクリップと同じメモリで済みます。",
+    "ブラウザの外に出さない：サーバーなし、アカウントなし、アクセス解析なし。通信するのは動画のサイトだけです。"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Felix",
+    "url": "https://chengffei.github.io/"
+  },
+  "codeRepository": "https://github.com/chengffei/chrome-extensions/tree/main/spool"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Chrome で HLS（m3u8）動画をダウンロードするには？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Spool をインストールして動画を再生し、Spool のアイコンをクリックします。ストリームが画質とともに表示されるので、1 つ選んで「ダウンロード」をクリックします。Spool はセグメントを取得し、必要に応じて AES-128 を復号して 1 つの MP4 に保存します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Spool は無料ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。Spool は MIT ライセンスの無料オープンソースで、広告もアカウントも有料プランもありません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Spool は YouTube で使えますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。Chrome ウェブストアは YouTube のダウンローダーを認めていないため、Spool は YouTube のページとその動画リクエストを無視します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Netflix など DRM で保護された動画はダウンロードできますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。Spool は Widevine、PlayReady、FairPlay の保護を検出し、その動画を保護済みと表示します。暗号鍵やブラウザの DRM 機能には一切触れません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Spool はデータを収集したり、動画をアップロードしたりしますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。Spool にはサーバーがありません。見つかった動画のリストはセッション中だけブラウザ内に保持され、ファイルはそのままダウンロードフォルダに保存されます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "bilibili で最高画質を保存するには？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "bilibili の動画ページでは、Spool はプレーヤーと同じく、あなた自身のログイン状態で bilibili にストリーム一覧を問い合わせます。画質の上限はアカウントで決まり、制限を解除することはありません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "なぜ MP4 で保存されるのですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "HLS と DASH は多数の小さなセグメントとして届きます。Spool は再エンコードせずに 1 つの標準的な MP4 にまとめるので、画質は元のストリームと同じで、どのプレーヤーでも開けます。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Spool で動画をダウンロードする方法",
+  "inLanguage": "ja",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "動画を再生",
+      "text": "ページを開いて動画を再生します。Spool のアイコンに、見つかった動画の数が表示されます。"
+    },
+    {
+      "@type": "HowToStep",
+      "name": "画質を選ぶ",
+      "text": "アイコンをクリックします。HLS、DASH、bilibili はメニューから画質を選びます。"
+    },
+    {
+      "@type": "HowToStep",
+      "name": "ダウンロード",
+      "text": "「ダウンロード」をクリックします。ファイルはページ名でダウンロードフォルダに保存されます。"
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --paper: #f5f5f7;
+    --card: #ffffff;
+    --ink: #1d1d1f;
+    --muted: #6e6e73;
+    --line: rgba(0, 0, 0, .08);
+    --blue: #007aff;
+    --blue-hover: #0062cc;
+    --radius: 18px;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  img { max-width: 100%; height: auto; display: block; }
+
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(245, 245, 247, .82);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid var(--line);
+  }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; color: var(--ink); }
+  .brand:hover { text-decoration: none; }
+  .brand img { width: 28px; height: 28px; border-radius: 7px; }
+  .nav-links { display: flex; align-items: center; gap: 20px; font-size: 15px; }
+  .nav-links a { color: var(--ink); }
+  .lang-toggle {
+    display: inline-block; text-decoration: none;
+    font: inherit; font-size: 13px; color: var(--muted);
+    background: none; border: 1px solid var(--line); border-radius: 999px;
+    padding: 4px 12px; cursor: pointer;
+  }
+  .lang-toggle:hover { color: var(--ink); border-color: rgba(0,0,0,.18); }
+  .langs { position: relative; }
+  .langs summary { list-style: none; cursor: pointer; }
+  .langs summary::-webkit-details-marker { display: none; }
+  .langs summary::after { content: " ▾"; font-size: 11px; }
+  .langs-menu { position: absolute; right: 0; top: calc(100% + 8px); z-index: 20; min-width: 140px; display: flex; flex-direction: column; padding: 6px; background: #fff; border: 1px solid rgba(0,0,0,.08); border-radius: 12px; box-shadow: 0 10px 32px rgba(0,0,0,.12); }
+  .langs-menu a { display: block; padding: 7px 12px; border-radius: 8px; font-size: 14px; white-space: nowrap; color: #1d1d1f !important; text-decoration: none; }
+  .langs-menu a:hover { background: #f5f5f7; }
+
+  .hero { text-align: center; padding: 88px 24px 56px; }
+  .hero .icon { width: 128px; height: 128px; margin: 0 auto 28px; }
+  .narrow { max-width: 760px; }
+  .definition { font-size: 19px; line-height: 1.7; margin: 0; text-align: left; }
+  .eyebrow { margin: 0 0 14px; font-size: 15px; font-weight: 600; letter-spacing: .02em; color: var(--blue); }
+  h1 {
+    font-size: clamp(40px, 7vw, 68px); line-height: 1.08; letter-spacing: -.02em;
+    margin: 0 0 18px; font-weight: 700;
+  }
+  .lead { font-size: clamp(18px, 2.4vw, 22px); color: var(--muted); margin: 0 auto 36px; max-width: 640px; }
+  .actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 13px 26px; border-radius: 999px; font-size: 17px; font-weight: 500;
+  }
+  .btn:hover { text-decoration: none; }
+  .btn-primary { background: var(--blue); color: #fff; }
+  .btn-primary:hover { background: var(--blue-hover); }
+  .btn-secondary { color: var(--ink); border: 1px solid rgba(0,0,0,.15); }
+  .btn-secondary:hover { background: rgba(0,0,0,.03); }
+  .meta { margin-top: 16px; font-size: 14px; color: var(--muted); }
+
+  .shot {
+    margin: 0 auto; max-width: 1000px;
+    border-radius: 14px; overflow: hidden;
+    box-shadow: 0 30px 80px rgba(20, 30, 60, .14), 0 0 0 1px rgba(0,0,0,.06);
+    background: #e8e8ec;
+  }
+  .shot.bare { box-shadow: none; background: transparent; }
+
+  section.wrap { padding-top: 112px; }
+  h2 {
+    font-size: clamp(30px, 4.4vw, 44px); line-height: 1.15; letter-spacing: -.015em;
+    margin: 0 0 14px; text-align: center; font-weight: 700;
+  }
+  .section-lead { text-align: center; color: var(--muted); margin: 0 auto 48px; max-width: 620px; font-size: 19px; }
+
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .card {
+    background: var(--card); border-radius: var(--radius); padding: 28px;
+    box-shadow: 0 1px 2px rgba(20, 30, 60, .05);
+  }
+  .card .glyph { width: 36px; height: 36px; color: var(--blue); margin-bottom: 14px; }
+  .card h3 { margin: 0 0 6px; font-size: 19px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15.5px; }
+
+  .split { display: grid; grid-template-columns: 1fr 1.4fr; gap: 48px; align-items: center; }
+  .split h2, .split .section-lead { text-align: left; margin-left: 0; }
+
+  .steps { counter-reset: step; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .step { background: var(--card); border-radius: var(--radius); padding: 28px; position: relative; }
+  .step::before {
+    counter-increment: step; content: counter(step);
+    display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%;
+    background: var(--blue); color: #fff; font-weight: 600; font-size: 15px; margin-bottom: 14px;
+  }
+  .step h3 { margin: 0 0 6px; font-size: 18px; }
+  .step p { margin: 0; color: var(--muted); font-size: 15.5px; }
+  .note { text-align: center; color: var(--muted); font-size: 14px; margin-top: 22px; }
+  pre {
+    max-width: 640px; margin: 0 auto 28px; padding: 18px 22px; overflow-x: auto;
+    background: var(--card); border-radius: 14px; border: 1px solid var(--line);
+    font: 14px/1.6 "SF Mono", Menlo, monospace; color: var(--ink);
+  }
+
+  table { width: 100%; max-width: 640px; margin: 0 auto; border-collapse: collapse; background: var(--card); border-radius: var(--radius); overflow: hidden; }
+  td { padding: 16px 24px; border-bottom: 1px solid var(--line); font-size: 16px; }
+  tr:last-child td { border-bottom: none; }
+  td:last-child { text-align: right; color: var(--muted); }
+  .table-scroll { overflow-x: auto; }
+  table.compare { max-width: 1000px; }
+  table.compare th { padding: 16px 18px; text-align: left; font-size: 15px; border-bottom: 1px solid var(--line); }
+  table.compare td { padding: 16px 18px; text-align: left; color: var(--ink); font-size: 15px; }
+  table.compare td:first-child { color: var(--muted); }
+  table.compare th:nth-child(2), table.compare td:nth-child(2) { background: rgba(0, 122, 255, .06); font-weight: 600; }
+  kbd {
+    font: 500 14px -apple-system, BlinkMacSystemFont, sans-serif; color: var(--ink);
+    background: var(--paper); border: 1px solid var(--line); border-bottom-width: 2px;
+    border-radius: 6px; padding: 2px 8px; margin-left: 4px;
+  }
+
+  .faq { max-width: 760px; margin: 0 auto; }
+  .faq details { background: var(--card); border-radius: 14px; padding: 18px 24px; margin-bottom: 12px; }
+  .faq summary { cursor: pointer; font-weight: 600; font-size: 17px; list-style: none; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; float: right; color: var(--muted); font-weight: 400; }
+  .faq details[open] summary::after { content: "–"; }
+  .faq p { margin: 10px 0 0; color: var(--muted); font-size: 16px; }
+
+  footer.wrap { padding-top: 96px; padding-bottom: 56px; text-align: center; color: var(--muted); font-size: 14px; }
+  footer p { margin: 6px 0; }
+
+  @media (max-width: 820px) {
+    .grid, .steps { grid-template-columns: 1fr; }
+    .split { grid-template-columns: 1fr; gap: 28px; }
+    .split h2, .split .section-lead { text-align: center; margin-left: auto; }
+    .hero { padding: 56px 24px 40px; }
+    section.wrap { padding-top: 80px; }
+    .nav-links .hide-sm { display: none; }
+    td { padding: 14px 16px; }
+  }
+
+  .shot.popup { max-width: 360px; border-radius: 16px; }
+  code { font: 14px "SF Mono", Menlo, monospace; background: var(--paper); padding: 1px 6px; border-radius: 6px; }
+  .grid.three { grid-template-columns: repeat(3, 1fr); }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#"><img src="../images/favicon.png" width="28" height="28" alt="">Spool</a>
+    <div class="nav-links">
+      <a class="hide-sm" href="#features">機能</a>
+      <a class="hide-sm" href="#install">インストール</a>
+      <a class="hide-sm" href="#faq">よくある質問</a>
+      <a href="https://github.com/chengffei/chrome-extensions/tree/main/spool">GitHub</a>
+      <details class="langs"><summary class="lang-toggle" aria-label="Language">日本語</summary><div class="langs-menu"><a href="../" hreflang="en" lang="en">English</a><a href="../zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="../ko/" hreflang="ko" lang="ko">한국어</a><a href="../fr/" hreflang="fr" lang="fr">Français</a><a href="../de/" hreflang="de" lang="de">Deutsch</a><a href="../es/" hreflang="es" lang="es">Español</a></div></details>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<header class="hero wrap">
+  <img class="icon" src="../images/icon-256.png" width="128" height="128" alt="Spool icon">
+  <p class="eyebrow">無料の Chrome 拡張機能 · HLS · DASH · MP4 · bilibili</p>
+  <h1>動画を見つけて、<br>ファイルに保存。</h1>
+  <p class="lead">Spool はページが読み込む動画を見つけ、1 本ずつファイルとして保存します。ストリームはブラウザ内で結合。サーバーもトラッキングもありません。</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="#install">Spool をダウンロード</a>
+    <a class="btn btn-secondary" href="https://github.com/chengffei/chrome-extensions/tree/main/spool">GitHub で見る</a>
+  </div>
+  <p class="meta">無料・オープンソース · MIT · Chrome・Edge 116 以降 · バージョン 0.2.1</p>
+</header>
+
+<div class="wrap">
+  <div class="shot popup">
+    <img src="../images/popup.png" width="360" height="339" alt="Spool のポップアップ。MP4 ファイル、保存を拒否した DRM 保護の HLS ストリーム、DASH ストリーム、画質メニュー付きの HLS ストリームが並んでいる" loading="eager">
+  </div>
+</div>
+
+<section id="about" class="wrap narrow">
+  <h2>Spool とは？</h2>
+  <p class="definition">Spool は、Web の動画をファイルとして保存する、Chrome と Edge 向けの無料でオープンソースのブラウザ拡張機能です。ページの再生中に、動画ファイルへの直接リンクや HLS（m3u8）、DASH（mpd）ストリームを検出します。アイコンをクリックして画質を選び、ダウンロードするだけ。ストリームのセグメントはブラウザ内で取得され、再エンコードなしで 1 つの MP4 に結合されます。bilibili では、あなたのアカウントで再生できるすべての画質を選べます。Spool にはサーバーがなく、データも一切収集しません。</p>
+</section>
+
+<section id="features" class="wrap">
+  <h2>リストは 1 つ。ボタンも 1 つ。</h2>
+  <p class="section-lead">ページが読み込んだものは、すべて保存できます。</p>
+  <div class="grid">
+    <div class="card"><h3>動画ファイル</h3><p>MP4、WebM、MOV、MKV、FLV、MP3、M4A を配信されたまま保存します。</p></div>
+    <div class="card"><h3>HLS ストリーム</h3><p>プレイリストのすべての画質に対応。TS・fMP4 セグメント、別トラックの音声、AES-128 もサポート。</p></div>
+    <div class="card"><h3>DASH ストリーム</h3><p>番号またはタイムライン形式の SegmentTemplate、SegmentList、単一ファイルに対応。</p></div>
+    <div class="card"><h3>bilibili を最高画質で</h3><p>ログイン中のアカウントで再生できるすべての画質。大会員なら 4K・8K まで。</p></div>
+    <div class="card"><h3>長さを問わない</h3><p>ダウンロードしながらディスクに書き込むので、2 時間の映画でも短いクリップと同じメモリで済みます。</p></div>
+    <div class="card"><h3>ブラウザの外に出さない</h3><p>サーバーなし、アカウントなし、アクセス解析なし。通信するのは動画のサイトだけです。</p></div>
+  </div>
+</section>
+
+<section id="limits" class="wrap">
+  <h2>Spool がしないこと</h2>
+  <p class="section-lead">あえて、はっきり線を引いています。</p>
+  <div class="grid">
+    <div class="card"><h3>DRM で保護された動画</h3><p>Netflix や Disney+ など、Widevine、PlayReady、FairPlay のコンテンツは保護済みと表示します。Spool は鍵にもブラウザの DRM にも触れません。</p></div>
+    <div class="card"><h3>YouTube</h3><p>Chrome ウェブストアは YouTube のダウンローダーを認めていないため、Spool は YouTube を完全に無視します。</p></div>
+    <div class="card"><h3>有料コンテンツとログイン</h3><p>Spool に見えるのは、ページがすでに読み込んだものだけです。ライブ配信は一覧に出ますが、録画にはまだ対応していません。</p></div>
+  </div>
+</section>
+
+<section id="how" class="wrap">
+  <h2>動画をダウンロードする方法</h2>
+  <p class="section-lead">インストールすれば、あとは 3 クリック。</p>
+  <div class="steps">
+    <div class="step"><h3>動画を再生</h3><p>ページを開いて動画を再生します。Spool のアイコンに、見つかった動画の数が表示されます。</p></div>
+    <div class="step"><h3>画質を選ぶ</h3><p>アイコンをクリックします。HLS、DASH、bilibili はメニューから画質を選びます。</p></div>
+    <div class="step"><h3>ダウンロード</h3><p>「ダウンロード」をクリックします。ファイルはページ名でダウンロードフォルダに保存されます。</p></div>
+  </div>
+</section>
+
+<section id="install" class="wrap">
+  <h2>インストール</h2>
+  <p class="section-lead">Spool はまだChrome ウェブストアにありません。デベロッパー モードで読み込みます。1 分で終わります。</p>
+  <div class="steps">
+    <div class="step"><h3>コードを入手</h3><p><a href="https://github.com/chengffei/chrome-extensions/archive/refs/heads/main.zip">ZIP</a> をダウンロードして展開するか、リポジトリをクローンします。</p></div>
+    <div class="step"><h3>デベロッパー モードをオンにする</h3><p><code>chrome://extensions</code>（Edge は <code>edge://extensions</code>）を開き、デベロッパー モードをオンにします。</p></div>
+    <div class="step"><h3>パッケージ化されていない拡張機能を読み込む</h3><p>「パッケージ化されていない拡張機能を読み込む」をクリックし、<code>spool</code> フォルダを選びます。</p></div>
+  </div>
+  <p class="note">Chrome、Edge などの Chromium 系ブラウザ（バージョン 116 以降）に対応。</p>
+</section>
+
+<section id="privacy" class="wrap">
+  <h2>権限について</h2>
+  <p class="section-lead">それぞれの権限と、その理由。</p>
+  <div class="grid">
+    <div class="card"><h3>ネットワーク リクエストの読み取り</h3><p>ページの読み込み中に動画のレスポンスを検出するためです。保持するのは URL、種類、サイズだけで、タブごとに、閉じるまでです。</p></div>
+    <div class="card"><h3>Referer の設定</h3><p>多くの動画サーバーは、元のページを Referer として求めます。適用するのは Spool 自身のリクエストだけです。</p></div>
+    <div class="card"><h3>ダウンロードとストレージ</h3><p>完成したファイルを保存し、リストと進行状況をブラウザのセッション中だけ保持します。</p></div>
+  </div>
+</section>
+
+<section id="faq" class="wrap">
+  <h2>よくある質問</h2>
+  <p class="section-lead">Spool についてよくある質問。</p>
+  <div class="faq">
+    <details><summary>Chrome で HLS（m3u8）動画をダウンロードするには？</summary><p>Spool をインストールして動画を再生し、Spool のアイコンをクリックします。ストリームが画質とともに表示されるので、1 つ選んで「ダウンロード」をクリックします。Spool はセグメントを取得し、必要に応じて AES-128 を復号して 1 つの MP4 に保存します。</p></details>
+    <details><summary>Spool は無料ですか？</summary><p>はい。Spool は MIT ライセンスの無料オープンソースで、広告もアカウントも有料プランもありません。</p></details>
+    <details><summary>Spool は YouTube で使えますか？</summary><p>いいえ。Chrome ウェブストアは YouTube のダウンローダーを認めていないため、Spool は YouTube のページとその動画リクエストを無視します。</p></details>
+    <details><summary>Netflix など DRM で保護された動画はダウンロードできますか？</summary><p>いいえ。Spool は Widevine、PlayReady、FairPlay の保護を検出し、その動画を保護済みと表示します。暗号鍵やブラウザの DRM 機能には一切触れません。</p></details>
+    <details><summary>Spool はデータを収集したり、動画をアップロードしたりしますか？</summary><p>いいえ。Spool にはサーバーがありません。見つかった動画のリストはセッション中だけブラウザ内に保持され、ファイルはそのままダウンロードフォルダに保存されます。</p></details>
+    <details><summary>bilibili で最高画質を保存するには？</summary><p>bilibili の動画ページでは、Spool はプレーヤーと同じく、あなた自身のログイン状態で bilibili にストリーム一覧を問い合わせます。画質の上限はアカウントで決まり、制限を解除することはありません。</p></details>
+    <details><summary>なぜ MP4 で保存されるのですか？</summary><p>HLS と DASH は多数の小さなセグメントとして届きます。Spool は再エンコードせずに 1 つの標準的な MP4 にまとめるので、画質は元のストリームと同じで、どのプレーヤーでも開けます。</p></details>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p class="more-apps">Felix のほかの作品：無料でオープンソースの Mac アプリ <a href="../../clip/ja/">Clip</a>、<a href="../../leaf/ja/">Leaf</a>、<a href="../../uptick/ja/">Uptick</a></p>
+  <p>Spool は MIT ライセンスのオープンソースです。対応するいずれのサイトとも関係ありません。</p>
+  <p><a href="https://github.com/chengffei/chrome-extensions/tree/main/spool">github.com/chengffei/chrome-extensions</a></p>
+  <p>制作 <a href="https://github.com/chengffei">Felix</a> · バージョン 0.2.1 · 最終更新 <time datetime="2026-11-01">2026年11月1日</time></p>
+</footer>
+
+</body>
+</html>
