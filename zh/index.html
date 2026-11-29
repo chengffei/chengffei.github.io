@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Felix 的免费开源 Mac 应用：Clip、Leaf、Nib、Uptick</title>
-<meta name="description" content="免费开源的原生 Mac 应用：截图工具 Clip、电子书阅读器 Leaf、Markdown 阅读编辑器 Nib、应用更新工具 Uptick，另有保存网页视频的 Chrome 插件 Spool。不用账号，不收集数据。">
+<title>Felix 的免费开源 Mac 应用</title>
+<meta name="description" content="免费开源的原生 Mac 应用：截图工具 Clip、电子书阅读器 Leaf、Markdown 编辑器 Nib、应用更新工具 Uptick、功率监视器 Rill、重复文件清理 Winnow、地球仪山海，另有 Chrome 插件。不用账号，不收集数据。">
 <link rel="canonical" href="https://chengffei.github.io/zh/">
 <link rel="alternate" hreflang="en" href="https://chengffei.github.io/">
 <link rel="alternate" hreflang="zh-Hans" href="https://chengffei.github.io/zh/">
@@ -13,19 +13,20 @@
 <meta name="theme-color" content="#f5f5f7">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://chengffei.github.io/zh/">
-<meta property="og:title" content="Felix 的免费开源 Mac 应用：Clip、Leaf、Nib、Uptick">
-<meta property="og:description" content="免费开源的原生 Mac 应用：截图工具 Clip、电子书阅读器 Leaf、Markdown 阅读编辑器 Nib、应用更新工具 Uptick，另有保存网页视频的 Chrome 插件 Spool。不用账号，不收集数据。">
-<meta property="og:image" content="https://chengffei.github.io/uptick/images/og.png">
+<meta property="og:title" content="Felix 的免费开源 Mac 应用">
+<meta property="og:description" content="免费开源的原生 Mac 应用：截图工具 Clip、电子书阅读器 Leaf、Markdown 编辑器 Nib、应用更新工具 Uptick、功率监视器 Rill、重复文件清理 Winnow、地球仪山海，另有 Chrome 插件。不用账号，不收集数据。">
+<meta property="og:image" content="https://chengffei.github.io/images/og-zh.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Felix 的免费开源 Mac 应用：Clip、Leaf、Nib、Uptick">
-<meta name="twitter:description" content="免费开源的原生 Mac 应用：截图工具 Clip、电子书阅读器 Leaf、Markdown 阅读编辑器 Nib、应用更新工具 Uptick，另有保存网页视频的 Chrome 插件 Spool。不用账号，不收集数据。">
-<meta name="twitter:image" content="https://chengffei.github.io/uptick/images/og.png">
-<link rel="icon" type="image/png" href="../images/uptick.png">
+<meta name="twitter:title" content="Felix 的免费开源 Mac 应用">
+<meta name="twitter:description" content="免费开源的原生 Mac 应用：截图工具 Clip、电子书阅读器 Leaf、Markdown 编辑器 Nib、应用更新工具 Uptick、功率监视器 Rill、重复文件清理 Winnow、地球仪山海，另有 Chrome 插件。不用账号，不收集数据。">
+<meta name="twitter:image" content="https://chengffei.github.io/images/og-zh.png">
+<link rel="icon" type="image/png" href="../images/favicon.png">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Felix 的免费开源 Mac 应用：Clip、Leaf、Nib、Uptick",
+  "name": "Felix 的免费开源 Mac 应用",
   "inLanguage": "zh-Hans",
   "itemListElement": [
     {
@@ -35,7 +36,7 @@
         "@type": "SoftwareApplication",
         "name": "Clip",
         "url": "https://chengffei.github.io/clip/zh/",
-        "description": "连按两下 ⌘ 框选区域，标注、录成 MP4 或 GIF，或者复制里面的文字。什么都不离开你的 Mac。",
+        "description": "连按两下 ⌘ 框选区域，标注、录屏或复制里面的文字。打开内置 MCP，Claude Code 也能看你的屏幕。",
         "operatingSystem": "macOS 14 or later",
         "applicationCategory": "UtilitiesApplication",
         "isAccessibleForFree": true,
@@ -128,6 +129,44 @@
       "position": 6,
       "item": {
         "@type": "SoftwareApplication",
+        "name": "Winnow",
+        "url": "https://github.com/chengffei/winnow",
+        "description": "找出重复文件、空文件夹和套娃文件夹，NAS 上也能用。动手前逐个复核，默认先移到暂存区。",
+        "operatingSystem": "macOS 14 or later",
+        "applicationCategory": "UtilitiesApplication",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "codeRepository": "https://github.com/chengffei/winnow"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "山海",
+        "url": "https://github.com/chengffei/shanhai",
+        "description": "原生 3D 地球仪。点任何国家或省份，看简介、风土、历史和名人。全部离线。",
+        "operatingSystem": "macOS 26 or later",
+        "applicationCategory": "EducationalApplication",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "codeRepository": "https://github.com/chengffei/shanhai"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "item": {
+        "@type": "SoftwareApplication",
         "name": "Spool",
         "url": "https://chengffei.github.io/spool/zh/",
         "description": "发现网页加载的视频并保存为文件：MP4、HLS、DASH 流，B 站按账号最高清晰度。",
@@ -144,7 +183,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 7,
+      "position": 9,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Lodestone",
@@ -238,8 +277,8 @@
     <a class="card" href="../clip/zh/" >
       <img src="../images/clip.png" width="96" height="96" alt="Clip 图标">
       <h2>Clip</h2>
-      <p class="kind">截图、录屏和文字识别</p>
-      <p>连按两下 ⌘ 框选区域，标注、录成 MP4 或 GIF，或者复制里面的文字。什么都不离开你的 Mac。</p>
+      <p class="kind">截图、录屏、文字识别和 MCP</p>
+      <p>连按两下 ⌘ 框选区域，标注、录屏或复制里面的文字。打开内置 MCP，Claude Code 也能看你的屏幕。</p>
       <p class="meta">免费 · GPL-3.0 · macOS 14 或更高</p>
     </a>
     <a class="card" href="../leaf/zh/" >
@@ -270,7 +309,22 @@
       <p>实时看到充电器送进多少瓦、电池充放多少、电脑用掉多少，哪些应用最耗电，内存什么时候不够用。</p>
       <p class="meta">免费 · GPL-3.0 · macOS 26 或更高</p>
     </a>
+    <a class="card" href="https://github.com/chengffei/winnow">
+      <img src="../images/winnow.png" width="96" height="96" alt="Winnow 图标">
+      <h2>Winnow</h2>
+      <p class="kind">重复文件与文件夹清理</p>
+      <p>找出重复文件、空文件夹和套娃文件夹，NAS 上也能用。动手前逐个复核，默认先移到暂存区。</p>
+      <p class="meta">免费 · GPL-3.0 · macOS 14 或更高</p>
+    </a>
   </div>
+  <a class="also" href="https://github.com/chengffei/shanhai">
+    <img src="../images/shanhai.png" width="56" height="56" alt="山海图标">
+    <div>
+      <h2>山海<span>Mac 应用</span></h2>
+      <p>原生 3D 地球仪。点任何国家或省份，看简介、风土、历史和名人。全部离线，不联网。</p>
+      <p class="meta">免费 · GPL-3.0 · macOS 26 或更高</p>
+    </div>
+  </a>
   <a class="also" href="../spool/zh/">
     <img src="../images/spool.png" width="56" height="56" alt="Spool 图标">
     <div>
@@ -287,6 +341,14 @@
       <p class="meta">免费 · MIT · Chrome 与夸克</p>
     </div>
   </a>
+  <a class="also" href="https://github.com/chengffei/kindle-kit">
+    <img src="../images/kindle-kit.png" width="56" height="56" alt="kindle-kit 预览">
+    <div>
+      <h2>kindle-kit<span>Kindle 壁纸</span></h2>
+      <p>12 张 Kindle Paperwhite 5 墨水屏壁纸，只用 16 级灰，另附 KOReader 配置笔记。</p>
+      <p class="meta">免费 · MIT 与 CC BY 4.0</p>
+    </div>
+  </a>
 </section>
 <section class="wrap why">
   <div class="stage">
@@ -299,7 +361,7 @@
   </div>
 </section>
 </main>
-<footer>作者 <a href="https://github.com/chengffei">Felix</a> · 源码都在 <a href="https://github.com/chengffei">GitHub</a> · 更新于 <time datetime="2026-11-25">2026 年 11 月 25 日</time></footer>
+<footer>作者 <a href="https://github.com/chengffei">Felix</a> · 源码都在 <a href="https://github.com/chengffei">GitHub</a> · 更新于 <time datetime="2026-11-29">2026 年 11 月 29 日</time></footer>
 <script>
 (() => {
   const s = document.querySelector('.why');
