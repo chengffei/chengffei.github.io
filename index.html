@@ -3,22 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free, Open-Source Mac Apps by Felix</title>
-<meta name="description" content="Free, open-source Mac apps: Clip for screenshots, Leaf for ebooks, Nib for Markdown, Uptick for updates, Rill for power, Winnow for duplicate files. Plus Chrome extensions. No telemetry.">
+<title>Free, Open-Source Mac Apps by Felix Atelier</title>
+<meta name="description" content="Small, native, open-source Mac apps: Leaf for ebooks, Nib for reading what AI writes, Clip for screenshots, Uptick for updates, Winnow for duplicate files, Rill for power. No account, no telemetry.">
 <link rel="canonical" href="https://chengffei.github.io/">
 <link rel="alternate" hreflang="en" href="https://chengffei.github.io/">
 <link rel="alternate" hreflang="zh-Hans" href="https://chengffei.github.io/zh/">
 <link rel="alternate" hreflang="x-default" href="https://chengffei.github.io/">
 <link rel="alternate" type="text/plain" title="llms.txt" href="https://chengffei.github.io/llms.txt">
-<meta name="theme-color" content="#f5f5f7">
+<meta name="theme-color" content="#f4f6f8">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://chengffei.github.io/">
-<meta property="og:title" content="Free, Open-Source Mac Apps by Felix">
-<meta property="og:description" content="Free, open-source Mac apps: Clip for screenshots, Leaf for ebooks, Nib for Markdown, Uptick for updates, Rill for power, Winnow for duplicate files. Plus Chrome extensions. No telemetry.">
+<meta property="og:title" content="Free, Open-Source Mac Apps by Felix Atelier">
+<meta property="og:description" content="Small, native, open-source Mac apps: Leaf for ebooks, Nib for reading what AI writes, Clip for screenshots, Uptick for updates, Winnow for duplicate files, Rill for power. No account, no telemetry.">
 <meta property="og:image" content="https://chengffei.github.io/images/og.png">
+<meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Free, Open-Source Mac Apps by Felix">
-<meta name="twitter:description" content="Free, open-source Mac apps: Clip for screenshots, Leaf for ebooks, Nib for Markdown, Uptick for updates, Rill for power, Winnow for duplicate files. Plus Chrome extensions. No telemetry.">
+<meta name="twitter:title" content="Free, Open-Source Mac Apps by Felix Atelier">
+<meta name="twitter:description" content="Small, native, open-source Mac apps: Leaf for ebooks, Nib for reading what AI writes, Clip for screenshots, Uptick for updates, Winnow for duplicate files, Rill for power. No account, no telemetry.">
 <meta name="twitter:image" content="https://chengffei.github.io/images/og.png">
 <link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -26,7 +27,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Free, Open-Source Mac Apps by Felix",
+  "name": "Free, Open-Source Mac Apps by Felix Atelier",
   "inLanguage": "en",
   "itemListElement": [
     {
@@ -34,30 +35,11 @@
       "position": 1,
       "item": {
         "@type": "SoftwareApplication",
-        "name": "Clip",
-        "url": "https://chengffei.github.io/clip/",
-        "description": "Double-tap ⌘ to capture a region, mark it up, record it, or copy its text. Turn on its MCP server and Claude Code can see your screen too.",
-        "operatingSystem": "macOS 14 or later",
-        "applicationCategory": "UtilitiesApplication",
-        "isAccessibleForFree": true,
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "codeRepository": "https://github.com/chengffei/clip"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "item": {
-        "@type": "SoftwareApplication",
         "name": "Leaf",
         "url": "https://chengffei.github.io/leaf/",
-        "description": "Double-click an EPUB, MOBI or AZW3 file to read it. No library, no account; close the window to quit.",
+        "description": "A fast, native Mac ebook reader that quits when you close it. Opens EPUB, MOBI, AZW3, PDF, FB2, CBZ and TXT. No library, no account.",
         "operatingSystem": "macOS 15 or later",
-        "applicationCategory": "UtilitiesApplication",
+        "softwareVersion": "0.5.4",
         "isAccessibleForFree": true,
         "offers": {
           "@type": "Offer",
@@ -69,14 +51,14 @@
     },
     {
       "@type": "ListItem",
-      "position": 3,
+      "position": 2,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Nib",
         "url": "https://chengffei.github.io/nib/",
-        "description": "Opens Markdown files rendered, like a page. Press ⌘E to edit in place, Typora-style; saves back only what you changed.",
-        "operatingSystem": "macOS 15 or later",
-        "applicationCategory": "DeveloperApplication",
+        "description": "A free, open-source Mac app that shows Markdown as a page you can edit in place, with a fast terminal beside it for Claude Code and other command-line agents.",
+        "operatingSystem": "macOS 15 or later (Apple silicon)",
+        "softwareVersion": "0.15.0",
         "isAccessibleForFree": true,
         "offers": {
           "@type": "Offer",
@@ -88,14 +70,33 @@
     },
     {
       "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Clip",
+        "url": "https://chengffei.github.io/clip/",
+        "description": "A free, open-source Mac screenshot tool with annotation, region recording and on-device OCR, plus a built-in MCP server that lets Claude and other AI clients capture the screen, read text and read window structure. It never uploads anything and collects no data.",
+        "operatingSystem": "macOS 14 or later",
+        "softwareVersion": "0.12.1",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "codeRepository": "https://github.com/chengffei/clip"
+      }
+    },
+    {
+      "@type": "ListItem",
       "position": 4,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Uptick",
         "url": "https://chengffei.github.io/uptick/",
-        "description": "Finds updates for the apps you already have, checks every download, and installs it in one click.",
+        "description": "A free, open-source Mac app updater. It finds updates for installed apps from the Mac App Store, Sparkle feeds, Electron update feeds, GitHub releases, Homebrew Cask and Installomator, verifies each download, and installs it.",
         "operatingSystem": "macOS 14 or later",
-        "applicationCategory": "UtilitiesApplication",
+        "softwareVersion": "0.8.0",
         "isAccessibleForFree": true,
         "offers": {
           "@type": "Offer",
@@ -110,30 +111,11 @@
       "position": 5,
       "item": {
         "@type": "SoftwareApplication",
-        "name": "Rill",
-        "url": "https://chengffei.github.io/rill/",
-        "description": "Shows live watts from the charger, into the battery and used by the Mac, the apps using the most energy, and memory pressure.",
-        "operatingSystem": "macOS 26 or later",
-        "applicationCategory": "UtilitiesApplication",
-        "isAccessibleForFree": true,
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "codeRepository": "https://github.com/chengffei/rill"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 6,
-      "item": {
-        "@type": "SoftwareApplication",
         "name": "Winnow",
         "url": "https://chengffei.github.io/winnow/",
-        "description": "Finds duplicates, empty and nested folders, even on a NAS. Re-checks every file before it moves anything.",
+        "description": "A free, open-source macOS app that finds duplicate files and empty folders, cleans up file names and unwraps nested folders, including on SMB and NAS drives.",
         "operatingSystem": "macOS 14 or later",
-        "applicationCategory": "UtilitiesApplication",
+        "softwareVersion": "0.4.0",
         "isAccessibleForFree": true,
         "offers": {
           "@type": "Offer",
@@ -145,14 +127,33 @@
     },
     {
       "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Rill",
+        "url": "https://chengffei.github.io/rill/",
+        "description": "A free, open-source macOS menu bar app that shows live charger, battery and system power, per-app energy and memory, and power history.",
+        "operatingSystem": "macOS 26 or later",
+        "softwareVersion": "0.9.0",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "codeRepository": "https://github.com/chengffei/rill"
+      }
+    },
+    {
+      "@type": "ListItem",
       "position": 7,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Shanhai",
         "url": "https://chengffei.github.io/shanhai/en/",
-        "description": "A native 3D globe. Click any country or province to read its history, customs and people. Fully offline, Chinese interface.",
+        "description": "A free, open-source macOS globe: click any province worldwide to read its overview, customs, history and notable people, with 3D terrain and a monsoon simulation. Chinese interface.",
         "operatingSystem": "macOS 26 or later",
-        "applicationCategory": "EducationalApplication",
+        "softwareVersion": "0.1.0",
         "isAccessibleForFree": true,
         "offers": {
           "@type": "Offer",
@@ -160,44 +161,6 @@
           "priceCurrency": "USD"
         },
         "codeRepository": "https://github.com/chengffei/shanhai"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 8,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Spool",
-        "url": "https://chengffei.github.io/spool/",
-        "description": "Finds the videos a web page loads and saves them as files: MP4, HLS and DASH streams, and bilibili in your account's best quality.",
-        "operatingSystem": "Chrome, Edge",
-        "applicationCategory": "BrowserApplication",
-        "isAccessibleForFree": true,
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "codeRepository": "https://github.com/chengffei/chrome-extensions/tree/main/spool"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 9,
-      "item": {
-        "@type": "SoftwareApplication",
-        "name": "Lodestone",
-        "url": "https://github.com/chengffei/chrome-extensions/tree/main/lodestone",
-        "description": "Lists the magnet links and info hashes on a page, guesses resource names, copies them and scrolls to them.",
-        "operatingSystem": "Chrome, Quark",
-        "applicationCategory": "BrowserApplication",
-        "isAccessibleForFree": true,
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "codeRepository": "https://github.com/chengffei/chrome-extensions/tree/main/lodestone"
       }
     }
   ]
@@ -208,36 +171,104 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Felix",
+  "alternateName": "Felix Atelier",
   "url": "https://chengffei.github.io/",
   "image": "https://chengffei.github.io/images/seal.svg",
+  "jobTitle": "Product manager",
   "sameAs": [
     "https://github.com/chengffei"
   ]
 }
 </script>
 <style>
-  :root { --paper: #f5f5f7; --card: #fff; --ink: #1d1d1f; --muted: #6e6e73; --line: rgba(0,0,0,.08); color-scheme: light; }
+  :root {
+    --paper: #f4f6f8; --ink: #1d1d1f; --muted: #6e6e73; --green: #248a3d; --accent-rgb: 36, 138, 61;
+    --glass: rgba(255, 255, 255, .42); --glass-strong: rgba(255, 255, 255, .72);
+    --glass-blur: blur(28px) saturate(180%); --glass-edge: rgba(255, 255, 255, .75);
+    --glass-shadow: inset 0 1px 0 rgba(255,255,255,.95), inset 0 -1px 0 rgba(255,255,255,.3), 0 10px 36px rgba(20, 40, 60, .08), 0 1px 2px rgba(20, 40, 60, .05);
+    color-scheme: light;
+  }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--paper); color: var(--ink);
+  body { margin: 0; min-height: 100vh; background: var(--paper); color: var(--ink);
     font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
     -webkit-font-smoothing: antialiased; }
+  body::before {
+    content: ""; position: fixed; inset: -20vmax; z-index: -1; pointer-events: none;
+    background:
+      radial-gradient(42vmax 34vmax at 12% 18%, rgba(110, 200, 150, .44), transparent 68%),
+      radial-gradient(38vmax 32vmax at 90% 10%, rgba(110, 170, 245, .40), transparent 68%),
+      radial-gradient(36vmax 30vmax at 55% 55%, rgba(240, 200, 120, .16), transparent 70%),
+      radial-gradient(44vmax 36vmax at 85% 85%, rgba(120, 205, 175, .34), transparent 68%),
+      radial-gradient(34vmax 30vmax at 8% 88%, rgba(165, 150, 245, .30), transparent 68%);
+    filter: blur(8px);
+  }
   a { color: inherit; text-decoration: none; }
+  img { display: block; }
   .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  .glass { background: var(--glass); -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-edge); box-shadow: var(--glass-shadow); }
+  @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { .glass { background: rgba(255,255,255,.9); } }
+  @media (prefers-reduced-transparency: reduce) { body::before { display: none; } .glass, nav { background: #fff !important; -webkit-backdrop-filter: none; backdrop-filter: none; } }
+
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.42);
+    -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur);
+    box-shadow: inset 0 -1px 0 rgba(255,255,255,.6), 0 1px 0 rgba(0,0,0,.05); }
   nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 56px; }
-  .brand { font-weight: 600; display: flex; align-items: center; gap: 8px; }
-  .brand img { display: block; }
-  .lang-toggle { font-size: 13px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; }
-  header.wrap { text-align: center; padding: 88px 24px 56px; }
-  h1 { font-size: clamp(38px, 6.5vw, 60px); line-height: 1.1; letter-spacing: -.02em; margin: 0 0 16px; }
-  .lead { font-size: clamp(18px, 2.4vw, 22px); color: var(--muted); margin: 0; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; letter-spacing: .14em; font-size: 13px; }
+  .lang-toggle { display: inline-flex; align-items: center; gap: 5px; font-size: 15px; padding: 4px 6px; margin: 0 -6px; border-radius: 8px; }
+  .lang-toggle:hover { color: var(--green); }
+
+  header.wrap { text-align: center; padding: 88px 24px 40px; }
+  h1 { font-size: clamp(38px, 6.5vw, 64px); line-height: 1.08; letter-spacing: -.02em; margin: 0 0 16px; }
+  .lead { font-size: clamp(18px, 2.4vw, 22px); color: var(--muted); margin: 0 0 44px; }
+  .dock { display: inline-flex; gap: 14px; padding: 12px 16px; border-radius: 30px; flex-wrap: wrap; justify-content: center; }
+  .dock a { position: relative; transition: transform .2s cubic-bezier(.2,.8,.2,1); }
+  .dock a:hover { transform: translateY(-6px) scale(1.08); }
+  .dock img { width: 64px; height: 64px; }
+  .dock span { position: absolute; left: 50%; top: -30px; transform: translateX(-50%); font-size: 12px; white-space: nowrap;
+    background: rgba(29,29,31,.82); color: #fff; padding: 2px 8px; border-radius: 6px; opacity: 0; pointer-events: none; transition: opacity .15s; }
+  .dock a:hover span, .dock a:focus-visible span { opacity: 1; }
+
+  section.wrap { padding-top: 104px; }
+  h2.section { font-size: clamp(28px, 4vw, 40px); line-height: 1.15; letter-spacing: -.015em; margin: 0 0 10px; text-align: center; }
+  .section-lead { text-align: center; color: var(--muted); margin: 0 auto 44px; font-size: 18px; }
+  .group { margin: 0 0 14px; font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .group + .grid { margin-bottom: 40px; }
   .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-  .card { display: block; background: var(--card); border-radius: 18px; padding: 32px 28px; text-align: center; }
-  .card:hover h2 { text-decoration: underline; }
-  .card img { margin: 0 auto 14px; display: block; }
-  .card h2 { margin: 0; font-size: 24px; }
-  .card .kind { margin: 4px 0 12px; font-weight: 600; color: #424245; }
-  .card p { margin: 0 0 10px; color: var(--muted); font-size: 15.5px; }
-  .card .meta { font-size: 13px; margin: 16px 0 0; }
+  .grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .grid.one { grid-template-columns: minmax(0, 1fr); }
+  .card { display: block; border-radius: 22px; padding: 28px; scroll-margin-top: 80px; transition: transform .2s ease, box-shadow .2s ease; }
+  a.card:hover { transform: translateY(-2px); box-shadow: var(--glass-shadow), 0 18px 48px rgba(20,40,60,.10); }
+  .card .head { display: flex; align-items: center; gap: 16px; margin-bottom: 12px; }
+  .card .head img { width: 64px; height: 64px; flex: none; }
+  .card h3 { margin: 0; font-size: 22px; line-height: 1.2; }
+  .card .kind { margin: 2px 0 0; font-weight: 600; color: #424245; font-size: 15px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15.5px; }
+  .card .meta { font-size: 13px; margin-top: 14px; color: #6e6e73; }
+  .grid.one .card { display: flex; gap: 24px; align-items: center; }
+  .grid.one .card .head { margin: 0; flex: none; }
+  .more { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .more a { display: flex; gap: 16px; align-items: flex-start; border-radius: 18px; padding: 18px 20px; }
+  .more img { width: 48px; height: 48px; flex: none; }
+  .more h3 { margin: 0; font-size: 17px; }
+  .more h3 span { font-size: 13px; font-weight: 600; color: #424245; margin-left: 8px; }
+  .more p { margin: 2px 0 0; color: var(--muted); font-size: 14.5px; }
+  .more .meta { font-size: 12.5px; margin-top: 4px; }
+
+  .principles .card { padding: 26px; }
+  .principles svg { width: 30px; height: 30px; color: var(--green); margin-bottom: 12px; }
+  .principles h3 { font-size: 18px; margin-bottom: 4px; }
+  .principles .grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+
+  .shipped { max-width: 760px; margin: 0 auto; border-radius: 22px; padding: 8px 0; }
+  .shipped a { display: grid; grid-template-columns: 40px 1fr auto; gap: 14px; align-items: center; padding: 14px 24px; }
+  .shipped a + a { border-top: 1px solid rgba(0,0,0,.06); }
+  .shipped a:hover b { color: var(--green); }
+  .shipped img { width: 40px; height: 40px; }
+  .shipped b { font-weight: 600; }
+  .shipped .what { color: var(--muted); font-size: 15px; display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .shipped time { color: var(--muted); font-size: 14px; white-space: nowrap; }
+
   .why { padding-top: 112px; text-align: center; }
   .why .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 40px; }
   .why blockquote { max-width: 860px; margin: 0 auto 48px; }
@@ -249,121 +280,61 @@
   .why.live .eyebrow { position: absolute; top: 16vh; left: 0; right: 0; margin: 0; }
   .why.live blockquote { position: absolute; top: 50%; left: 24px; right: 24px; margin: 0 auto; opacity: 0; transform: translateY(-40%); transition: opacity .5s, transform .5s; }
   .why.live blockquote.on { opacity: 1; transform: translateY(-50%); }
-  .why.live .w { color: #c7c7cc; transition: color .6s cubic-bezier(.2,.7,.2,1); }
+  .why.live .w { color: rgba(29,29,31,.18); transition: color .6s cubic-bezier(.2,.7,.2,1); }
   .why.live blockquote.on .w { color: var(--ink); }
   .why.live .sig { position: absolute; bottom: 16vh; left: 0; right: 0; }
   .why.live .dots { display: flex; flex-direction: column; gap: 10px; position: absolute; right: 24px; top: 50%; transform: translateY(-50%); }
-  .why .dots i { width: 6px; height: 6px; border-radius: 50%; background: #c7c7cc; transition: background .3s; }
+  .why .dots i { width: 6px; height: 6px; border-radius: 50%; background: rgba(29,29,31,.2); transition: background .3s; }
   .why .dots i.on { background: var(--ink); }
+  .about { max-width: 760px; margin: 0 auto; border-radius: 22px; padding: 32px; display: flex; gap: 24px; align-items: flex-start; }
+  .about img { width: 72px; height: 72px; flex: none; }
+  .about p { margin: 0; font-size: 17px; }
+
   footer { text-align: center; color: var(--muted); font-size: 14px; padding: 96px 24px 56px; }
-  footer a { color: #248a3d; }
-  .also { display: flex; align-items: center; gap: 20px; background: var(--card); border-radius: 18px; padding: 22px 28px; margin-top: 18px; }
-  .also img { flex: none; }
-  .also h2 { margin: 0; font-size: 19px; }
-  .also h2 span { font-size: 14px; font-weight: 600; color: #424245; margin-left: 8px; }
-  .also:hover h2 { text-decoration: underline; }
-  .also p { margin: 2px 0 0; color: var(--muted); font-size: 15.5px; }
-  .also .meta { font-size: 13px; margin-top: 6px; }
-  @media (max-width: 820px) { .grid { grid-template-columns: minmax(0, 1fr); } header.wrap { padding: 56px 24px 40px; } }
+  footer a { color: var(--green); }
+  @media (max-width: 960px) { .principles .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .grid.three { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 720px) {
+    .grid, .grid.three, .more, .principles .grid { grid-template-columns: minmax(0, 1fr); }
+    .grid.one .card { display: block; } .grid.one .card .head { margin-bottom: 12px; }
+    header.wrap { padding: 56px 24px 32px; } .dock img { width: 48px; height: 48px; }
+    .shipped a { grid-template-columns: 32px 1fr; } .shipped time { display: none; } .shipped img { width: 32px; height: 32px; }
+  }
 </style>
 </head>
 <body>
-<nav><div class="wrap"><a class="brand" href="./"><img src="images/mark.svg" width="26" height="26" alt="">Felix</a><a class="lang-toggle" href="zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a></div></nav>
+<nav><div class="wrap"><a class="brand" href="./"><img src="images/mark.svg" width="26" height="26" alt="">FELIX ATELIER</a><a class="lang-toggle" href="zh/" hreflang="zh-Hans" lang="zh-Hans"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="8" cy="8" r="6.4"/><ellipse cx="8" cy="8" rx="2.8" ry="6.4"/><path d="M1.6 8h12.8M2.6 4.8h10.8M2.6 11.2h10.8"/></g></svg><span>中文</span></a></div></nav>
 <main>
 <header class="wrap">
   <h1>Small, free Mac apps.</h1>
   <p class="lead">Native, open source, no telemetry. Each one does one job well.</p>
+  <div class="dock glass"><a href="#leaf"><img src="images/leaf.png" width="64" height="64" alt="Leaf"><span>Leaf</span></a><a href="#nib"><img src="images/nib.png" width="64" height="64" alt="Nib"><span>Nib</span></a><a href="#clip"><img src="images/clip.png" width="64" height="64" alt="Clip"><span>Clip</span></a><a href="#uptick"><img src="images/uptick.png" width="64" height="64" alt="Uptick"><span>Uptick</span></a><a href="#winnow"><img src="images/winnow.png" width="64" height="64" alt="Winnow"><span>Winnow</span></a><a href="#rill"><img src="images/rill.png" width="64" height="64" alt="Rill"><span>Rill</span></a><a href="#shanhai"><img src="images/shanhai.png" width="64" height="64" alt="Shanhai"><span>Shanhai</span></a></div>
 </header>
+<section class="wrap" id="apps">
+<h3 class="group">Read and write</h3><div class="grid"><a class="card glass" id="leaf" href="leaf/"><div class="head"><img src="images/leaf.png" width="64" height="64" alt="Leaf app icon"><div><h3>Leaf</h3><p class="kind">Ebook reader for EPUB, MOBI and TXT</p></div></div><div><p>A fast, native Mac ebook reader that quits when you close it. Opens EPUB, MOBI, AZW3, PDF, FB2, CBZ and TXT. No library, no account.</p><p class="meta">Version 0.5.4 · Updated Dec 21 · Free · GPL-3.0 · macOS 15 or later</p></div></a><a class="card glass" id="nib" href="nib/"><div class="head"><img src="images/nib.png" width="64" height="64" alt="Nib app icon"><div><h3>Nib</h3><p class="kind">Read what AI writes</p></div></div><div><p>Shows Markdown as a page you can edit in place, with a fast terminal beside it for Claude Code and other command-line agents.</p><p class="meta">Version 0.15.0 · Updated Dec 17 · Free · GPL-3.0 · macOS 15 or later</p></div></a></div><h3 class="group">Capture</h3><div class="grid one"><a class="card glass" id="clip" href="clip/"><div class="head"><img src="images/clip.png" width="64" height="64" alt="Clip app icon"><div><h3>Clip</h3><p class="kind">Screenshots, recording, OCR and MCP</p></div></div><div><p>Screenshot tool with annotation, region recording and on-device OCR, plus a built-in MCP server that lets Claude and other AI clients capture the screen, read text and read window structure.</p><p class="meta">Version 0.12.1 · Updated Dec 6 · Free · GPL-3.0 · macOS 14 or later</p></div></a></div><h3 class="group">Look after your Mac</h3><div class="grid three"><a class="card glass" id="uptick" href="uptick/"><div class="head"><img src="images/uptick.png" width="64" height="64" alt="Uptick app icon"><div><h3>Uptick</h3><p class="kind">App updater, the MacUpdater successor</p></div></div><div><p>App updater. It finds updates for installed apps from the Mac App Store, Sparkle feeds, Electron update feeds, GitHub releases, Homebrew Cask and Installomator, verifies each download, and installs it.</p><p class="meta">Version 0.8.0 · Updated Dec 19 · Free · GPL-3.0 · macOS 14 or later</p></div></a><a class="card glass" id="winnow" href="winnow/"><div class="head"><img src="images/winnow.png" width="64" height="64" alt="Winnow app icon"><div><h3>Winnow</h3><p class="kind">Duplicate files and folder cleanup</p></div></div><div><p>Finds duplicate files and empty folders, cleans up file names and unwraps nested folders, including on SMB and NAS drives.</p><p class="meta">Version 0.4.0 · Updated Nov 15 · Free · GPL-3.0 · macOS 14 or later</p></div></a><a class="card glass" id="rill" href="rill/"><div class="head"><img src="images/rill.png" width="64" height="64" alt="Rill app icon"><div><h3>Rill</h3><p class="kind">Power and energy monitor for MacBook</p></div></div><div><p>Shows live charger, battery and system power, per-app energy and memory, and power history.</p><p class="meta">Version 0.9.0 · Updated Nov 26 · Free · GPL-3.0 · macOS 26 or later</p></div></a></div>
+<h3 class="group">More</h3>
+<div class="more"><a class="glass" id="shanhai" href="shanhai/en/"><img src="images/shanhai.png" width="48" height="48" alt=""><div><h3>Shanhai<span>3D globe, Chinese interface</span></h3><p>Globe: click any province worldwide to read its overview, customs, history and notable people, with 3D terrain and a monsoon simulation. Chinese interface.</p><p class="meta">Version 0.1.0 · Updated Nov 8 · Free · GPL-3.0 · macOS 26 or later</p></div></a><a class="glass" href="spool/"><img src="images/spool.png" width="48" height="48" alt=""><div><h3>Spool<span>Chrome extension</span></h3><p>Finds the videos a page loads and saves each one as a file: MP4, HLS, DASH, and bilibili at your account’s best quality.</p><p class="meta">Free · MIT · Chrome and Edge</p></div></a><a class="glass" href="https://github.com/chengffei/chrome-extensions/tree/main/lodestone"><img src="images/lodestone.png" width="48" height="48" alt=""><div><h3>Lodestone<span>Chrome extension</span></h3><p>Lists the magnet links on a page, guesses what each one is, and copies or finds it in one click.</p><p class="meta">Free · MIT · Chrome and Quark</p></div></a><a class="glass" href="https://github.com/chengffei/kindle-kit"><img src="images/kindle-kit.png" width="48" height="48" alt=""><div><h3>kindle-kit<span>Kindle wallpapers</span></h3><p>Twelve E Ink wallpapers for Kindle Paperwhite 5 in 16 exact gray levels, plus KOReader setup notes.</p><p class="meta">Free · MIT and CC BY 4.0</p></div></a></div>
+</section>
+<section class="wrap principles">
+  <h2 class="section">What they have in common</h2>
+  <p class="section-lead">Every app here makes the same promises.</p>
+  <div class="grid"><div class="card glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19 13 11"/></svg><h3>Native and light</h3><p>Built with Apple’s own frameworks. Small downloads, quick to open, at home on your Mac.</p></div><div class="card glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><h3>Nothing sent home</h3><p>No account, no telemetry. They go online only for their job, like checking for updates.</p></div><div class="card glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/><path d="M6 7h.01M8.5 7h.01"/></svg><h3>Out of your way</h3><p>Quits when you close it, or waits quietly in the menu bar. Nothing nags.</p></div><div class="card glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 8 5 12l4 4M15 8l4 4-4 4"/></svg><h3>Open source</h3><p>GPL-3.0 on GitHub. Read every line, or build it yourself.</p></div><div class="card glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 2.6 15.4 0 18M12 3c-2.6 2.6-2.6 15.4 0 18"/></svg><h3>Your language</h3><p>Eight interface languages: English, Chinese, Japanese, Korean, French, German and Spanish.</p></div></div>
+</section>
 <section class="wrap">
-  <div class="grid">
-    <a class="card" href="clip/" >
-      <img src="images/clip.png" width="96" height="96" alt="Clip app icon">
-      <h2>Clip</h2>
-      <p class="kind">Screenshots, recording, OCR and MCP</p>
-      <p>Double-tap ⌘ to capture a region, mark it up, record it, or copy its text. Turn on its MCP server and Claude Code can see your screen too.</p>
-      <p class="meta">Free · GPL-3.0 · macOS 14 or later</p>
-    </a>
-    <a class="card" href="leaf/" >
-      <img src="images/leaf.png" width="96" height="96" alt="Leaf app icon">
-      <h2>Leaf</h2>
-      <p class="kind">Kindle-style ebook reader</p>
-      <p>Double-click an EPUB, MOBI or AZW3 file to read it. No library, no account; close the window to quit.</p>
-      <p class="meta">Free · GPL-3.0 · macOS 15 or later</p>
-    </a>
-    <a class="card" href="nib/" >
-      <img src="images/nib.png" width="96" height="96" alt="Nib app icon">
-      <h2>Nib</h2>
-      <p class="kind">Markdown reader and editor</p>
-      <p>Opens a .md as a finished page. Press ⌘E to edit in place, Typora-style. Saves back only what you changed.</p>
-      <p class="meta">Free · GPL-3.0 · macOS 15 or later</p>
-    </a>
-    <a class="card" href="uptick/" >
-      <img src="images/uptick.png" width="96" height="96" alt="Uptick app icon">
-      <h2>Uptick</h2>
-      <p class="kind">App updater, the MacUpdater successor</p>
-      <p>Finds updates for the apps you already have, checks every download, and installs it in one click.</p>
-      <p class="meta">Free · GPL-3.0 · macOS 14 or later</p>
-    </a>
-    <a class="card" href="rill/" >
-      <img src="images/rill.png" width="96" height="96" alt="Rill app icon">
-      <h2>Rill</h2>
-      <p class="kind">Power and energy monitor for MacBook</p>
-      <p>See live watts from the charger, into the battery and used by the Mac, which apps use the most energy, and when memory runs short.</p>
-      <p class="meta">Free · GPL-3.0 · macOS 26 or later</p>
-    </a>
-    <a class="card" href="winnow/">
-      <img src="images/winnow.png" width="96" height="96" alt="Winnow app icon">
-      <h2>Winnow</h2>
-      <p class="kind">Duplicate files and folder cleanup</p>
-      <p>Finds duplicates, empty and nested folders, even on a NAS. Re-checks every file before it moves anything.</p>
-      <p class="meta">Free · GPL-3.0 · macOS 14 or later</p>
-    </a>
-  </div>
-  <a class="also" href="shanhai/en/">
-    <img src="images/shanhai.png" width="56" height="56" alt="Shanhai icon">
-    <div>
-      <h2>Shanhai<span>Mac app, Chinese only</span></h2>
-      <p>A native 3D globe. Click any country or province to read its history, customs and people. Fully offline.</p>
-      <p class="meta">Free · GPL-3.0 · macOS 26 or later</p>
-    </div>
-  </a>
-  <a class="also" href="spool/">
-    <img src="images/spool.png" width="56" height="56" alt="Spool icon">
-    <div>
-      <h2>Spool<span>Chrome extension</span></h2>
-      <p>Finds the videos a page loads and saves each one as a file: MP4, HLS, DASH, and bilibili at your account’s best quality.</p>
-      <p class="meta">Free · MIT · Chrome and Edge</p>
-    </div>
-  </a>
-  <a class="also" href="https://github.com/chengffei/chrome-extensions/tree/main/lodestone">
-    <img src="images/lodestone.png" width="56" height="56" alt="Lodestone icon">
-    <div>
-      <h2>Lodestone<span>Chrome extension</span></h2>
-      <p>Lists the magnet links on a page, guesses what each one is, and copies or finds it in one click.</p>
-      <p class="meta">Free · MIT · Chrome and Quark</p>
-    </div>
-  </a>
-  <a class="also" href="https://github.com/chengffei/kindle-kit">
-    <img src="images/kindle-kit.png" width="56" height="56" alt="kindle-kit preview">
-    <div>
-      <h2>kindle-kit<span>Kindle wallpapers</span></h2>
-      <p>Twelve E Ink wallpapers for Kindle Paperwhite 5 in 16 exact gray levels, plus KOReader setup notes.</p>
-      <p class="meta">Free · MIT and CC BY 4.0</p>
-    </div>
-  </a>
+  <h2 class="section">Recently shipped</h2>
+  <p class="section-lead">Straight from GitHub releases.</p>
+  <div class="shipped glass"><a href="https://github.com/chengffei/leaf/releases/tag/v0.5.4"><img src="images/leaf.png" width="40" height="40" alt=""><span><b>Leaf 0.5.4</b><span class="what">TXT chapters; Saved positions</span></span><time datetime="2026-12-21">Dec 21</time></a><a href="https://github.com/chengffei/uptick/releases/tag/v0.8.0"><img src="images/uptick.png" width="40" height="40" alt=""><span><b>Uptick 0.8.0</b><span class="what">Ignore apps and versions</span></span><time datetime="2026-12-19">Dec 19</time></a><a href="https://github.com/chengffei/leaf/releases/tag/v0.5.3"><img src="images/leaf.png" width="40" height="40" alt=""><span><b>Leaf 0.5.3</b><span class="what">TXT; Override the book&#x27;s styles</span></span><time datetime="2026-12-19">Dec 19</time></a><a href="https://github.com/chengffei/uptick/releases/tag/v0.7.0"><img src="images/uptick.png" width="40" height="40" alt=""><span><b>Uptick 0.7.0</b><span class="what">More apps covered; Updates</span></span><time datetime="2026-12-17">Dec 17</time></a><a href="https://github.com/chengffei/nib/releases/tag/v0.15.0"><img src="images/nib.png" width="40" height="40" alt=""><span><b>Nib 0.15.0</b><span class="what">No more window-wide title bar; Glass</span></span><time datetime="2026-12-17">Dec 17</time></a><a href="https://github.com/chengffei/nib/releases/tag/v0.14.0"><img src="images/nib.png" width="40" height="40" alt=""><span><b>Nib 0.14.0</b><span class="what">Quick view</span></span><time datetime="2026-12-16">Dec 16</time></a></div>
 </section>
 <section class="wrap why">
   <div class="stage">
     <h2 class="eyebrow">Why I build these</h2>
-    <blockquote><p>AI didn’t kill software. It let anyone build it.</p></blockquote>
-    <blockquote><p>Every app here had the same first user. Me.</p></blockquote>
-    <blockquote><p>Free stays free. Forever.</p></blockquote>
+    <blockquote><p>AI didn’t kill software. It let anyone build it.</p></blockquote><blockquote><p>Every app here had the same first user. Me.</p></blockquote><blockquote><p>Free stays free. Forever.</p></blockquote>
     <p class="sig">Felix, PM by day, builder by night</p>
     <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
   </div>
 </section>
+
 </main>
-<footer>Made by <a href="https://github.com/chengffei">Felix</a> · All source code on <a href="https://github.com/chengffei">GitHub</a> · Last updated <time datetime="2026-11-29">29 November 2026</time></footer>
+<footer>Made by <a href="https://github.com/chengffei">Felix Atelier</a> · All source code on <a href="https://github.com/chengffei">GitHub</a> · Last updated <time datetime="2026-12-21">21 December 2026</time></footer>
 <script>
 (() => {
   const s = document.querySelector('.why');

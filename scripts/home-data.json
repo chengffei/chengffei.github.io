@@ -1,0 +1,220 @@
+{
+ "leaf": [
+  {
+   "tag": "v0.5.4",
+   "date": "2026-12-21",
+   "url": "https://github.com/chengffei/leaf/releases/tag/v0.5.4",
+   "body": "## 0.5.4\n\n**TXT chapters.** Headings such as 第一則 now start a chapter too.\n\n**Saved positions.** If a saved reading position no longer fits the book (for example after a change in how a TXT is split into chapters), Leaf opens the book at the start instead of showing an error over the page.\n\n---\n\n**TXT 分章。** 「第一則」这类标题现在也能分出章节。\n\n**阅读位置。** 存的阅读位置和书对不上时（比如 TXT 分章规则改过），Leaf 从开头打开，不再在页面上叠一层报错。\n\n**Downloads.** Leaf.dmg runs on Apple silicon and Intel Macs. Leaf-AppleSilicon.dmg is a smaller build for Apple silicon only.\n\n**下载。** Leaf.dmg 是通用版，Apple 芯片和 Intel 的 Mac 都能用；Leaf-AppleSilicon.dmg 只适配 Apple 芯片，体积更小。\n\nRequires macOS 15 or later. Leaf isn't notarized: open it once, then allow it in System Settings › Privacy & Security.\n"
+  },
+  {
+   "tag": "v0.5.3",
+   "date": "2026-12-19",
+   "url": "https://github.com/chengffei/leaf/releases/tag/v0.5.3",
+   "body": "## 0.5.3\n\n**TXT.** Plain text books open directly. The encoding is recognised on its own (UTF-8, UTF-16, GBK/GB18030, Big5), headings such as 第一章, 第一回 or Chapter 1 become the contents, and hard-wrapped lines are joined back into paragraphs. Leaf is offered under Open With and does not take over text files from your editor.\n\n**Override the book's styles.** Font sizes a book fixes in pixels now follow your size setting, and the book's own text and background colors give way to the theme, so dark mode no longer shows white boxes with unreadable text. On by default; turn it off in Settings › Reading › Text.\n\n---\n\n**TXT。** 纯文本书直接打开。编码自动识别（UTF-8、UTF-16、GBK/GB18030、Big5），「第一章」「第一回」、Chapter 1 这类标题自动成目录，硬换行的段落会接回来。Leaf 只出现在「打开方式」里，不抢文本编辑器的默认打开。\n\n**覆盖原书样式。** 原书写死的字号也跟着字号设置走，原书的文字颜色和底色让位给主题，深色模式下不再出现看不清字的白底框。默认打开，可在「设置 › 阅读 › 文字」关掉。\n\n**Downloads.** Leaf.dmg runs on Apple silicon and Intel Macs. Leaf-AppleSilicon.dmg is a smaller build for Apple silicon only.\n\n**下载。** Leaf.dmg 是通用版，Apple 芯片和 Intel 的 Mac 都能用；Leaf-AppleSilicon.dmg 只适配 Apple 芯片，体积更小。\n\nRequires macOS 15 or later. Leaf isn't notarized: open it once, then allow it in System Settings › Privacy & Security.\n"
+  },
+  {
+   "tag": "v0.5.2",
+   "date": "2026-12-08",
+   "url": "https://github.com/chengffei/leaf/releases/tag/v0.5.2",
+   "body": "## 0.5.2\n\n**Window dragging on macOS 15.** The reader window can be dragged by its title bar again. The page now starts below the toolbar, and the title bar takes the colour of the reading theme, so the window still reads as one surface. Thanks to @lukatao for the report and the fix (#1, #2).\n\n---\n\n**macOS 15 上可以拖动窗口了。** 阅读窗口又能按住标题栏拖动。正文改为从工具栏下方开始，标题栏跟随阅读主题的底色，窗口看起来仍是一整块。感谢 @lukatao 报告并修复（#1、#2）。\n\nRequires macOS 15 or later. Leaf isn't notarized: open it once, then allow it in System Settings › Privacy & Security.\n"
+  },
+  {
+   "tag": "v0.5.1",
+   "date": "2026-11-23",
+   "url": "https://github.com/chengffei/leaf/releases/tag/v0.5.1",
+   "body": "## 0.5.1\n\n**Vertical writing.** Japanese books set for vertical text (縦書き) open vertically, with ruby, and the next page is on the left: arrow keys, click zones and trackpad swipes all follow the reading direction. Settings › Layout › Writing Direction can force vertical or horizontal for any book, and the page reopens at the same position.\n\n**Japanese and Korean fonts.** The built-in sans-serif, serif and Literata options now use Hiragino and Apple SD Gothic Neo for books in those languages, so kana and hangul no longer fall back to Chinese fonts.\n\n---\n\n**竖排。** 原书竖排的日文书打开就是竖排，带 ruby，左边是下一页：方向键、点击区、触控板都按阅读方向走。设置「版式 › 排版方向」可以把任何书强制竖排或横排，切换后在原位置重开。\n\n**日文、韩文字体。** 内置的黑体、宋体、Literata 对日文和韩文书改用 Hiragino 和 Apple SD Gothic Neo，假名和谚文不再掉到中文字体。\n\nRequires macOS 15 or later. Leaf isn't notarized: open it once, then allow it in System Settings › Privacy & Security.\n"
+  },
+  {
+   "tag": "v0.5.0",
+   "date": "2026-11-23",
+   "url": "https://github.com/chengffei/leaf/releases/tag/v0.5.0",
+   "body": "## 0.5.0\n\n**Highlights, notes and bookmarks.** Select text and pick one of four colors; add a note to any highlight. ⌘D bookmarks the page. The new Notes panel (⇧⌘N) lists everything by chapter, and clicking an entry takes you there. Everything is stored in Leaf's own folder, keyed by the book's content, never in the book file. Settings › General can delete it all.\n\n**Export.** Notes › Export as Markdown, or as Kindle's My Clippings format, which Readwise, the Obsidian Kindle plugins and Clippings.io read directly.\n\n**Look up in one step.** Select a word and press ⌃⌘D, or use the bar that appears above the selection. Uses the macOS dictionary, offline.\n\n**About the book.** The description from the book's metadata now shows at the top of the panel.\n\nFixes: the keyboard keeps working after jumping from the panel; highlights in very long chapters draw correctly.\n\n---\n\n**高亮、笔记、书签。** 选中文字，选一种颜色就是高亮，可以附笔记。⌘D 给当前页加书签。新的「标注」面板（⇧⌘N）按章节列出全部，点一条就跳过去。这些都存在 Leaf 自己的目录里，按书的内容识别，不碰书文件。设置「通用」里可以一键全删。\n\n**导出。** 菜单「标注」可以导出 Markdown，或 Kindle 的 My Clippings 格式，Readwise、Obsidian 的 Kindle 插件和 Clippings.io 直接能读。\n\n**一步查词。** 选中词按 ⌃⌘D，或点选区上方小条里的「查询」，用系统词典，离线。\n\n**关于本书。** 书里元数据的简介显示在面板顶部。\n\n修复：从面板跳转后键盘仍可翻页；超长章节里的高亮能正常显示。\n\nRequires macOS 15 or later. Leaf isn't notarized: open it once, then allow it in System Settings › Privacy & Security.\n"
+  },
+  {
+   "tag": "v0.4.3",
+   "date": "2026-11-22",
+   "url": "https://github.com/chengffei/leaf/releases/tag/v0.4.3",
+   "body": "## Double-click to read, for real\n\n- The first time you read an EPUB in Leaf, it offers once to become your default EPUB app, so double-clicking a book in Finder opens Leaf instead of Books\n- New books open at the size and position of the last book window\n- Window titles show the book's title, so the Window menu, Mission Control and ⌘` are easier to tell apart\n\n## Clearer and tidier\n\n- Books with DRM now say so plainly instead of showing a technical error or a blank page\n- Settings › General › Reading History: see how many books Leaf remembers, and clear them all, along with your reading speed, in one click\n\n---\n\n## 双击就读，说到做到\n\n- 第一次在 Leaf 里读 EPUB 时，会问一次要不要设为 EPUB 默认阅读器。设好后，在访达里双击书就进 Leaf，不再打开「图书」\n- 新开的书沿用上一个书窗口的大小和位置\n- 窗口标题改为书名，窗口菜单、调度中心和 ⌘` 切换时更好认\n\n## 更清楚，也更干净\n\n- 带 DRM 的书直接说明打不开的原因，不再显示技术报错或空白页\n- 设置 › 通用 › 阅读记录：能看到 Leaf 记着几本书的位置，一键清除，阅读速度一并清掉\n"
+  }
+ ],
+ "nib": [
+  {
+   "tag": "v0.15.0",
+   "date": "2026-12-17",
+   "url": "https://github.com/chengffei/nib/releases/tag/v0.15.0",
+   "body": "## 0.15.0: One bar per card, glass, today's to-dos\n\n- **No more window-wide title bar.** Cards reach the top of the window and each has its own bar: document tabs in the document card, terminal tabs in the terminal card, the traffic lights in the corner card. One row at the top, and more room for the page. A single document shows only its name; many tabs scroll.\n- **Glass.** In both themes the cards lie on the blurred desktop, with lit edges. Dark is deeper. The focus outline is quieter, and gone while the terminal is maximized.\n- **Today's to-dos.** A short list beside the inbox bell (⌃⌘T), kept in a plain `today.md` that agents can read and change too. Done items move to an archive the next day. Off until you turn it on in Settings › General.\n- **Documents make room.** Open a file while the terminal covers the document, and the terminal gives back half the window. A file opened beside an empty Untitled document takes its place.\n- **Sessions list.** Show all lists the last 14 days plus pinned, noted and running sessions; search finds the rest. Expired sessions are hidden.\n- Fixes: restored terminal tabs you had not opened yet keep their agent session through another restart; the inbox shrinks back after Show fewer; new documents appear without a flicker.\n\n---\n\n## 0.15.0：每张卡片一条栏、玻璃外观、今日待办\n\n- **去掉整条标题栏。**卡片直接顶到窗口最上面，各带自己的栏：文档标签在文档卡片里，终端标签在终端卡片里，红绿灯落在左上角那张卡片。顶部只有一层，正文空间更大。单个文档只显示文件名，标签多了可以横向滚动。\n- **玻璃外观。**深色和浅色都让卡片浮在模糊的桌面上，边缘带高光；深色更深。焦点框更淡，终端最大化时不再显示。\n- **今日待办。**收件箱铃铛旁的当天短清单（⌃⌘T），存成普通的 `today.md`，Agent 也能读写。做完的第二天移到归档文件。默认关闭，在 设置 › 通用 里打开。\n- **打开文档自动让位。**终端盖住文档时打开文件，终端会让出一半窗口；旁边空的「未命名」会被直接替换。\n- **会话清单。**「显示全部」只列 14 天内的，以及置顶、有备注和在跑的；更早的用搜索找。已过期的不再显示。\n- 修复：恢复后还没点开的终端标签，再次重启也不会丢掉 Agent 会话；收件箱收起后会缩回原高度；新建文档时窗口不再闪烁。\n"
+  },
+  {
+   "tag": "v0.14.0",
+   "date": "2026-12-16",
+   "url": "https://github.com/chengffei/nib/releases/tag/v0.14.0",
+   "body": "## 0.14.0: Quick view\n\n- **Quick view.** Click a Markdown path in Claude Code's output and the document opens rendered, over the window. Esc, ⌘W or a click elsewhere puts it away; ⌘↩ opens it in a tab. Works with relative paths, long paths wrapped over several rows, and `notes.md:42`, which opens at that line. Other files and clicks still go to Claude Code.\n\n---\n\n## 0.14.0：快速预览\n\n- **快速预览。**点一下 Claude Code 输出里的 Markdown 路径，排好版的文档就浮在窗口上。按 Esc、⌘W 或点别处收起，⌘↩ 在标签页中打开。支持相对路径、折成多行的长路径，`notes.md:42` 会直接打开到那一行。其他文件和点击仍交给 Claude Code。\n"
+  },
+  {
+   "tag": "v0.13.0",
+   "date": "2026-12-16",
+   "url": "https://github.com/chengffei/nib/releases/tag/v0.13.0",
+   "body": "## 0.13.0: Sessions list, marks for outside changes, tables edited in place\n\n- **Sessions list.** Under the inbox bell: every Claude Code or Codex session run in Nib's terminals. Resume one with a click in its folder, pin or note the ones to come back to, Resume all after a quit or reinstall, export one as Markdown. Terminal › Resume Session… (⇧⌘R).\n- **Changes from outside.** When an agent rewrites the open file, the changed lines are marked, each with a Revert button; a bar above counts them and steps through.\n- **Tables edited in place.** Type straight into a cell; Tab, Enter and the arrow keys move between cells, Enter past the last row adds one.\n- **Images dropped in** are stored and linked where they land; choose the folder in Settings › General.\n- **Pin from the tab.** A pin beside the name pins or unpins with a click.\n- **Terminal settings.** Where new terminals start, font weight with a live preview, scrollback size.\n- **Less memory.** Background tabs sleep after five minutes, edited ones too; the spare engine is let go after ten; terminal scrollback defaults to 2 MB.\n- Fixes: the inbox popover grows with its content; the usage card's refresh button lines up, and resets show the clock time.\n\n---\n\n## 0.13.0：会话清单、外部改动标记、表格就地编辑\n\n- **会话清单。**收件箱铃铛下列出 Nib 终端里跑过的每个 Claude Code 或 Codex 会话：点一下在原目录恢复，置顶或加备注标出要回来处理的，退出或重装后一键全部恢复，可导出为 Markdown。菜单 终端 › 恢复会话…（⇧⌘R）。\n- **外部改动。**Agent 改写了打开的文件时，变过的行会标出来，每处带撤回按钮；顶部横幅计数并逐处跳转。\n- **表格就地编辑。**直接在格子里打字；Tab、回车和方向键在格子间移动，最后一行再回车加一行。\n- **拖入图片**存到文件夹并在落点插入链接；存放位置在 设置 › 通用 里选。\n- **标签上固定。**名字旁的图钉一点固定或取消。\n- **终端设置。**新终端起始目录、字重与实时预览、回滚缓冲大小。\n- **更省内存。**后台标签 5 分钟后休眠，编辑中的也一样；备用引擎 10 分钟后释放；终端回滚默认 2 MB。\n- 修复：收件箱弹窗随内容长高；用量卡片刷新按钮对齐，重置时间显示时刻。\n"
+  },
+  {
+   "tag": "v0.12.1",
+   "date": "2026-12-14",
+   "url": "https://github.com/chengffei/nib/releases/tag/v0.12.1",
+   "body": "## 0.12.1: Usage card fixes\n\n- **Refresh** shows again when the pointer is near it.\n- **A reset limit** shows 0% instead of disappearing until the next answer; opening the card fetches the new window.\n- **Compact.** Past 70% context, the number turns orange and a button types /compact in the terminal, unsent, so you can add what to keep.\n\n---\n\n## 0.12.1：用量卡片修复\n\n- **刷新按钮**在鼠标靠近时重新出现。\n- **已重置的额度**显示 0%，不再消失到下一次回答；打开卡片时会去拉新窗口。\n- **压缩。**上下文超过 70% 时数字变橙，旁边按钮把 /compact 填进终端，不发送，可以补一句要保留什么。\n"
+  },
+  {
+   "tag": "v0.12.0",
+   "date": "2026-12-12",
+   "url": "https://github.com/chengffei/nib/releases/tag/v0.12.0",
+   "body": "## 0.12.0: Quieter and leaner\n\n- **Usage card.** The refresh button shows only when the pointer is near it. Resets within a day show the time left; later ones show the day and time, without the year.\n- **Commit times.** Finer the more recent: minutes ago, the time today, \"Yesterday 18:05\", the weekday, then the date.\n- **Sidebar peek** slides out after the pointer rests at the edge, so resizing the window no longer brings it out.\n- **Commit cards** wait a little longer, so moving down the list doesn't pop one after another.\n- Removed: focus mode (F8), typewriter mode (F9), reading time, the \"Always show word count and modes\" setting, and the caret position and line endings in the status bar.\n\n---\n\n## 0.12.0：更安静，更精简\n\n- **用量卡片。** 鼠标靠近刷新图标时才显示刷新按钮。一天内重置的额度显示剩余时间，更晚的显示日期和时间，不带年份。\n- **提交时间。** 越近越细：几分钟前、今天的时刻、「昨天 18:05」、星期几，再往前显示日期。\n- **侧边栏滑出**要在窗口边缘停一下才出现，拖动窗口边缘改大小时不会再误触发。\n- **提交卡片**弹出得稍慢一些，鼠标顺着列表往下移时不会一张接一张弹。\n- 移除：专注模式（F8）、打字机模式（F9）、阅读时长、「始终显示字数和模式」设置，以及状态栏里的光标位置和换行符格式。\n"
+  },
+  {
+   "tag": "v0.11.0",
+   "date": "2026-12-11",
+   "url": "https://github.com/chengffei/nib/releases/tag/v0.11.0",
+   "body": "## 0.11.0: Codex, and a calmer terminal\n\n- **Codex.** Connect it in Settings › Terminal: tabs show it at work, the inbox follows it, its limits and context show beside the bell, and its sessions resume after Nib restarts.\n- **Refresh usage.** Hover the usage card and click refresh to read Claude Code's limits now.\n- **One slot per tab.** A terminal tab shows its status on the right; the close button takes that place on hover.\n- **Drag a document tab into the terminal** to type its path. ⌘-click opens dropped files even when their names have spaces.\n- **No document open?** ⌃` hides the terminal, and it can be maximized.\n- Settings can stop terminal tabs from reopening at launch.\n- Commit history: two lines per commit, lighter labels, the graph runs past an open commit.\n- Fixed: pinned tabs lost at quit; a second copy of Nib opening files and resuming sessions twice; renamed terminal tabs not keeping the name; the spinner turning on after Esc; slow caret moves in very large documents.\n\n---\n\n## 0.11.0：支持 Codex，终端更清爽\n\n- **Codex。** 在「设置 › 终端」里连接后，标签显示它在工作，收件箱跟踪它，额度和上下文显示在铃铛旁，Nib 重启后会话自动接上。\n- **刷新用量。** 鼠标移到用量卡片上点刷新，立即读取 Claude Code 的额度。\n- **标签只占一个位置。** 终端标签右侧显示状态，鼠标移上去换成关闭按钮。\n- **把文档标签拖进终端**，就插入它的路径。拖入的文件名带空格，也能 ⌘ 点击打开。\n- **没有打开文档时**，⌃` 也能隐藏终端，终端也能最大化。\n- 设置里可以关闭「启动时恢复终端标签」。\n- 提交历史：每条两行，标签更轻，展开提交时图线不再断开。\n- 修复：退出后固定标签丢失；第二个 Nib 打开文件时把会话重复恢复了一遍；终端标签改名不生效；按 Esc 后仍一直转圈；超大文档里移动光标卡顿。\n"
+  }
+ ],
+ "clip": [
+  {
+   "tag": "v0.12.1",
+   "date": "2026-12-06",
+   "url": "https://github.com/chengffei/clip/releases/tag/v0.12.1",
+   "body": "## What's new\n\n- **Toolbar settings name every tool.** Each tile now shows the tool's name under its icon, with its shortcut in the corner. Before, the label under the icon was the shortcut, and tools without one showed \"N/A\".\n- The confirm button's double-tap shortcut shows as ⌘⌘ instead of a cut-off phrase.\n\n## 更新内容\n\n- **工具栏设置写出工具名**：每个格子图标下写工具名，快捷键挪到右上角。之前图标下面是快捷键，没绑快捷键的工具显示 N/A。\n- 确认键的双击快捷键显示为 ⌘⌘，不再被截断。\n"
+  },
+  {
+   "tag": "v0.12.0",
+   "date": "2026-11-29",
+   "url": "https://github.com/chengffei/clip/releases/tag/v0.12.0",
+   "body": "## What's new\n\n- **Long screenshots for your AI.** Ask Claude Code (or any MCP client) to read a page, chat or document longer than your screen: Clip asks you to open it and double-tap ⌘, you frame it and scroll, and the long screenshot goes straight to your AI. Tall images now arrive as readable pieces instead of one shrunken strip.\n- **No more frozen screen.** When your AI asks for a screenshot, Clip now shows a hint and waits: go to the right page first, then double-tap ⌘ to frame it.\n- **Your AI knows what is covered.** Window lists say how much of each window is visible, and screen or region captures say which windows are actually in the picture.\n- **Reads long text in full.** Reading a window's interface can now return long text areas in full, names the title-bar buttons and skips invisible elements.\n- **Steadier sequences.** Short capture sequences keep the interval you asked for.\n- Clip asks once, after your 30th screenshot, whether you would star it on GitHub. It never asks again.\n\n## 更新内容\n\n- **AI 可以请你截长图**：让 Claude Code 等 MCP 客户端读一整页网页、聊天记录或文档时，Clip 会请你先切到那一页、按两下 ⌘，框好区域往下滚，长图直接交给 AI。很长的图会切成几段返回，不再缩成看不清的细条。\n- **不再冻屏**：AI 请你截图时，Clip 先在屏幕顶部提示并等你，切到对的页面后按两下 ⌘ 再框选。\n- **AI 知道窗口被挡住了**：窗口列表会给出每个窗口露出的比例，截屏幕或区域时会说明画面里实际是哪几个窗口。\n- **能读完整长文本**：读取窗口界面时可以返回完整的长文本，标题栏按钮有了名字，看不见的元素不再列出。\n- **连拍间隔更准**：连续截图按你要的间隔进行。\n- 截满 30 张后，Clip 会问一次要不要在 GitHub 点个 Star，之后不再出现。\n"
+  },
+  {
+   "tag": "v0.11.0",
+   "date": "2026-11-29",
+   "url": "https://github.com/chengffei/clip/releases/tag/v0.11.0",
+   "body": "Clip now speaks eight languages: English, Simplified and Traditional Chinese, Japanese, Korean, German, French and Spanish. On first launch it follows your system language; change it any time in Settings › General.\n\nThe website is available in the same eight languages.\n\n---\n\nClip 现在支持 8 种界面语言：英文、简体中文、繁体中文、日文、韩文、德文、法文和西班牙文。首次启动跟随系统语言，可在「设置 › 通用」里随时切换。官网也有这 8 种语言。"
+  },
+  {
+   "tag": "v0.10.0",
+   "date": "2026-11-28",
+   "url": "https://github.com/chengffei/clip/releases/tag/v0.10.0",
+   "body": "## What's new\n\n- **Let your AI see your screen.** Clip now has a built-in MCP server for Claude Code and other AI clients. Say \"look at the screenshot I just took\" and it gets your latest capture with your annotations; it can ask you to frame a region, capture screens, windows or short sequences, read text with line positions, read a window's buttons and text, and pin a marked-up image back on your screen. Read-only, local, off until you turn it on in Settings › General. Set up with `claude mcp add clip -- /Applications/Clip.app/Contents/MacOS/Clip mcp`.\n- **Last selection.** Press L while capturing to reuse the previous selection: same screen, position and size.\n- **See-through pins.** Right-click a pin for Opacity, or press 1–9 (0 for 100%). Click Through lets clicks reach the window underneath, so you can trace over a design; restore it from the menu bar.\n- **Pin the clipboard.** Pin Clipboard Image in the menu bar (and an optional shortcut) pins copied image data or an image file from Finder.\n- **Show keys and clicks.** Turn it on in Settings › Recording and recordings show each click and shortcut. Plain typing is never shown.\n\n## 更新内容\n\n- **让 AI 看你的屏幕**：Clip 内置 MCP 服务，Claude Code 等 AI 客户端可以直接取你刚截的图（带标注），请你框选要看的地方，截屏幕、窗口或连拍几张，识别文字并给出每行位置，读取窗口里的按钮和文字，还能把标注好的图钉到你屏幕上。只读、在本机、默认关闭，在「设置 › 通用」打开。接入命令：`claude mcp add clip -- /Applications/Clip.app/Contents/MacOS/Clip mcp`。\n- **上次选区**：截图时按 L，套用上次选区的屏幕、位置和大小。\n- **半透明钉图**：右键钉图选不透明度，或按 1 到 9（0 回到 100%）。鼠标穿透后点击会落到下面的窗口，可以盖在页面上对照设计稿，在菜单栏恢复。\n- **钉住剪贴板图片**：菜单栏的「钉住剪贴板图片」（可设快捷键）能钉住复制的图片，或在访达里复制的图片文件。\n- **显示按键与点击**：在「设置 › 录屏」打开后，录屏里会画出每次点击和快捷键。普通打字不会显示。\n"
+  },
+  {
+   "tag": "v0.9.0",
+   "date": "2026-11-26",
+   "url": "https://github.com/chengffei/clip/releases/tag/v0.9.0",
+   "body": "## What's new\n\n- **Edge loupe.** Drag any edge or corner of a selection and a loupe shows the pixels under it, with a pixel grid and the outside dimmed, so small captures line up exactly.\n- **Arrow-key nudging.** In the editor, arrow keys move the selection one point, ⌘ + arrow moves its right or bottom edge, and ⇧ makes either step ten points.\n- **Lighter frame.** The selection frame is now a thin two-tone dashed line instead of a heavy solid one.\n- **Fewer accidental captures.** Double-tap ⌘ now needs two quick taps. Holding ⌘ for a shortcut, letting go and pressing again no longer starts a capture, and neither does key chatter or ⌘ + scroll.\n\n## 更新内容\n\n- **拖边放大镜**：拖动选区的边或角时出现放大镜，带像素网格、选区外压暗，小截图也能对齐到像素。\n- **方向键微调**：编辑器里方向键移动选区 1 点，⌘ 加方向键调右边或下边，按住 ⇧ 每次 10 点。\n- **更轻的选框**：选框改为细的双色虚线，不再是粗实线。\n- **减少误触**：双击 ⌘ 现在要求两下都是轻点。按住 ⌘ 想按快捷键、松开再按，不再触发截图；按键抖动和 ⌘ 加滚轮也不会。\n"
+  },
+  {
+   "tag": "v0.8.2",
+   "date": "2026-11-22",
+   "url": "https://github.com/chengffei/clip/releases/tag/v0.8.2",
+   "body": "- Recordings save in the last format you used, without asking every time. Choose \"Ask every time\" in Settings if you prefer the prompt.\n- When a recording is saved, the file is copied to the clipboard, so you can paste it straight into a chat, an email or Finder. GIFs also carry their animation for apps that take images.\n- ⌘-clicking (multi-select, open in a new tab) no longer counts as a ⌘ tap: two quick ⌘-clicks no longer start a screenshot.\n- 录制按上次的格式直接保存，不再每次询问；想每次选格式可在设置里改回「手动选择」。\n- 录制保存后文件自动复制到剪贴板，可直接粘贴到聊天、邮件或访达；GIF 同时附带动图数据。\n- 按住 ⌘ 点鼠标不再算作轻点 ⌘，快速 ⌘ 点击两下不会再误触发截图。"
+  }
+ ],
+ "uptick": [
+  {
+   "tag": "v0.8.0",
+   "date": "2026-12-19",
+   "url": "https://github.com/chengffei/uptick/releases/tag/v0.8.0",
+   "body": "**Ignore apps and versions**\n\n- Right-click an app and choose **Ignore**, and Uptick stops offering updates for it.\n- Or choose **Skip Version**: only that version is hidden, and the next one is offered again.\n- Ignored apps move to a collapsed **Ignored** group at the bottom. Right-click one there to stop ignoring it.\n- Ignored apps stay out of Update All, the Dock badge and `uptick --updates`.\n\n---\n\n**忽略 app 和版本**\n\n- 右键点 app 选「忽略」，Uptick 不再提示它的更新。\n- 也可以选「跳过版本」：只隐藏这一个版本，下一个版本出来时照常提示。\n- 被忽略的 app 归到列表底部的「已忽略」分组，默认收起；在那里右键可以取消忽略。\n- 被忽略的 app 不计入「全部更新」、Dock 角标和 `uptick --updates`。\n"
+  },
+  {
+   "tag": "v0.7.0",
+   "date": "2026-12-17",
+   "url": "https://github.com/chengffei/uptick/releases/tag/v0.7.0",
+   "body": "**More apps covered**\n\n- About 500 open-source apps from GitHub that no other source covered, such as Spotube, Sniffnet and CopyQ. The list is refreshed every week.\n- Apps that ship only a vendor installer can now be matched through Homebrew, such as Logitech G HUB and Logi Tune.\n- Apps that publish only pre-releases on GitHub, such as AeroSpace.\n- An app no longer drops off the list when its vendor's page fails for a day: its last known version is kept for up to 14 days.\n\n**Updates**\n\n- If an app refuses to quit twice, Uptick offers **Force Quit and Update**, after asking you to confirm.\n- If the app's own updater is already installing the same update, Uptick waits for it instead of replacing the app at the same time.\n- Versions that look the same are told apart once Uptick has seen them, e.g. WeChat 4.2.1.98 → 4.2.1.99 instead of 4.2.1 → 4.2.1.99.\n\n**Fixes and changes**\n\n- Homebrew entries that are no longer maintained no longer make an app look up to date. Apps known only from such an entry may now show as Not Found.\n- The Up to Date group can be collapsed, and stays that way.\n\n---\n\n**支持更多 app**\n\n- 新增约 500 个来自 GitHub 的开源 app，例如 Spotube、Sniffnet、CopyQ，清单每周更新。\n- 只提供厂商安装程序的 app 现在可以通过 Homebrew 查到，例如罗技 G HUB、Logi Tune。\n- 支持只在 GitHub 发布预发布版的 app，例如 AeroSpace。\n- 厂商页面偶尔出错时，app 不再从清单里消失，上次查到的版本最多保留 14 天。\n\n**更新过程**\n\n- app 连续两次拒绝退出时，可以选择「强制退出并更新」，点后会先确认。\n- app 自带的更新器正在安装同一个更新时，Uptick 会等它完成，不再同时替换。\n- Uptick 处理过的版本能区分得更细，例如微信显示 4.2.1.98 → 4.2.1.99，而不是 4.2.1 → 4.2.1.99。\n\n**修复与改动**\n\n- Homebrew 已停止维护的条目不再让 app 显示为「已是最新」。只有这类来源的 app 现在可能归到「查不到」。\n- 「已是最新」分组可以收起，并会记住状态。\n"
+  },
+  {
+   "tag": "v0.6.2",
+   "date": "2026-12-13",
+   "url": "https://github.com/chengffei/uptick/releases/tag/v0.6.2",
+   "body": "- Apps that ship only a vendor installer and update themselves, such as Logitech G HUB, now show Open App instead of Update. The installer refuses to run over an installed copy (\"This software already exists on the system\"), so Uptick opens the app and lets its own updater do the update. Update All skips these rows.\n\n---\n\n- 只提供厂商安装程序、自身带更新器的 app（例如罗技 G HUB），按钮从「更新」改为「打开应用」。厂商安装程序不能覆盖已装版本（会提示「This software already exists on the system」），所以 Uptick 改为打开 app，由它自带的更新器完成更新。「全部更新」会跳过这些 app。\n"
+  },
+  {
+   "tag": "v0.6.1",
+   "date": "2026-12-13",
+   "url": "https://github.com/chengffei/uptick/releases/tag/v0.6.1",
+   "body": "- WPS Office from China (com.kingsoft.wpsoffice.mac) no longer fails with \"The download contains a different app\". Uptick matched it to the global cask, whose bundle ID starts with the same text; it now prefers a cask that names the exact bundle ID.\n- When several Homebrew casks name the same app, the plain one wins over forks and betas (qBittorrent, 1Password).\n- Apps with several channels from the same developer (Firefox and Firefox ESR, Thunderbird ESR, OmniFocus 3 and 4, OmniPlan, OmniOutliner, ZBrush, FileMaker Pro and others) are compared with the channel on your installed major version.\n- Setapp apps are listed under Updates Itself: Setapp keeps them up to date, and the developer's own build would replace a licensed copy.\n\n---\n\n- 国内版 WPS Office（com.kingsoft.wpsoffice.mac）不再报「下载内容是另一个 app」。之前它被配到国际版 cask（两者 bundle ID 开头相同），现在优先匹配 bundle ID 完全一致的 cask。\n- 多个 Homebrew cask 对应同一个 app 时，优先正式版，不选分支版或测试版（qBittorrent、1Password）。\n- 同一开发者有多个渠道的 app（Firefox 与 Firefox ESR、Thunderbird ESR、OmniFocus 3 与 4、OmniPlan、OmniOutliner、ZBrush、FileMaker Pro 等），按你装的大版本选对应渠道比较。\n- Setapp 版 app 归入「自行更新」：由 Setapp 负责更新，换成开发者官网版会顶掉授权。\n"
+  },
+  {
+   "tag": "v0.6.0",
+   "date": "2026-12-13",
+   "url": "https://github.com/chengffei/uptick/releases/tag/v0.6.0",
+   "body": "- Many more apps found. Homebrew casks that ship a .pkg (Zoom, Teams, Office, OneDrive, Google Drive, Tailscale, BlueStacks and others) are now matched by their installer receipts, and about 800 Installomator recipes, resolved daily on GitHub Actions, cover apps Homebrew doesn't have (Creative Cloud, Box, Capture One, Camtasia and more). Uptick never runs Installomator's scripts on your Mac.\n- Rows show when the update was released (\"via Sparkle · Released 2d ago\"). Hover for the exact date. Homebrew gives no date, so those rows show none.\n- The Dock icon shows a progress bar while updates run, and a badge with the number of pending updates.\n- When the download is the vendor's installer app (Logitech G HUB, for example), Uptick checks it comes from the same developer with a valid signature, puts it in Downloads and opens it.\n- A disk image or zip that only holds a .pkg is handed to Installer.\n- Background helpers with no update source are hidden.\n- Fixed: closing the window during Update All quit Uptick after the first app.\n\n---\n\n- 能查到的 app 多了很多。以 .pkg 分发的 Homebrew 软件（Zoom、Teams、Office、OneDrive、Google Drive、Tailscale、BlueStacks 等）现在按安装收据匹配；Homebrew 没有的软件（Creative Cloud、Box、Capture One、Camtasia 等）由约 800 条 Installomator 配方补上，配方每天在 GitHub Actions 上解析，Uptick 不会在你的 Mac 上运行 Installomator 的脚本。\n- 每行显示更新的发布时间（「来自 Sparkle · 2天前发布」），悬停看具体日期。Homebrew 没有日期，这些行不显示。\n- 更新进行时 Dock 图标显示进度条，角标显示待更新数量。\n- 下载的是厂商安装程序（例如罗技 G HUB）时，Uptick 核对开发者相同、签名有效后放进「下载」并打开。\n- 磁盘映像或 zip 里只有 .pkg 时交给安装器。\n- 没有更新来源的后台辅助程序不再列出。\n- 修复：Update All 时关掉窗口，第一个 app 装完 Uptick 就退出。\n"
+  },
+  {
+   "tag": "v0.5.1",
+   "date": "2026-12-06",
+   "url": "https://github.com/chengffei/uptick/releases/tag/v0.5.1",
+   "body": "- When an App Store update is listed only in the US store, not in your region's, the row now says so. The app may have been removed from your store, in which case the App Store refuses the update (Folo in China, for example). Switching to the developer's own download or Homebrew keeps it updatable.\n\n---\n\n- App Store 更新只在美区商店列出、你所在地区的商店没有时，那一行会提示。这通常说明 app 已从你所在地区下架，App Store 会拒绝更新（例如 Folo 在中国区）。改用开发者官网版或 Homebrew 版就能继续更新。\n"
+  }
+ ],
+ "winnow": [
+  {
+   "tag": "v0.4.0",
+   "date": "2026-11-15",
+   "url": "https://github.com/chengffei/winnow/releases/tag/v0.4.0",
+   "body": "## New\n\n- **Main file and leftovers** in Nested Folders. In a folder with several files, Winnow tells the main file from small leftovers by size.\n  - The main file takes the folder's name; subtitles named after it follow, as in `Name.chs.srt`.\n  - Files under a tenth the size of the largest, such as links, notes and promo clips, go to the dated staging folder at the top of the drive instead of moving out with it. Turn this off with *Set small leftovers aside*.\n  - The preview shows how many files of each folder will be set aside. Undo brings them back too.\n- **Set Aside** in Find Files: move the ticked files to the staging folder, keeping their folders. Nothing is deleted, and it can be undone.\n- **Suggest** in Remove Text from Names: lists the texts many file names share, such as site tags and web addresses, with how many files have each. Tick the ones that are clutter.\n\n## Faster\n\n- **Scans by size and name** no longer start the scanning engine. Sizes come with a bulk listing of each folder, so a network drive is not asked about every file. On an SMB NAS a scan of this kind took 24 seconds; the engine's collecting stage used to take minutes there. Scans by content are unchanged.\n  - This quick scan skips hidden files and does not look inside packages such as apps and photo libraries.\n\n## Install\n\n```sh\ncurl -fsSL https://raw.githubusercontent.com/chengffei/winnow/main/install.sh | bash\n```\n\nOr download `Winnow-0.4.0.dmg` below. Apple silicon, macOS 14 or later.\n"
+  },
+  {
+   "tag": "v0.3.0",
+   "date": "2026-11-15",
+   "url": "https://github.com/chengffei/winnow/releases/tag/v0.3.0",
+   "body": "Winnow now does more than duplicates. Three new tools sit in the sidebar; each shows a preview first, changes only the rows you tick, and can undo its last batch.\n\n## New\n\n- **Remove Text from Names.** Takes unwanted text, such as a site's tag, out of every file name that contains it. Add several texts at once; the list is kept between launches.\n- **Nested Folders.** Finds folders that only wrap one folder or a few files, as download tools like to make, and moves what is inside out.\n  - Set how many files a folder may hold and still count.\n  - Optionally name the moved items after the folder they were in; several files from one folder are numbered.\n  - Items go next to the folder by default, or to a place you choose.\n  - The emptied folder is removed: to the Trash, or deleted on a drive that has none, such as most network drives. Undo makes it again.\n- **Find Files.** Reads the file names of the chosen locations once, then filters by name and type as you type. A word such as `.mkv` finds by extension. Ticked files move into one folder; a name already there gets a number, so nothing is replaced.\n- **Favorites.** Every page can save its locations and settings under a name. Favorites sit in the sidebar and put everything back with one click. Nothing is saved unless you ask.\n- **Show in Finder** on every row of the new lists: a button, the context menu, or a double-click.\n- **Tick several rows at once.** Select rows with Shift or ⌘, then tick any one of them; or use Check All and Uncheck All.\n\n## Faster on network drives\n\nThe new tools read folders with a parallel bulk listing instead of asking about each file. On an SMB NAS with 40,000 files, listing took 13 to 28 seconds instead of 51. NAS housekeeping folders (`@eaDir`, `#recycle`, `#snapshot`) are skipped.\n\n## Install\n\n```sh\ncurl -fsSL https://raw.githubusercontent.com/chengffei/winnow/main/install.sh | bash\n```\n\nOr download `Winnow-0.3.0.dmg` below. Apple silicon, macOS 14 or later.\n"
+  },
+  {
+   "tag": "v0.2.0",
+   "date": "2026-11-03",
+   "url": "https://github.com/chengffei/winnow/releases/tag/v0.2.0",
+   "body": "## Languages\n\nWinnow now speaks 8 languages: English, 简体中文, 繁體中文, 日本語, 한국어, Français, Deutsch, Español.\n\nIt follows your system language by default. To choose another, open **Winnow › Settings › General** (⌘,) and restart Winnow. Dates, durations, sizes and lists are formatted for your region. Corrections from native speakers are welcome: see [Translations](https://github.com/chengffei/winnow#translations).\n\n## New\n\n- **Settings window** (⌘,)\n  - Language: follow the system or pick one of the eight.\n  - Processor use: all cores, half, or one, so long scans leave the Mac responsive.\n  - Hash cache: remember fingerprints of unchanged files between scans; clear it if results look out of date.\n  - Always skip: names (`node_modules`) or patterns (`*.tmp`) skipped in every scan.\n- **Scan conditions** under *More Conditions*: minimum file size, file types (photos, videos, music, documents, archives), and subfolders to exclude per location.\n\n## Changed\n\n- The staging folder is now named `_Winnow-Staging-<date>`. Folders made by 0.1 (`_待清理_<date>`) are still recognized and can be restored.\n\n## Install\n\n```sh\ncurl -fsSL https://raw.githubusercontent.com/chengffei/winnow/main/install.sh | bash\n```\n\nOr download `Winnow-0.2.0.dmg` below. Apple silicon, macOS 14 or later.\n"
+  },
+  {
+   "tag": "v0.1.1",
+   "date": "2026-11-03",
+   "url": "https://github.com/chengffei/winnow/releases/tag/v0.1.1",
+   "body": "Adds the app icon: a duplicate page crumbling into grains while the front page stays.\n\nNo other changes since 0.1.0. Install with `curl -fsSL https://raw.githubusercontent.com/chengffei/winnow/main/install.sh | bash`, or download the dmg (Apple silicon, macOS 14 or later).\n"
+  },
+  {
+   "tag": "v0.1.0",
+   "date": "2026-11-02",
+   "url": "https://github.com/chengffei/winnow/releases/tag/v0.1.0",
+   "body": "First release. Duplicate files and empty folders, on local and network (SMB/NAS) drives. Interface in Simplified Chinese. macOS 14 or later, Apple silicon.\n\n- Pick locations, mark some as compare-only, compare by content or by size and name.\n- Staged scan progress with speed and time left; unreadable folders are listed.\n- Results sorted by space freed, keep or remove per copy, four auto-marking rules.\n- A final check re-reads every marked file before anything moves. Default action moves files to a staging folder on the same drive, undoable in one click.\n\nInstall: `curl -fsSL https://raw.githubusercontent.com/chengffei/winnow/main/install.sh | bash`, or download the dmg. The app is signed but not notarized; see the README for the first launch.\n\nBundles czkawka_cli 12.0.2 (MIT) unmodified. Not yet tested on a large real NAS scan; please report problems as issues.\n"
+  }
+ ],
+ "rill": [
+  {
+   "tag": "v0.9.0",
+   "date": "2026-11-26",
+   "url": "https://github.com/chengffei/rill/releases/tag/v0.9.0",
+   "body": "## Memory\n\n- **Memory in the panel.** A new card shows memory used against the total (compressed part lighter), memory pressure, and swap.\n- **Idle apps worth quitting.** When memory runs short (pressure above normal, or swap at least a quarter of your RAM), the panel lists Dock apps holding 1 GB or more that haven't been in front for 30 minutes. Click one to quit it; Rill asks first. Most of such an app's memory is already compressed or swapped, so quitting is what actually frees it.\n- **Overview page** gains a Memory section with the same numbers and up to five idle apps, each with a Quit button.\n- Shown since Rill launched: an app counts as idle only after 30 minutes without coming to the front.\n\n## Eight languages\n\nRill now speaks English, 简体中文, 繁體中文, 日本語, 한국어, Français, Deutsch and Español. Choose one in Settings, or follow the system. The README comes in the same eight languages.\n\n## Website\n\nRill has a home page: https://chengffei.github.io/rill/\n\n## Panel\n\n- Energy, memory and idle apps share one card, so the panel stays the same height with more in it.\n- Charger and battery details are four lines; negotiated voltage and capacity in mAh are on the Dashboard's Battery & Charger page.\n\nRequires macOS 26 or later on Apple silicon.\n\n## Install\n\n```sh\ncurl -fsSL https://raw.githubusercontent.com/chengffei/rill/main/install.sh | bash\n```\n\nOr download `Rill-0.9.0.dmg` below and drag Rill into Applications. Rill is signed but not notarized: on first launch, close the warning, then click **Open Anyway** in *System Settings › Privacy & Security*. Existing users can use **Check for Updates…**.\n"
+  },
+  {
+   "tag": "v0.8.1",
+   "date": "2026-11-22",
+   "url": "https://github.com/chengffei/rill/releases/tag/v0.8.1",
+   "body": "## Performance\n\nRill now spends far less CPU and memory when nothing is on screen, and less with the window open too.\n\n- **Hidden panel and window no longer update.** The closed panel and Dashboard kept re-laying out their views every two seconds. After four days, that cost 2.4 % of a core and 158 MB. Hidden, Rill now uses about 0.15 % of a core.\n- **Lighter sampling.** Per-app energy is read every 20 s while nothing shows it (every 4 s while the panel or window is open), and only the processes Rill can read are listed. Each SMC key is read in one round trip instead of two.\n- **History page** redraws once a minute instead of every sample, and the Dashboard pauses while it is covered, on another Space or minimized. With the History page open: 0.6 % of a core, down from 3.6 %.\n- **Menu bar icon** no longer renders through Core Image at every charge level, which left an IOSurface behind each time.\n\nRequires macOS 26 or later on Apple silicon.\n\n## Install\n\n```sh\ncurl -fsSL https://raw.githubusercontent.com/chengffei/rill/main/install.sh | bash\n```\n\nOr download `Rill-0.8.1.dmg` below and drag Rill into Applications. Rill is signed but not notarized: on first launch, close the warning, then click **Open Anyway** in *System Settings › Privacy & Security*. Existing users can use **Check for Updates…**.\n"
+  },
+  {
+   "tag": "v0.8.0",
+   "date": "2026-11-14",
+   "url": "https://github.com/chengffei/rill/releases/tag/v0.8.0",
+   "body": "## What's new\n\n- **Apps page, one list.** The Apps / All Processes switch is gone. Apps are at the top level; macOS's own services fold into one row. Every app opens to its processes (PID, energy, CPU, memory), and a search field finds an app or process by name. Right-click a process to end it.\n- **Energy used in History.** A bar chart of the Mac's energy for the chosen range (5-minute bars for 1 hour, up to daily bars for 7 days), with the total up top. Hover a bar to see its value in place of the total. Below: how much came from the battery and from the charger, energy into the battery, average and peak power.\n- **History reordered** by what matters most: energy used, battery level, power, temperature.\n- **Third-party chargers.** Chargers that don't report a model name no longer show as \"No charger connected\". The Battery & Charger page also lists the USB-C PD levels the charger supports, e.g. 5 / 9 / 12 / 15 / 20 V × 3 A.\n- **Thin scroll bars** that appear only while scrolling, even with a mouse connected.\n\n## Fixes\n\n- Claude Code processes showed their version number (2.1.325) as their name.\n- CPU could read \"10.0%\" instead of \"10%\".\n\nRequires macOS 26 or later on Apple silicon.\n\n## Install\n\n```sh\ncurl -fsSL https://raw.githubusercontent.com/chengffei/rill/main/install.sh | bash\n```\n\nOr download `Rill-0.8.0.dmg` below and drag Rill into Applications. Rill is signed but not notarized: on first launch, close the warning, then click **Open Anyway** in *System Settings › Privacy & Security*. Existing users can use **Check for Updates…**.\n"
+  },
+  {
+   "tag": "v0.7.0",
+   "date": "2026-11-09",
+   "url": "https://github.com/chengffei/rill/releases/tag/v0.7.0",
+   "body": "First public release of Rill: live charger, battery and per-app power in your Mac's menu bar.\n\n## What's in it\n\n- **Menu bar** battery with optional live watts.\n- **Panel** with an energy flow diagram, a 10-minute power chart, and apps using significant energy.\n- **Window** with four pages: Overview, Apps (energy, CPU and memory per app; quit, force quit, not-responding detection), History (1 hour to 7 days), Battery & Charger.\n- **Check for Updates…** and **Report an Issue…** in the menu. The update check is manual and is the only time Rill goes online.\n- English and 简体中文; light, dark or system appearance.\n\nRequires macOS 26 or later on Apple silicon.\n\n## Install\n\n```sh\ncurl -fsSL https://raw.githubusercontent.com/chengffei/rill/main/install.sh | bash\n```\n\nOr download `Rill-0.7.0.dmg` below and drag Rill into Applications. Rill is signed but not notarized: on first launch, close the warning, then click **Open Anyway** in *System Settings › Privacy & Security*.\n"
+  }
+ ],
+ "shanhai": [
+  {
+   "tag": "v0.1.0",
+   "date": "2026-11-08",
+   "url": "https://github.com/chengffei/shanhai/releases/tag/v0.1.0",
+   "body": "山海第一个版本：原生 macOS 中文地球仪，全部数据离线。\n\n## 功能\n\n- 四种风格：普通、地形（卫星影像加立体浮雕）、复古、黑金\n- 3D 倾斜视角看山脉起伏\n- 点选国家和 4468 个省级区，看简介、风土人情、历史、大事和名人\n- 季风模拟：逐月地面风、降水、季风区、雨带中心线，可播放、可拖动\n- 搜索国家、省份、城市\n\n## 安装\n\n需要 macOS 26 和 Apple 芯片。\n\n```sh\ncurl -fsSL https://raw.githubusercontent.com/chengffei/shanhai/main/install.sh | bash\n```\n\n也可以下载下面的 dmg。App 用开发者证书签名，没有经过 Apple 公证，dmg 版第一次打开要到「系统设置 › 隐私与安全性」里点「仍要打开」。\n\n卫星影像来自 EOX Sentinel-2 cloudless 2020（CC BY-NC-SA 4.0），仅限非商业使用。\n"
+  }
+ ]
+}
