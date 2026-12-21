@@ -153,6 +153,12 @@
  ],
  "winnow": [
   {
+   "tag": "v0.5.0",
+   "date": "2026-12-21",
+   "url": "https://github.com/chengffei/winnow/releases/tag/v0.5.0",
+   "body": "## New\n\n- **Space Used.** See what takes up the space in a folder, a drive or the whole Mac, as rings. The middle is the folder you are in; each ring further out is one level deeper. Click a ring to go in, the middle to go back up, or use the path above.\n  - Sizes are what files occupy on disk, hidden files included. Other mounted volumes are not counted twice, and a drive that stops answering does not hold up Stop.\n  - Show any item in Finder or move it to the Trash, after a confirmation.\n- **History.** Every past scan in one list, searchable by location. Open its results again, or fill New Scan with the same locations and settings. History can be turned off.\n\n## New look\n\n- Redesigned for Liquid Glass. Page actions sit on glass at the foot of the window, a scan's back button and list switch are in the toolbar, and content is grouped in soft cards instead of boxes and lines.\n- New Scan reads like System Settings: switches for what to find, a choice for how to compare, and the extra conditions folded into one card.\n- The sidebar is split into Clean Up and Organize. Check All and Uncheck All are one button.\n\n## Macs\n\n- **Now also on Intel.** Two downloads: `Winnow-0.5.0.dmg` is universal and runs on any Mac; `Winnow-0.5.0-AppleSilicon.dmg` is about half the size and runs only on Apple silicon. The install script picks the right one.\n  - czkawka publishes no Intel build for macOS, so the universal app carries one built from the same 12.0.2 source.\n- **Requires macOS 26 or later** (was 14), for Liquid Glass. On older systems, stay on 0.4.0.\n\n## Install\n\n```sh\ncurl -fsSL https://raw.githubusercontent.com/chengffei/winnow/main/install.sh | bash\n```\n\nOr download a disk image below: `Winnow-0.5.0.dmg` (universal) or `Winnow-0.5.0-AppleSilicon.dmg` (Apple silicon only). macOS 26 or later.\n"
+  },
+  {
    "tag": "v0.4.0",
    "date": "2026-11-15",
    "url": "https://github.com/chengffei/winnow/releases/tag/v0.4.0",

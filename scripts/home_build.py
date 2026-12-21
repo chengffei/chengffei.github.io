@@ -23,11 +23,18 @@ SITE = "https://chengffei.github.io/"
 CACHE = Path(__file__).with_name("home-data.json")
 TODAY = datetime.date.today()
 
-# The About section stays out until Felix approves the text (2026-12-21: draft sent for review).
-SHOW_ABOUT = False
-ABOUT = {
-    "en": "",
-    "zh": "",
+# 「为什么做这些」：中文是 Felix 2026-12-21 逐句定稿的，改动要先问他；英文按中文译。
+WHY = {
+    "zh": ["好用的东西，多半是从一处不顺手开始的。",
+           "这里的每个应用，都起于一个具体的需要：一本想安静读完的书，一张要马上发出去的截图，一块越用越满的硬盘。",
+           "技术总在变，软件也越来越好写。人的需要却没怎么变过：书要读得安稳，东西要找得到，手边的工具要顺手。",
+           "做出来不难了，难的是想清楚该做什么。值得做的事其实不多，认准了，就慢慢把它做好。",
+           "代码都公开着。你若也有一处不顺手，可以从这里接着往下做。"],
+    "en": ["Good tools usually start with something that didn’t feel right.",
+           "Every app here began with a plain need: a book to read in peace, a screenshot to send right now, a disk that keeps filling up.",
+           "Technology keeps changing, and software gets easier to write. What people need has hardly changed: a book that reads well, things you can find, tools that sit well in the hand.",
+           "Building is no longer the hard part. Knowing what to build is. Few things are worth making; once you find one, take your time and make it well.",
+           "The code is all public. If something doesn’t feel right to you either, you can pick it up from here."],
 }
 
 # Apps with a website: name, short tag per language, site path, repo, and where the site's pages are.
@@ -316,26 +323,10 @@ GLASS = """
   .shipped .what { color: var(--muted); font-size: 15px; display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .shipped time { color: var(--muted); font-size: 14px; white-space: nowrap; }
 
-  .why { padding-top: 112px; text-align: center; }
-  .why .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 40px; }
-  .why blockquote { max-width: 860px; margin: 0 auto 48px; }
-  .why blockquote p { font-size: clamp(30px, 5vw, 52px); line-height: 1.15; letter-spacing: -.02em; font-weight: 600; margin: 0; }
-  .why .sig { font-size: 15px; color: var(--muted); margin: 0; }
-  .why .dots { display: none; }
-  .why.live { height: 300vh; padding-top: 0; max-width: none; }
-  .why.live .stage { position: sticky; top: 0; height: 100vh; overflow: hidden; }
-  .why.live .eyebrow { position: absolute; top: 16vh; left: 0; right: 0; margin: 0; }
-  .why.live blockquote { position: absolute; top: 50%; left: 24px; right: 24px; margin: 0 auto; opacity: 0; transform: translateY(-40%); transition: opacity .5s, transform .5s; }
-  .why.live blockquote.on { opacity: 1; transform: translateY(-50%); }
-  .why.live .w { color: rgba(29,29,31,.18); transition: color .6s cubic-bezier(.2,.7,.2,1); }
-  .why.live blockquote.on .w { color: var(--ink); }
-  .why.live .sig { position: absolute; bottom: 16vh; left: 0; right: 0; }
-  .why.live .dots { display: flex; flex-direction: column; gap: 10px; position: absolute; right: 24px; top: 50%; transform: translateY(-50%); }
-  .why .dots i { width: 6px; height: 6px; border-radius: 50%; background: rgba(29,29,31,.2); transition: background .3s; }
-  .why .dots i.on { background: var(--ink); }
-  .about { max-width: 760px; margin: 0 auto; border-radius: 22px; padding: 32px; display: flex; gap: 24px; align-items: flex-start; }
-  .about img { width: 72px; height: 72px; flex: none; }
-  .about p { margin: 0; font-size: 17px; }
+  .essay { max-width: 640px; margin: 36px auto 0; }
+  .essay p { font-size: 19px; line-height: 1.9; margin: 0 0 1.3em; color: #2c2c2e; }
+  .essay p:first-child { font-size: 22px; font-weight: 600; color: var(--ink); }
+  .essay img { margin: 40px 0 0; opacity: .9; }
 
   footer { text-align: center; color: var(--muted); font-size: 14px; padding: 96px 24px 56px; }
   footer a { color: var(--green); }
@@ -352,33 +343,6 @@ GLOBE = ('<svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><g 
          '<circle cx="8" cy="8" r="6.4"/><ellipse cx="8" cy="8" rx="2.8" ry="6.4"/><path d="M1.6 8h12.8M2.6 4.8h10.8M2.6 11.2h10.8"/></g></svg>')
 
 SCRIPTS = r"""<script>
-(() => {
-  const s = document.querySelector('.why');
-  if (!s || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  s.classList.add('live');
-  const qs = [...s.querySelectorAll('blockquote')], dots = [...s.querySelectorAll('.dots i')];
-  const cjk = '　-〿一-鿿＀-￯';
-  const re = new RegExp('[' + cjk + ']|[^\\s' + cjk + ']+\\s*|\\s+', 'g');
-  qs.forEach(q => {
-    const p = q.querySelector('p');
-    p.innerHTML = p.textContent.match(re).map((t, k) => '<span class="w" style="transition-delay:' + k * 60 + 'ms">' + t + '</span>').join('');
-  });
-  let cur = -1, raf = 0;
-  const tick = () => {
-    raf = 0;
-    const r = s.getBoundingClientRect();
-    const i = Math.floor(Math.min(Math.max(-r.top / (r.height - innerHeight), 0), .999) * qs.length);
-    if (i === cur) return;
-    cur = i;
-    qs.forEach((q, k) => q.classList.toggle('on', k === i));
-    dots.forEach((d, k) => d.classList.toggle('on', k === i));
-  };
-  addEventListener('scroll', () => { raf ||= requestAnimationFrame(tick); }, { passive: true });
-  addEventListener('resize', tick);
-  tick();
-})();
-</script>
-<script>
 // The app sites come in eight languages; this page only in English and Chinese.
 // Point the app links at the visitor's language when it is one of the other six.
 (() => {
@@ -455,11 +419,7 @@ def build(lang, data, rel):
         f'<span><b>{esc(name(k))} {esc(r["tag"].lstrip("v"))}</b><span class="what">{esc(headline(r["body"], lang))}</span></span>'
         f'<time datetime="{d}">{esc(short_date(d, lang))}</time></a>' for d, k, r in feed)
 
-    quotes = "".join(f"<blockquote><p>{esc(q)}</p></blockquote>" for q in t["quotes"])
-    about = ""
-    if SHOW_ABOUT and ABOUT[lang]:
-        about = (f'<section class="wrap"><h2 class="section">{esc(t["about_h"])}</h2>'
-                 f'<div class="about glass"><img src="{img("seal.svg", lang)}" width="72" height="72" alt="Felix Atelier seal"><p>{esc(ABOUT[lang])}</p></div></section>')
+    why = "".join(f"<p>{esc(p)}</p>" for p in WHY[lang])
 
     items = [{"@type": "ListItem", "position": i + 1, "item": {
         "@type": "SoftwareApplication", "name": data[k]["name"], "url": SITE + (APPS[k]["href"]["en"] if isinstance(APPS[k]["href"], dict) else APPS[k]["href"]),
@@ -470,7 +430,7 @@ def build(lang, data, rel):
     ld = [
         {"@context": "https://schema.org", "@type": "ItemList", "name": t["title"], "inLanguage": "en" if lang == "en" else "zh-Hans", "itemListElement": items},
         {"@context": "https://schema.org", "@type": "Person", "name": "Felix", "alternateName": "Felix Atelier", "url": SITE,
-         "image": SITE + "images/seal.svg", "jobTitle": "Product manager", "sameAs": ["https://github.com/chengffei"]},
+         "image": SITE + "images/seal.svg", "sameAs": ["https://github.com/chengffei"]},
     ]
     ld_html = "".join('<script type="application/ld+json">\n' + json.dumps(d, ensure_ascii=False, indent=2) + "\n</script>\n" for d in ld)
 
@@ -525,14 +485,9 @@ def build(lang, data, rel):
   <div class="shipped glass">{shipped}</div>
 </section>
 <section class="wrap why">
-  <div class="stage">
-    <h2 class="eyebrow">{esc(t['why'])}</h2>
-    {quotes}
-    <p class="sig">{esc(t['sig'])}</p>
-    <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
-  </div>
+  <h2 class="section">{esc(t['why'])}</h2>
+  <div class="essay">{why}<img src="{img('seal.svg', lang)}" width="56" height="56" alt="Felix Atelier"></div>
 </section>
-{about}
 </main>
 <footer>{t['footer']} <time datetime="{TODAY.isoformat()}">{date_label(TODAY.isoformat(), lang)}</time></footer>
 {SCRIPTS}

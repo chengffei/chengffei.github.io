@@ -8,7 +8,7 @@
 - [Nib](https://chengffei.github.io/nib/llms.txt): A free, open-source Mac app that shows Markdown as a page you can edit in place, with a fast terminal beside it for Claude Code and other command-line agents. Version 0.15.0. macOS 15 or later (Apple silicon).
 - [Clip](https://chengffei.github.io/clip/llms.txt): A free, open-source Mac screenshot tool with annotation, region recording and on-device OCR, plus a built-in MCP server that lets Claude and other AI clients capture the screen, read text and read window structure. It never uploads anything and collects no data. Version 0.12.1. macOS 14 or later.
 - [Uptick](https://chengffei.github.io/uptick/llms.txt): A free, open-source Mac app updater. It finds updates for installed apps from the Mac App Store, Sparkle feeds, Electron update feeds, GitHub releases, Homebrew Cask and Installomator, verifies each download, and installs it. Version 0.8.0. macOS 14 or later.
-- [Winnow](https://chengffei.github.io/winnow/llms.txt): A free, open-source macOS app that finds duplicate files and empty folders, cleans up file names and unwraps nested folders, including on SMB and NAS drives. Version 0.4.0. macOS 14 or later.
+- [Winnow](https://chengffei.github.io/winnow/llms.txt): A free, open-source macOS app that finds duplicate files and empty folders, cleans up file names and unwraps nested folders, including on SMB and NAS drives. Version 0.5.0. macOS 26 or later.
 - [Rill](https://chengffei.github.io/rill/llms.txt): A free, open-source macOS menu bar app that shows live charger, battery and system power, per-app energy and memory, and power history. Version 0.9.0. macOS 26 or later.
 - [Shanhai](https://chengffei.github.io/shanhai/llms.txt): A free, open-source macOS globe: click any province worldwide to read its overview, customs, history and notable people, with 3D terrain and a monsoon simulation. Chinese interface. Version 0.1.0. macOS 26 or later.
 
@@ -23,7 +23,7 @@
 
 ## About
 
-Felix is a product manager in energy storage and the first user of every app here. AI didn't make software obsolete; it made it possible for anyone to build it. The apps are open source because software is worth building, for him and for everyone. Paid features may come one day; the free version stays, forever.
+Good tools usually start with something that didn't feel right. Every app here began with a plain need. Software gets easier to write, but what people need has hardly changed, so knowing what to build matters more than being able to build it: few things are worth making, and those are made slowly and well. The code is all public; anyone can pick it up from here.
 
 ## Links
 

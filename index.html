@@ -114,8 +114,8 @@
         "name": "Winnow",
         "url": "https://chengffei.github.io/winnow/",
         "description": "A free, open-source macOS app that finds duplicate files and empty folders, cleans up file names and unwraps nested folders, including on SMB and NAS drives.",
-        "operatingSystem": "macOS 14 or later",
-        "softwareVersion": "0.4.0",
+        "operatingSystem": "macOS 26 or later",
+        "softwareVersion": "0.5.0",
         "isAccessibleForFree": true,
         "offers": {
           "@type": "Offer",
@@ -174,7 +174,6 @@
   "alternateName": "Felix Atelier",
   "url": "https://chengffei.github.io/",
   "image": "https://chengffei.github.io/images/seal.svg",
-  "jobTitle": "Product manager",
   "sameAs": [
     "https://github.com/chengffei"
   ]
@@ -269,26 +268,10 @@
   .shipped .what { color: var(--muted); font-size: 15px; display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .shipped time { color: var(--muted); font-size: 14px; white-space: nowrap; }
 
-  .why { padding-top: 112px; text-align: center; }
-  .why .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 40px; }
-  .why blockquote { max-width: 860px; margin: 0 auto 48px; }
-  .why blockquote p { font-size: clamp(30px, 5vw, 52px); line-height: 1.15; letter-spacing: -.02em; font-weight: 600; margin: 0; }
-  .why .sig { font-size: 15px; color: var(--muted); margin: 0; }
-  .why .dots { display: none; }
-  .why.live { height: 300vh; padding-top: 0; max-width: none; }
-  .why.live .stage { position: sticky; top: 0; height: 100vh; overflow: hidden; }
-  .why.live .eyebrow { position: absolute; top: 16vh; left: 0; right: 0; margin: 0; }
-  .why.live blockquote { position: absolute; top: 50%; left: 24px; right: 24px; margin: 0 auto; opacity: 0; transform: translateY(-40%); transition: opacity .5s, transform .5s; }
-  .why.live blockquote.on { opacity: 1; transform: translateY(-50%); }
-  .why.live .w { color: rgba(29,29,31,.18); transition: color .6s cubic-bezier(.2,.7,.2,1); }
-  .why.live blockquote.on .w { color: var(--ink); }
-  .why.live .sig { position: absolute; bottom: 16vh; left: 0; right: 0; }
-  .why.live .dots { display: flex; flex-direction: column; gap: 10px; position: absolute; right: 24px; top: 50%; transform: translateY(-50%); }
-  .why .dots i { width: 6px; height: 6px; border-radius: 50%; background: rgba(29,29,31,.2); transition: background .3s; }
-  .why .dots i.on { background: var(--ink); }
-  .about { max-width: 760px; margin: 0 auto; border-radius: 22px; padding: 32px; display: flex; gap: 24px; align-items: flex-start; }
-  .about img { width: 72px; height: 72px; flex: none; }
-  .about p { margin: 0; font-size: 17px; }
+  .essay { max-width: 640px; margin: 36px auto 0; }
+  .essay p { font-size: 19px; line-height: 1.9; margin: 0 0 1.3em; color: #2c2c2e; }
+  .essay p:first-child { font-size: 22px; font-weight: 600; color: var(--ink); }
+  .essay img { margin: 40px 0 0; opacity: .9; }
 
   footer { text-align: center; color: var(--muted); font-size: 14px; padding: 96px 24px 56px; }
   footer a { color: var(--green); }
@@ -310,7 +293,7 @@
   <div class="dock glass"><a href="#leaf"><img src="images/leaf.png" width="64" height="64" alt="Leaf"><span>Leaf</span></a><a href="#nib"><img src="images/nib.png" width="64" height="64" alt="Nib"><span>Nib</span></a><a href="#clip"><img src="images/clip.png" width="64" height="64" alt="Clip"><span>Clip</span></a><a href="#uptick"><img src="images/uptick.png" width="64" height="64" alt="Uptick"><span>Uptick</span></a><a href="#winnow"><img src="images/winnow.png" width="64" height="64" alt="Winnow"><span>Winnow</span></a><a href="#rill"><img src="images/rill.png" width="64" height="64" alt="Rill"><span>Rill</span></a><a href="#shanhai"><img src="images/shanhai.png" width="64" height="64" alt="Shanhai"><span>Shanhai</span></a></div>
 </header>
 <section class="wrap" id="apps">
-<h3 class="group">Read and write</h3><div class="grid"><a class="card glass" id="leaf" href="leaf/"><div class="head"><img src="images/leaf.png" width="64" height="64" alt="Leaf app icon"><div><h3>Leaf</h3><p class="kind">Ebook reader for EPUB, MOBI and TXT</p></div></div><div><p>A fast, native Mac ebook reader that quits when you close it. Opens EPUB, MOBI, AZW3, PDF, FB2, CBZ and TXT. No library, no account.</p><p class="meta">Version 0.5.4 · Updated Dec 21 · Free · GPL-3.0 · macOS 15 or later</p></div></a><a class="card glass" id="nib" href="nib/"><div class="head"><img src="images/nib.png" width="64" height="64" alt="Nib app icon"><div><h3>Nib</h3><p class="kind">Read what AI writes</p></div></div><div><p>Shows Markdown as a page you can edit in place, with a fast terminal beside it for Claude Code and other command-line agents.</p><p class="meta">Version 0.15.0 · Updated Dec 17 · Free · GPL-3.0 · macOS 15 or later</p></div></a></div><h3 class="group">Capture</h3><div class="grid one"><a class="card glass" id="clip" href="clip/"><div class="head"><img src="images/clip.png" width="64" height="64" alt="Clip app icon"><div><h3>Clip</h3><p class="kind">Screenshots, recording, OCR and MCP</p></div></div><div><p>Screenshot tool with annotation, region recording and on-device OCR, plus a built-in MCP server that lets Claude and other AI clients capture the screen, read text and read window structure.</p><p class="meta">Version 0.12.1 · Updated Dec 6 · Free · GPL-3.0 · macOS 14 or later</p></div></a></div><h3 class="group">Look after your Mac</h3><div class="grid three"><a class="card glass" id="uptick" href="uptick/"><div class="head"><img src="images/uptick.png" width="64" height="64" alt="Uptick app icon"><div><h3>Uptick</h3><p class="kind">App updater, the MacUpdater successor</p></div></div><div><p>App updater. It finds updates for installed apps from the Mac App Store, Sparkle feeds, Electron update feeds, GitHub releases, Homebrew Cask and Installomator, verifies each download, and installs it.</p><p class="meta">Version 0.8.0 · Updated Dec 19 · Free · GPL-3.0 · macOS 14 or later</p></div></a><a class="card glass" id="winnow" href="winnow/"><div class="head"><img src="images/winnow.png" width="64" height="64" alt="Winnow app icon"><div><h3>Winnow</h3><p class="kind">Duplicate files and folder cleanup</p></div></div><div><p>Finds duplicate files and empty folders, cleans up file names and unwraps nested folders, including on SMB and NAS drives.</p><p class="meta">Version 0.4.0 · Updated Nov 15 · Free · GPL-3.0 · macOS 14 or later</p></div></a><a class="card glass" id="rill" href="rill/"><div class="head"><img src="images/rill.png" width="64" height="64" alt="Rill app icon"><div><h3>Rill</h3><p class="kind">Power and energy monitor for MacBook</p></div></div><div><p>Shows live charger, battery and system power, per-app energy and memory, and power history.</p><p class="meta">Version 0.9.0 · Updated Nov 26 · Free · GPL-3.0 · macOS 26 or later</p></div></a></div>
+<h3 class="group">Read and write</h3><div class="grid"><a class="card glass" id="leaf" href="leaf/"><div class="head"><img src="images/leaf.png" width="64" height="64" alt="Leaf app icon"><div><h3>Leaf</h3><p class="kind">Ebook reader for EPUB, MOBI and TXT</p></div></div><div><p>A fast, native Mac ebook reader that quits when you close it. Opens EPUB, MOBI, AZW3, PDF, FB2, CBZ and TXT. No library, no account.</p><p class="meta">Version 0.5.4 · Updated Dec 21 · Free · GPL-3.0 · macOS 15 or later</p></div></a><a class="card glass" id="nib" href="nib/"><div class="head"><img src="images/nib.png" width="64" height="64" alt="Nib app icon"><div><h3>Nib</h3><p class="kind">Read what AI writes</p></div></div><div><p>Shows Markdown as a page you can edit in place, with a fast terminal beside it for Claude Code and other command-line agents.</p><p class="meta">Version 0.15.0 · Updated Dec 17 · Free · GPL-3.0 · macOS 15 or later</p></div></a></div><h3 class="group">Capture</h3><div class="grid one"><a class="card glass" id="clip" href="clip/"><div class="head"><img src="images/clip.png" width="64" height="64" alt="Clip app icon"><div><h3>Clip</h3><p class="kind">Screenshots, recording, OCR and MCP</p></div></div><div><p>Screenshot tool with annotation, region recording and on-device OCR, plus a built-in MCP server that lets Claude and other AI clients capture the screen, read text and read window structure.</p><p class="meta">Version 0.12.1 · Updated Dec 6 · Free · GPL-3.0 · macOS 14 or later</p></div></a></div><h3 class="group">Look after your Mac</h3><div class="grid three"><a class="card glass" id="uptick" href="uptick/"><div class="head"><img src="images/uptick.png" width="64" height="64" alt="Uptick app icon"><div><h3>Uptick</h3><p class="kind">App updater, the MacUpdater successor</p></div></div><div><p>App updater. It finds updates for installed apps from the Mac App Store, Sparkle feeds, Electron update feeds, GitHub releases, Homebrew Cask and Installomator, verifies each download, and installs it.</p><p class="meta">Version 0.8.0 · Updated Dec 19 · Free · GPL-3.0 · macOS 14 or later</p></div></a><a class="card glass" id="winnow" href="winnow/"><div class="head"><img src="images/winnow.png" width="64" height="64" alt="Winnow app icon"><div><h3>Winnow</h3><p class="kind">Duplicate files and folder cleanup</p></div></div><div><p>Finds duplicate files and empty folders, cleans up file names and unwraps nested folders, including on SMB and NAS drives.</p><p class="meta">Version 0.5.0 · Updated Dec 21 · Free · GPL-3.0 · macOS 26 or later</p></div></a><a class="card glass" id="rill" href="rill/"><div class="head"><img src="images/rill.png" width="64" height="64" alt="Rill app icon"><div><h3>Rill</h3><p class="kind">Power and energy monitor for MacBook</p></div></div><div><p>Shows live charger, battery and system power, per-app energy and memory, and power history.</p><p class="meta">Version 0.9.0 · Updated Nov 26 · Free · GPL-3.0 · macOS 26 or later</p></div></a></div>
 <h3 class="group">More</h3>
 <div class="more"><a class="glass" id="shanhai" href="shanhai/en/"><img src="images/shanhai.png" width="48" height="48" alt=""><div><h3>Shanhai<span>3D globe, Chinese interface</span></h3><p>Globe: click any province worldwide to read its overview, customs, history and notable people, with 3D terrain and a monsoon simulation. Chinese interface.</p><p class="meta">Version 0.1.0 · Updated Nov 8 · Free · GPL-3.0 · macOS 26 or later</p></div></a><a class="glass" href="spool/"><img src="images/spool.png" width="48" height="48" alt=""><div><h3>Spool<span>Chrome extension</span></h3><p>Finds the videos a page loads and saves each one as a file: MP4, HLS, DASH, and bilibili at your account’s best quality.</p><p class="meta">Free · MIT · Chrome and Edge</p></div></a><a class="glass" href="https://github.com/chengffei/chrome-extensions/tree/main/lodestone"><img src="images/lodestone.png" width="48" height="48" alt=""><div><h3>Lodestone<span>Chrome extension</span></h3><p>Lists the magnet links on a page, guesses what each one is, and copies or finds it in one click.</p><p class="meta">Free · MIT · Chrome and Quark</p></div></a><a class="glass" href="https://github.com/chengffei/kindle-kit"><img src="images/kindle-kit.png" width="48" height="48" alt=""><div><h3>kindle-kit<span>Kindle wallpapers</span></h3><p>Twelve E Ink wallpapers for Kindle Paperwhite 5 in 16 exact gray levels, plus KOReader setup notes.</p><p class="meta">Free · MIT and CC BY 4.0</p></div></a></div>
 </section>
@@ -322,46 +305,14 @@
 <section class="wrap">
   <h2 class="section">Recently shipped</h2>
   <p class="section-lead">Straight from GitHub releases.</p>
-  <div class="shipped glass"><a href="https://github.com/chengffei/leaf/releases/tag/v0.5.4"><img src="images/leaf.png" width="40" height="40" alt=""><span><b>Leaf 0.5.4</b><span class="what">TXT chapters; Saved positions</span></span><time datetime="2026-12-21">Dec 21</time></a><a href="https://github.com/chengffei/uptick/releases/tag/v0.8.0"><img src="images/uptick.png" width="40" height="40" alt=""><span><b>Uptick 0.8.0</b><span class="what">Ignore apps and versions</span></span><time datetime="2026-12-19">Dec 19</time></a><a href="https://github.com/chengffei/leaf/releases/tag/v0.5.3"><img src="images/leaf.png" width="40" height="40" alt=""><span><b>Leaf 0.5.3</b><span class="what">TXT; Override the book&#x27;s styles</span></span><time datetime="2026-12-19">Dec 19</time></a><a href="https://github.com/chengffei/uptick/releases/tag/v0.7.0"><img src="images/uptick.png" width="40" height="40" alt=""><span><b>Uptick 0.7.0</b><span class="what">More apps covered; Updates</span></span><time datetime="2026-12-17">Dec 17</time></a><a href="https://github.com/chengffei/nib/releases/tag/v0.15.0"><img src="images/nib.png" width="40" height="40" alt=""><span><b>Nib 0.15.0</b><span class="what">No more window-wide title bar; Glass</span></span><time datetime="2026-12-17">Dec 17</time></a><a href="https://github.com/chengffei/nib/releases/tag/v0.14.0"><img src="images/nib.png" width="40" height="40" alt=""><span><b>Nib 0.14.0</b><span class="what">Quick view</span></span><time datetime="2026-12-16">Dec 16</time></a></div>
+  <div class="shipped glass"><a href="https://github.com/chengffei/leaf/releases/tag/v0.5.4"><img src="images/leaf.png" width="40" height="40" alt=""><span><b>Leaf 0.5.4</b><span class="what">TXT chapters; Saved positions</span></span><time datetime="2026-12-21">Dec 21</time></a><a href="https://github.com/chengffei/winnow/releases/tag/v0.5.0"><img src="images/winnow.png" width="40" height="40" alt=""><span><b>Winnow 0.5.0</b><span class="what">Space Used; History</span></span><time datetime="2026-12-21">Dec 21</time></a><a href="https://github.com/chengffei/uptick/releases/tag/v0.8.0"><img src="images/uptick.png" width="40" height="40" alt=""><span><b>Uptick 0.8.0</b><span class="what">Ignore apps and versions</span></span><time datetime="2026-12-19">Dec 19</time></a><a href="https://github.com/chengffei/leaf/releases/tag/v0.5.3"><img src="images/leaf.png" width="40" height="40" alt=""><span><b>Leaf 0.5.3</b><span class="what">TXT; Override the book&#x27;s styles</span></span><time datetime="2026-12-19">Dec 19</time></a><a href="https://github.com/chengffei/uptick/releases/tag/v0.7.0"><img src="images/uptick.png" width="40" height="40" alt=""><span><b>Uptick 0.7.0</b><span class="what">More apps covered; Updates</span></span><time datetime="2026-12-17">Dec 17</time></a><a href="https://github.com/chengffei/nib/releases/tag/v0.15.0"><img src="images/nib.png" width="40" height="40" alt=""><span><b>Nib 0.15.0</b><span class="what">No more window-wide title bar; Glass</span></span><time datetime="2026-12-17">Dec 17</time></a></div>
 </section>
 <section class="wrap why">
-  <div class="stage">
-    <h2 class="eyebrow">Why I build these</h2>
-    <blockquote><p>AI didn’t kill software. It let anyone build it.</p></blockquote><blockquote><p>Every app here had the same first user. Me.</p></blockquote><blockquote><p>Free stays free. Forever.</p></blockquote>
-    <p class="sig">Felix, PM by day, builder by night</p>
-    <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
-  </div>
+  <h2 class="section">Why I build these</h2>
+  <div class="essay"><p>Good tools usually start with something that didn’t feel right.</p><p>Every app here began with a plain need: a book to read in peace, a screenshot to send right now, a disk that keeps filling up.</p><p>Technology keeps changing, and software gets easier to write. What people need has hardly changed: a book that reads well, things you can find, tools that sit well in the hand.</p><p>Building is no longer the hard part. Knowing what to build is. Few things are worth making; once you find one, take your time and make it well.</p><p>The code is all public. If something doesn’t feel right to you either, you can pick it up from here.</p><img src="images/seal.svg" width="56" height="56" alt="Felix Atelier"></div>
 </section>
-
 </main>
 <footer>Made by <a href="https://github.com/chengffei">Felix Atelier</a> · All source code on <a href="https://github.com/chengffei">GitHub</a> · Last updated <time datetime="2026-12-21">21 December 2026</time></footer>
-<script>
-(() => {
-  const s = document.querySelector('.why');
-  if (!s || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  s.classList.add('live');
-  const qs = [...s.querySelectorAll('blockquote')], dots = [...s.querySelectorAll('.dots i')];
-  const cjk = '　-〿一-鿿＀-￯';
-  const re = new RegExp('[' + cjk + ']|[^\\s' + cjk + ']+\\s*|\\s+', 'g');
-  qs.forEach(q => {
-    const p = q.querySelector('p');
-    p.innerHTML = p.textContent.match(re).map((t, k) => '<span class="w" style="transition-delay:' + k * 60 + 'ms">' + t + '</span>').join('');
-  });
-  let cur = -1, raf = 0;
-  const tick = () => {
-    raf = 0;
-    const r = s.getBoundingClientRect();
-    const i = Math.floor(Math.min(Math.max(-r.top / (r.height - innerHeight), 0), .999) * qs.length);
-    if (i === cur) return;
-    cur = i;
-    qs.forEach((q, k) => q.classList.toggle('on', k === i));
-    dots.forEach((d, k) => d.classList.toggle('on', k === i));
-  };
-  addEventListener('scroll', () => { raf ||= requestAnimationFrame(tick); }, { passive: true });
-  addEventListener('resize', tick);
-  tick();
-})();
-</script>
 <script>
 // The app sites come in eight languages; this page only in English and Chinese.
 // Point the app links at the visitor's language when it is one of the other six.
