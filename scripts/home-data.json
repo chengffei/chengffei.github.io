@@ -77,6 +77,12 @@
  ],
  "clip": [
   {
+   "tag": "v0.13.1",
+   "date": "2026-12-25",
+   "url": "https://github.com/chengffei/clip/releases/tag/v0.13.1",
+   "body": "## What's new\n\n- **Clip stops waiting when your AI does.** If an AI client cancels or quits while it waits for you to take a screenshot, your next screenshot goes to your clipboard again. Before, it could go to the departed client for up to 5 minutes.\n- **Double-tap ⌘ works during AI requests**, as the prompt says, even with a custom screenshot shortcut.\n- **Turning off AI access deletes every image kept for AI clients**, including the ones they captured.\n- AI clients now learn which marks could not be drawn on an image, and why.\n- A failed AI capture is tried once more. If the display is off or the Mac is locked, the client is told so.\n\nIf an AI client is already running, restart its session to use the new version.\n\n---\n\n## 更新内容\n\n- **AI 不等了，Clip 也停止等待**：AI 客户端在等你截图时取消或退出，下一张截图照常进剪贴板。以前最长 5 分钟内，图可能发给已经退出的客户端。\n- **AI 请你截图时，双击 ⌘ 一直有效**：改过截图快捷键，也能按提示操作。\n- **关掉 AI 访问会删除为它保留的所有图片**，包括它自己截的图。\n- AI 会知道哪些标注没画到图上，以及原因。\n- AI 截图失败会自动重试一次；屏幕关闭或 Mac 锁定时，会直接告诉它原因。\n\n如果 AI 客户端正在运行，重开会话后才会用上新版本。\n"
+  },
+  {
    "tag": "v0.13.0",
    "date": "2026-12-25",
    "url": "https://github.com/chengffei/clip/releases/tag/v0.13.0",
@@ -105,12 +111,6 @@
    "date": "2026-11-28",
    "url": "https://github.com/chengffei/clip/releases/tag/v0.10.0",
    "body": "## What's new\n\n- **Let your AI see your screen.** Clip now has a built-in MCP server for Claude Code and other AI clients. Say \"look at the screenshot I just took\" and it gets your latest capture with your annotations; it can ask you to frame a region, capture screens, windows or short sequences, read text with line positions, read a window's buttons and text, and pin a marked-up image back on your screen. Read-only, local, off until you turn it on in Settings › General. Set up with `claude mcp add clip -- /Applications/Clip.app/Contents/MacOS/Clip mcp`.\n- **Last selection.** Press L while capturing to reuse the previous selection: same screen, position and size.\n- **See-through pins.** Right-click a pin for Opacity, or press 1–9 (0 for 100%). Click Through lets clicks reach the window underneath, so you can trace over a design; restore it from the menu bar.\n- **Pin the clipboard.** Pin Clipboard Image in the menu bar (and an optional shortcut) pins copied image data or an image file from Finder.\n- **Show keys and clicks.** Turn it on in Settings › Recording and recordings show each click and shortcut. Plain typing is never shown.\n\n## 更新内容\n\n- **让 AI 看你的屏幕**：Clip 内置 MCP 服务，Claude Code 等 AI 客户端可以直接取你刚截的图（带标注），请你框选要看的地方，截屏幕、窗口或连拍几张，识别文字并给出每行位置，读取窗口里的按钮和文字，还能把标注好的图钉到你屏幕上。只读、在本机、默认关闭，在「设置 › 通用」打开。接入命令：`claude mcp add clip -- /Applications/Clip.app/Contents/MacOS/Clip mcp`。\n- **上次选区**：截图时按 L，套用上次选区的屏幕、位置和大小。\n- **半透明钉图**：右键钉图选不透明度，或按 1 到 9（0 回到 100%）。鼠标穿透后点击会落到下面的窗口，可以盖在页面上对照设计稿，在菜单栏恢复。\n- **钉住剪贴板图片**：菜单栏的「钉住剪贴板图片」（可设快捷键）能钉住复制的图片，或在访达里复制的图片文件。\n- **显示按键与点击**：在「设置 › 录屏」打开后，录屏里会画出每次点击和快捷键。普通打字不会显示。\n"
-  },
-  {
-   "tag": "v0.9.0",
-   "date": "2026-11-26",
-   "url": "https://github.com/chengffei/clip/releases/tag/v0.9.0",
-   "body": "## What's new\n\n- **Edge loupe.** Drag any edge or corner of a selection and a loupe shows the pixels under it, with a pixel grid and the outside dimmed, so small captures line up exactly.\n- **Arrow-key nudging.** In the editor, arrow keys move the selection one point, ⌘ + arrow moves its right or bottom edge, and ⇧ makes either step ten points.\n- **Lighter frame.** The selection frame is now a thin two-tone dashed line instead of a heavy solid one.\n- **Fewer accidental captures.** Double-tap ⌘ now needs two quick taps. Holding ⌘ for a shortcut, letting go and pressing again no longer starts a capture, and neither does key chatter or ⌘ + scroll.\n\n## 更新内容\n\n- **拖边放大镜**：拖动选区的边或角时出现放大镜，带像素网格、选区外压暗，小截图也能对齐到像素。\n- **方向键微调**：编辑器里方向键移动选区 1 点，⌘ 加方向键调右边或下边，按住 ⇧ 每次 10 点。\n- **更轻的选框**：选框改为细的双色虚线，不再是粗实线。\n- **减少误触**：双击 ⌘ 现在要求两下都是轻点。按住 ⌘ 想按快捷键、松开再按，不再触发截图；按键抖动和 ⌘ 加滚轮也不会。\n"
   }
  ],
  "uptick": [
