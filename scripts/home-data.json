@@ -39,43 +39,49 @@
  ],
  "nib": [
   {
-   "tag": "v0.15.0",
-   "date": "2026-12-17",
-   "url": "https://github.com/chengffei/nib/releases/tag/v0.15.0",
-   "body": "## 0.15.0: One bar per card, glass, today's to-dos\n\n- **No more window-wide title bar.** Cards reach the top of the window and each has its own bar: document tabs in the document card, terminal tabs in the terminal card, the traffic lights in the corner card. One row at the top, and more room for the page. A single document shows only its name; many tabs scroll.\n- **Glass.** In both themes the cards lie on the blurred desktop, with lit edges. Dark is deeper. The focus outline is quieter, and gone while the terminal is maximized.\n- **Today's to-dos.** A short list beside the inbox bell (⌃⌘T), kept in a plain `today.md` that agents can read and change too. Done items move to an archive the next day. Off until you turn it on in Settings › General.\n- **Documents make room.** Open a file while the terminal covers the document, and the terminal gives back half the window. A file opened beside an empty Untitled document takes its place.\n- **Sessions list.** Show all lists the last 14 days plus pinned, noted and running sessions; search finds the rest. Expired sessions are hidden.\n- Fixes: restored terminal tabs you had not opened yet keep their agent session through another restart; the inbox shrinks back after Show fewer; new documents appear without a flicker.\n\n---\n\n## 0.15.0：每张卡片一条栏、玻璃外观、今日待办\n\n- **去掉整条标题栏。**卡片直接顶到窗口最上面，各带自己的栏：文档标签在文档卡片里，终端标签在终端卡片里，红绿灯落在左上角那张卡片。顶部只有一层，正文空间更大。单个文档只显示文件名，标签多了可以横向滚动。\n- **玻璃外观。**深色和浅色都让卡片浮在模糊的桌面上，边缘带高光；深色更深。焦点框更淡，终端最大化时不再显示。\n- **今日待办。**收件箱铃铛旁的当天短清单（⌃⌘T），存成普通的 `today.md`，Agent 也能读写。做完的第二天移到归档文件。默认关闭，在 设置 › 通用 里打开。\n- **打开文档自动让位。**终端盖住文档时打开文件，终端会让出一半窗口；旁边空的「未命名」会被直接替换。\n- **会话清单。**「显示全部」只列 14 天内的，以及置顶、有备注和在跑的；更早的用搜索找。已过期的不再显示。\n- 修复：恢复后还没点开的终端标签，再次重启也不会丢掉 Agent 会话；收件箱收起后会缩回原高度；新建文档时窗口不再闪烁。\n"
+   "tag": "v0.20.0",
+   "date": "2026-12-25",
+   "url": "https://github.com/chengffei/nib/releases/tag/v0.20.0",
+   "body": "## 0.20.0: Comment on a document and send it all to Claude\n\n- Select a passage while reading, write what should change (`⇧⌘M`), and send every comment to Claude's input at once, with line numbers. Nothing is written to the file.\n- Footnotes and GitHub alerts (`> [!NOTE]`) are rendered, in print and export too.\n- Each row in the inbox shows the agent's last step, its reply or its error.\n- The sidebar's pin is now a show and hide button, the same as `⌃⌘S`.\n- A new branch icon, and the bars at the top line up with the window's buttons.\n\n---\n\n## 0.20.0：边读边批注，一次发给 Claude\n\n- 阅读时选中一段，写下要怎么改（`⇧⌘M`），读完把所有批注带着行号一次填进 Claude 的输入框。原文件里不会写入任何东西。\n- 脚注和 GitHub 提示块（`> [!NOTE]`）可以正常显示，打印和导出也支持。\n- 收件箱每行写出最后一步、最后一条回复或出错原因。\n- 侧边栏的图钉换成显示和隐藏按钮，和 `⌃⌘S` 作用一样。\n- 换了新的分支图标，顶部各栏和窗口按钮对齐。\n"
   },
   {
-   "tag": "v0.14.0",
-   "date": "2026-12-16",
-   "url": "https://github.com/chengffei/nib/releases/tag/v0.14.0",
-   "body": "## 0.14.0: Quick view\n\n- **Quick view.** Click a Markdown path in Claude Code's output and the document opens rendered, over the window. Esc, ⌘W or a click elsewhere puts it away; ⌘↩ opens it in a tab. Works with relative paths, long paths wrapped over several rows, and `notes.md:42`, which opens at that line. Other files and clicks still go to Claude Code.\n\n---\n\n## 0.14.0：快速预览\n\n- **快速预览。**点一下 Claude Code 输出里的 Markdown 路径，排好版的文档就浮在窗口上。按 Esc、⌘W 或点别处收起，⌘↩ 在标签页中打开。支持相对路径、折成多行的长路径，`notes.md:42` 会直接打开到那一行。其他文件和点击仍交给 Claude Code。\n"
+   "tag": "v0.19.0",
+   "date": "2026-12-24",
+   "url": "https://github.com/chengffei/nib/releases/tag/v0.19.0",
+   "body": "## 0.19.0: See images in the terminal with a click, check for updates\n\n- Click an image path in Claude Code's output, or an `[Image #1]` you pasted, and it opens over the window. Esc or a click elsewhere puts it away.\n- Nib › Check for Updates… tells you when there is a new version and takes you to the download.\n- Fixed a crash that could happen when folding a folder in the sidebar with other folders open inside it.\n- The copy button on Claude Code's last answer uses far less memory in long sessions.\n\n---\n\n## 0.19.0：终端里点一下就能看图，可以检查更新\n\n- 点 Claude Code 输出里的图片路径，或者你贴进去的 `[Image #1]`，图片就浮在窗口上。按 Esc 或点别处收起。\n- 「Nib › 检查更新…」会告诉你有没有新版本，并带你去下载。\n- 修复侧栏里收起文件夹时可能出现的闪退（里面还有展开的子文件夹时）。\n- 会话很长时，Claude Code 回答末尾的复制按钮占用的内存少了很多。\n"
   },
   {
-   "tag": "v0.13.0",
-   "date": "2026-12-16",
-   "url": "https://github.com/chengffei/nib/releases/tag/v0.13.0",
-   "body": "## 0.13.0: Sessions list, marks for outside changes, tables edited in place\n\n- **Sessions list.** Under the inbox bell: every Claude Code or Codex session run in Nib's terminals. Resume one with a click in its folder, pin or note the ones to come back to, Resume all after a quit or reinstall, export one as Markdown. Terminal › Resume Session… (⇧⌘R).\n- **Changes from outside.** When an agent rewrites the open file, the changed lines are marked, each with a Revert button; a bar above counts them and steps through.\n- **Tables edited in place.** Type straight into a cell; Tab, Enter and the arrow keys move between cells, Enter past the last row adds one.\n- **Images dropped in** are stored and linked where they land; choose the folder in Settings › General.\n- **Pin from the tab.** A pin beside the name pins or unpins with a click.\n- **Terminal settings.** Where new terminals start, font weight with a live preview, scrollback size.\n- **Less memory.** Background tabs sleep after five minutes, edited ones too; the spare engine is let go after ten; terminal scrollback defaults to 2 MB.\n- Fixes: the inbox popover grows with its content; the usage card's refresh button lines up, and resets show the clock time.\n\n---\n\n## 0.13.0：会话清单、外部改动标记、表格就地编辑\n\n- **会话清单。**收件箱铃铛下列出 Nib 终端里跑过的每个 Claude Code 或 Codex 会话：点一下在原目录恢复，置顶或加备注标出要回来处理的，退出或重装后一键全部恢复，可导出为 Markdown。菜单 终端 › 恢复会话…（⇧⌘R）。\n- **外部改动。**Agent 改写了打开的文件时，变过的行会标出来，每处带撤回按钮；顶部横幅计数并逐处跳转。\n- **表格就地编辑。**直接在格子里打字；Tab、回车和方向键在格子间移动，最后一行再回车加一行。\n- **拖入图片**存到文件夹并在落点插入链接；存放位置在 设置 › 通用 里选。\n- **标签上固定。**名字旁的图钉一点固定或取消。\n- **终端设置。**新终端起始目录、字重与实时预览、回滚缓冲大小。\n- **更省内存。**后台标签 5 分钟后休眠，编辑中的也一样；备用引擎 10 分钟后释放；终端回滚默认 2 MB。\n- 修复：收件箱弹窗随内容长高；用量卡片刷新按钮对齐，重置时间显示时刻。\n"
+   "tag": "v0.18.0",
+   "date": "2026-12-24",
+   "url": "https://github.com/chengffei/nib/releases/tag/v0.18.0",
+   "body": "## 0.18.0: Copy just the draft, follow the system's light and dark\n\n- Hover the copy button at the end of Claude Code's answer to copy one quote or code block alone, without the text around it. ⌥⌘C copies the last one.\n- The theme can follow macOS again, and now the whole window does: document, sidebar and terminal. Pick it in Settings › Appearance.\n- ⇧⌘[ and ⇧⌘] switch terminal tabs with a Chinese input method on.\n- ⌃⇥ and ⌃⇧⇥ switch document tabs too.\n\n---\n\n## 0.18.0：只复制草稿，主题跟随系统\n\n- 指针移到 Claude Code 回答末尾的复制按钮上，可以只复制其中一段引用或代码块，不带前后的说明。⌥⌘C 直接复制最后一段。\n- 主题可以跟随系统了，文档、侧栏和终端一起变。在「设置 › 外观」里选。\n- 开着中文输入法时，⇧⌘[ 和 ⇧⌘] 也能切换终端标签。\n- ⌃⇥ 和 ⌃⇧⇥ 也能切换文档标签。\n"
   },
   {
-   "tag": "v0.12.1",
-   "date": "2026-12-14",
-   "url": "https://github.com/chengffei/nib/releases/tag/v0.12.1",
-   "body": "## 0.12.1: Usage card fixes\n\n- **Refresh** shows again when the pointer is near it.\n- **A reset limit** shows 0% instead of disappearing until the next answer; opening the card fetches the new window.\n- **Compact.** Past 70% context, the number turns orange and a button types /compact in the terminal, unsent, so you can add what to keep.\n\n---\n\n## 0.12.1：用量卡片修复\n\n- **刷新按钮**在鼠标靠近时重新出现。\n- **已重置的额度**显示 0%，不再消失到下一次回答；打开卡片时会去拉新窗口。\n- **压缩。**上下文超过 70% 时数字变橙，旁边按钮把 /compact 填进终端，不发送，可以补一句要保留什么。\n"
+   "tag": "v0.17.1",
+   "date": "2026-12-23",
+   "url": "https://github.com/chengffei/nib/releases/tag/v0.17.1",
+   "body": "## 0.17.1: Fixes for the terminal, tabs fill the bar\n\n- Going to a terminal from the inbox or the sessions list no longer brings up a blank window over your document.\n- Hiding a maximized terminal shows the document at once, without a blank flash.\n- A document opened while the terminal is maximized now shows, instead of staying hidden behind it.\n- Tabs fill the bar again.\n\n---\n\n## 0.17.1：修复终端问题，标签占满标签栏\n\n- 从收件箱或会话列表跳到终端时，不再弹出空白窗口盖住文档。\n- 收起最大化的终端时，文档直接显示，不再闪白。\n- 终端最大化时打开文档，文档会显示出来，不再藏在后面。\n- 标签重新占满标签栏。\n"
   },
   {
-   "tag": "v0.12.0",
-   "date": "2026-12-12",
-   "url": "https://github.com/chengffei/nib/releases/tag/v0.12.0",
-   "body": "## 0.12.0: Quieter and leaner\n\n- **Usage card.** The refresh button shows only when the pointer is near it. Resets within a day show the time left; later ones show the day and time, without the year.\n- **Commit times.** Finer the more recent: minutes ago, the time today, \"Yesterday 18:05\", the weekday, then the date.\n- **Sidebar peek** slides out after the pointer rests at the edge, so resizing the window no longer brings it out.\n- **Commit cards** wait a little longer, so moving down the list doesn't pop one after another.\n- Removed: focus mode (F8), typewriter mode (F9), reading time, the \"Always show word count and modes\" setting, and the caret position and line endings in the status bar.\n\n---\n\n## 0.12.0：更安静，更精简\n\n- **用量卡片。** 鼠标靠近刷新图标时才显示刷新按钮。一天内重置的额度显示剩余时间，更晚的显示日期和时间，不带年份。\n- **提交时间。** 越近越细：几分钟前、今天的时刻、「昨天 18:05」、星期几，再往前显示日期。\n- **侧边栏滑出**要在窗口边缘停一下才出现，拖动窗口边缘改大小时不会再误触发。\n- **提交卡片**弹出得稍慢一些，鼠标顺着列表往下移时不会一张接一张弹。\n- 移除：专注模式（F8）、打字机模式（F9）、阅读时长、「始终显示字数和模式」设置，以及状态栏里的光标位置和换行符格式。\n"
+   "tag": "v0.17.0",
+   "date": "2026-12-22",
+   "url": "https://github.com/chengffei/nib/releases/tag/v0.17.0",
+   "body": "## 0.17.0: No flicker on tab switches, the model in the usage card, a shorter inbox\n\n- **Switching tabs.** The sidebar and the tab bar no longer flash, and a switch takes 20–50 ms instead of 110–370. The same goes for documents opened from the terminal.\n- **Usage card.** Shows the current model; click it to have `/model` typed in the terminal. Context and each limit are bars now, with a mark for how much of the time has passed.\n- **One name per session.** Rename a tab or its row in the list, and the other follows.\n- **Inbox.** Open tabs are one group, and can be flagged to follow up and renamed right there. Below them, only the three most recent sessions.\n- Fixes: clicking a file in the sidebar no longer flashes blue; showing the sidebar again no longer blanks the commit list; open folders stay open when you open the first document in a window or close the last one.\n\n---\n\n## 0.17.0：切换不再闪动、用量卡片显示模型、收件箱更短\n\n- **切换标签。**侧栏和标签栏不再闪，切换从 110–370 毫秒降到 20–50 毫秒。从终端打开文档也一样。\n- **用量卡片。**显示当前模型，点一下在终端里填好 `/model`；上下文和各项限额改成进度条，并标出时间过了多少。\n- **一个会话一个名字。**改标签名或列表里的名字，另一处同步。\n- **收件箱。**打开的标签页归成一组，可以直接插旗待继续、改名；下面只留最近 3 个会话。\n- 修复：点侧栏文件不再闪蓝色；重新显示侧栏时提交列表不再空白；打开第一篇或关掉最后一篇文档时，展开的文件夹会保留。\n"
   },
   {
-   "tag": "v0.11.0",
-   "date": "2026-12-11",
-   "url": "https://github.com/chengffei/nib/releases/tag/v0.11.0",
-   "body": "## 0.11.0: Codex, and a calmer terminal\n\n- **Codex.** Connect it in Settings › Terminal: tabs show it at work, the inbox follows it, its limits and context show beside the bell, and its sessions resume after Nib restarts.\n- **Refresh usage.** Hover the usage card and click refresh to read Claude Code's limits now.\n- **One slot per tab.** A terminal tab shows its status on the right; the close button takes that place on hover.\n- **Drag a document tab into the terminal** to type its path. ⌘-click opens dropped files even when their names have spaces.\n- **No document open?** ⌃` hides the terminal, and it can be maximized.\n- Settings can stop terminal tabs from reopening at launch.\n- Commit history: two lines per commit, lighter labels, the graph runs past an open commit.\n- Fixed: pinned tabs lost at quit; a second copy of Nib opening files and resuming sessions twice; renamed terminal tabs not keeping the name; the spinner turning on after Esc; slow caret moves in very large documents.\n\n---\n\n## 0.11.0：支持 Codex，终端更清爽\n\n- **Codex。** 在「设置 › 终端」里连接后，标签显示它在工作，收件箱跟踪它，额度和上下文显示在铃铛旁，Nib 重启后会话自动接上。\n- **刷新用量。** 鼠标移到用量卡片上点刷新，立即读取 Claude Code 的额度。\n- **标签只占一个位置。** 终端标签右侧显示状态，鼠标移上去换成关闭按钮。\n- **把文档标签拖进终端**，就插入它的路径。拖入的文件名带空格，也能 ⌘ 点击打开。\n- **没有打开文档时**，⌃` 也能隐藏终端，终端也能最大化。\n- 设置里可以关闭「启动时恢复终端标签」。\n- 提交历史：每条两行，标签更轻，展开提交时图线不再断开。\n- 修复：退出后固定标签丢失；第二个 Nib 打开文件时把会话重复恢复了一遍；终端标签改名不生效；按 Esc 后仍一直转圈；超大文档里移动光标卡顿。\n"
+   "tag": "v0.16.0",
+   "date": "2026-12-22",
+   "url": "https://github.com/chengffei/nib/releases/tag/v0.16.0",
+   "body": "## 0.16.0: One window per tab group, half the memory, follow-ups\n\n- **Half the memory.** A tab group is now one window, and its documents share one editor engine instead of one web process each. Seven documents and seven used terminal tabs: 476 MB → 243 MB. Switching tabs is faster (20–100 ms), and a closed document is freed.\n- **Follow up.** In the bell's popover, flag a session to come back to and write its next step. Flagged sessions sit in their own group, oldest first, and say when Claude Code is about to delete their record.\n- **Commits view.** Uncommitted changes on top, with a diff against the last commit; a button to see only the commits that touched the document you are reading.\n- **Cards, evened out.** The same 4 pt margin on every side and between cards, corners that follow the window's, and a clear accent edge on the card that has the keyboard. With the terminal maximized it fills the window, and you can drag it back down from its top edge.\n- **Easier to move.** Tabs no longer stretch across the bar: the empty part drags the window and a double-click zooms it, as a title bar does. The margin above the cards does too.\n- **Sidebar.** Files and Commits are two equal icons, switched with ⌃⌘1 and ⌃⌘2.\n- **Too many tabs.** When document or terminal tabs no longer fit, a menu lists them all, and the selected tab stays in view.\n- Fixes: quitting with several unsaved documents asks about each over its own tab; a renamed document's tab updates at once; long file names in the Commits view no longer squeeze out their status.\n\n---\n\n## 0.16.0：一组标签一个窗口、内存减半、待继续\n\n- **内存减半。**一组标签现在是一个窗口，里面的文档共用一个编辑内核，不再每篇一个网页进程。7 篇文档加 7 个用过的终端标签：476 MB 降到 243 MB。切换标签更快（20–100 毫秒），关掉的文档会被释放。\n- **待继续。**在铃铛弹窗里给会话插旗，顺手写下一步。插旗的会话单独成组，先标的在上，Claude Code 快要删掉会话记录时会提醒。\n- **提交视图。**最上面列出未提交的改动，可以和上次提交对比；一个按钮只看动过当前文档的提交。\n- **卡片更匀称。**四边外圈和卡片之间都是 4 pt，圆角跟着窗口走；有键盘焦点的卡片描一圈清楚的强调色。终端最大化时铺满窗口，从它的上沿可以拖回来。\n- **更好拖动。**标签不再撑满整条栏：空白处按住拖动窗口、双击缩放，和标题栏一样；卡片上方那条外圈也可以。\n- **侧栏。**文件和提交两个图标平级，⌃⌘1、⌃⌘2 切换。\n- **标签太多时。**文档或终端标签放不下，会出现一个列出全部标签的菜单，选中的标签始终在视野里。\n- 修复：有多篇未保存时退出，逐篇切到对应标签再问；改名后标签名立即更新；提交视图里的长文件名不再挤掉状态字母。\n"
   }
  ],
  "clip": [
+  {
+   "tag": "v0.13.0",
+   "date": "2026-12-25",
+   "url": "https://github.com/chengffei/clip/releases/tag/v0.13.0",
+   "body": "## What's new\n\n- **Adjustable corner radius.** The size label above a selection now has a corner setting: square, follow the window, or any radius from 0 to 60. Double-click it to apply your last value.\n- **Windows keep their real shape.** Windows with a transparent margin, such as iPhone Mirroring, are captured without the strip of background around them. Recordings of a clicked window follow its rounded shape too: transparent in GIF, white corners in MP4.\n- **Recordings are not lost.** Esc no longer ends and deletes a recording. To drop one, use Discard Recording in the right-click menu of the recording bar; the file goes to the Trash. Quitting Clip saves the recording first, and one cut short by a crash is recovered the next time Clip opens.\n- **Bring back an edit you left.** Leave a marked-up screenshot with Esc and it stays available for 10 minutes: press ⌘Z in the next capture, or use the menu bar.\n- **Text recognition reads very long screenshots.** They used to lose most lines or come back empty.\n- GIFs and recordings last as long as the real thing, including a still ending.\n- Window screenshots with a shadow keep Display P3 colors.\n- AI clients only receive the capture taken for their request, never an older edit.\n- If saving a screenshot fails, it is copied to the clipboard. Cancelling a pin edit puts the pin back. Closing Settings while recording a shortcut no longer turns the other shortcuts off.\n\n## 更新内容\n\n- **截图圆角可调**：选区上方的尺寸标签旁新增圆角设置，可选直角、跟随窗口，或 0 到 60 的任意数值。双击套用上次的数值。\n- **窗口按真实外形截取**：iPhone 镜像这类带透明边的窗口，不再截进一圈背景。点选窗口后录屏也按圆角外形：GIF 圆角外透明，MP4 圆角外为白色。\n- **录像不再丢失**：录屏时按 Esc 不会再结束并删除录像。要放弃，用录屏条右键菜单的「放弃录制」，文件进废纸篓。退出 Clip 会先保存录像；意外中断的录像，下次打开时自动找回。\n- **找回放弃的编辑**：按 Esc 离开已标注的截图后保留 10 分钟，下次截图时按 ⌘Z，或从菜单栏找回。\n- **超长截图也能识别文字**：以前会漏掉大半，或什么都识别不出。\n- GIF 和录像的时长与实际一致，静止的结尾也会保留。\n- 带投影的窗口截图保留 Display P3 色彩。\n- AI 只会收到为它那次请求截的图，不会收到之前的编辑。\n- 截图保存失败时改为复制到剪贴板；取消编辑钉图后钉图会回来；录制快捷键时关掉设置窗口，不再让其他快捷键失灵。\n"
+  },
   {
    "tag": "v0.12.1",
    "date": "2026-12-06",
@@ -105,15 +111,27 @@
    "date": "2026-11-26",
    "url": "https://github.com/chengffei/clip/releases/tag/v0.9.0",
    "body": "## What's new\n\n- **Edge loupe.** Drag any edge or corner of a selection and a loupe shows the pixels under it, with a pixel grid and the outside dimmed, so small captures line up exactly.\n- **Arrow-key nudging.** In the editor, arrow keys move the selection one point, ⌘ + arrow moves its right or bottom edge, and ⇧ makes either step ten points.\n- **Lighter frame.** The selection frame is now a thin two-tone dashed line instead of a heavy solid one.\n- **Fewer accidental captures.** Double-tap ⌘ now needs two quick taps. Holding ⌘ for a shortcut, letting go and pressing again no longer starts a capture, and neither does key chatter or ⌘ + scroll.\n\n## 更新内容\n\n- **拖边放大镜**：拖动选区的边或角时出现放大镜，带像素网格、选区外压暗，小截图也能对齐到像素。\n- **方向键微调**：编辑器里方向键移动选区 1 点，⌘ 加方向键调右边或下边，按住 ⇧ 每次 10 点。\n- **更轻的选框**：选框改为细的双色虚线，不再是粗实线。\n- **减少误触**：双击 ⌘ 现在要求两下都是轻点。按住 ⌘ 想按快捷键、松开再按，不再触发截图；按键抖动和 ⌘ 加滚轮也不会。\n"
-  },
-  {
-   "tag": "v0.8.2",
-   "date": "2026-11-22",
-   "url": "https://github.com/chengffei/clip/releases/tag/v0.8.2",
-   "body": "- Recordings save in the last format you used, without asking every time. Choose \"Ask every time\" in Settings if you prefer the prompt.\n- When a recording is saved, the file is copied to the clipboard, so you can paste it straight into a chat, an email or Finder. GIFs also carry their animation for apps that take images.\n- ⌘-clicking (multi-select, open in a new tab) no longer counts as a ⌘ tap: two quick ⌘-clicks no longer start a screenshot.\n- 录制按上次的格式直接保存，不再每次询问；想每次选格式可在设置里改回「手动选择」。\n- 录制保存后文件自动复制到剪贴板，可直接粘贴到聊天、邮件或访达；GIF 同时附带动图数据。\n- 按住 ⌘ 点鼠标不再算作轻点 ⌘，快速 ⌘ 点击两下不会再误触发截图。"
   }
  ],
  "uptick": [
+  {
+   "tag": "v0.9.1",
+   "date": "2026-12-24",
+   "url": "https://github.com/chengffei/uptick/releases/tag/v0.9.1",
+   "body": "- An app moves from Updates to Up to Date as soon as its update is installed. Before, it stayed in Updates, and in the count, until the next check.\n\n---\n\n- app 更新装好后，会自动从「可更新」移到「已是最新」。之前它会一直留在「可更新」里并计入数量，直到下次检查。\n"
+  },
+  {
+   "tag": "v0.9.0",
+   "date": "2026-12-23",
+   "url": "https://github.com/chengffei/uptick/releases/tag/v0.9.0",
+   "body": "**New**\n\n- **Background checks**, off by default. Turn them on in Settings, daily or weekly. Uptick checks without opening a window, sends one notification if there is something new, and quits.\n- **Check for Updates…** in the Uptick menu checks for a new version of Uptick itself and always tells you the result.\n\n**Better**\n\n- A calmer list. Up to Date, Updates Itself, Not Found and Ignored are now four plain rows below the updates, and their notes show only when you open them.\n- Fewer apps in Needs a Look. If an app's past downloads always matched the version its source announced, Uptick no longer asks again each time the major version changes.\n\n---\n\n**新增**\n\n- **后台检查**，默认关闭。在设置里可选每天或每周。检查时不打开窗口，有新的更新就发一条通知，然后退出。\n- Uptick 菜单里的**检查更新…**：检查 Uptick 自己有没有新版，每次都会告诉你结果。\n\n**改进**\n\n- 列表更清爽：「已是最新」「自行更新」「查不到」「已忽略」改成更新列表下方的四行，说明在展开后才显示。\n- 「需确认」里的 app 更少：某个 app 以往下载的版本都和更新源写的一致，以后跨大版本就不再反复要求核实。\n"
+  },
+  {
+   "tag": "v0.8.1",
+   "date": "2026-12-23",
+   "url": "https://github.com/chengffei/uptick/releases/tag/v0.8.1",
+   "body": "**Fixes for Intel Macs**\n\n- Homebrew downloads now match your Mac's processor and macOS version. Before, Uptick could pick the Apple silicon build of apps such as LibreOffice on an Intel Mac.\n- If a downloaded app cannot run on an Intel Mac, Uptick stops before replacing the copy you have.\n- The one-line install no longer fails at random with \"unexpected signer\".\n\nThanks to @enginalper for the Intel fix and @MiserlyMo for the install report.\n\n---\n\n**Intel Mac 修复**\n\n- Homebrew 来源的下载会按处理器和 macOS 版本选包。之前在 Intel Mac 上，LibreOffice 等 app 可能下到 Apple 芯片版。\n- 下载的 app 不能在 Intel Mac 上运行时，会在替换旧版之前停下。\n- 一行安装命令不再偶发误报 \"unexpected signer\"。\n\n感谢 @enginalper 修复 Intel 问题，感谢 @MiserlyMo 反馈安装问题。\n"
+  },
   {
    "tag": "v0.8.0",
    "date": "2026-12-19",
@@ -131,24 +149,6 @@
    "date": "2026-12-13",
    "url": "https://github.com/chengffei/uptick/releases/tag/v0.6.2",
    "body": "- Apps that ship only a vendor installer and update themselves, such as Logitech G HUB, now show Open App instead of Update. The installer refuses to run over an installed copy (\"This software already exists on the system\"), so Uptick opens the app and lets its own updater do the update. Update All skips these rows.\n\n---\n\n- 只提供厂商安装程序、自身带更新器的 app（例如罗技 G HUB），按钮从「更新」改为「打开应用」。厂商安装程序不能覆盖已装版本（会提示「This software already exists on the system」），所以 Uptick 改为打开 app，由它自带的更新器完成更新。「全部更新」会跳过这些 app。\n"
-  },
-  {
-   "tag": "v0.6.1",
-   "date": "2026-12-13",
-   "url": "https://github.com/chengffei/uptick/releases/tag/v0.6.1",
-   "body": "- WPS Office from China (com.kingsoft.wpsoffice.mac) no longer fails with \"The download contains a different app\". Uptick matched it to the global cask, whose bundle ID starts with the same text; it now prefers a cask that names the exact bundle ID.\n- When several Homebrew casks name the same app, the plain one wins over forks and betas (qBittorrent, 1Password).\n- Apps with several channels from the same developer (Firefox and Firefox ESR, Thunderbird ESR, OmniFocus 3 and 4, OmniPlan, OmniOutliner, ZBrush, FileMaker Pro and others) are compared with the channel on your installed major version.\n- Setapp apps are listed under Updates Itself: Setapp keeps them up to date, and the developer's own build would replace a licensed copy.\n\n---\n\n- 国内版 WPS Office（com.kingsoft.wpsoffice.mac）不再报「下载内容是另一个 app」。之前它被配到国际版 cask（两者 bundle ID 开头相同），现在优先匹配 bundle ID 完全一致的 cask。\n- 多个 Homebrew cask 对应同一个 app 时，优先正式版，不选分支版或测试版（qBittorrent、1Password）。\n- 同一开发者有多个渠道的 app（Firefox 与 Firefox ESR、Thunderbird ESR、OmniFocus 3 与 4、OmniPlan、OmniOutliner、ZBrush、FileMaker Pro 等），按你装的大版本选对应渠道比较。\n- Setapp 版 app 归入「自行更新」：由 Setapp 负责更新，换成开发者官网版会顶掉授权。\n"
-  },
-  {
-   "tag": "v0.6.0",
-   "date": "2026-12-13",
-   "url": "https://github.com/chengffei/uptick/releases/tag/v0.6.0",
-   "body": "- Many more apps found. Homebrew casks that ship a .pkg (Zoom, Teams, Office, OneDrive, Google Drive, Tailscale, BlueStacks and others) are now matched by their installer receipts, and about 800 Installomator recipes, resolved daily on GitHub Actions, cover apps Homebrew doesn't have (Creative Cloud, Box, Capture One, Camtasia and more). Uptick never runs Installomator's scripts on your Mac.\n- Rows show when the update was released (\"via Sparkle · Released 2d ago\"). Hover for the exact date. Homebrew gives no date, so those rows show none.\n- The Dock icon shows a progress bar while updates run, and a badge with the number of pending updates.\n- When the download is the vendor's installer app (Logitech G HUB, for example), Uptick checks it comes from the same developer with a valid signature, puts it in Downloads and opens it.\n- A disk image or zip that only holds a .pkg is handed to Installer.\n- Background helpers with no update source are hidden.\n- Fixed: closing the window during Update All quit Uptick after the first app.\n\n---\n\n- 能查到的 app 多了很多。以 .pkg 分发的 Homebrew 软件（Zoom、Teams、Office、OneDrive、Google Drive、Tailscale、BlueStacks 等）现在按安装收据匹配；Homebrew 没有的软件（Creative Cloud、Box、Capture One、Camtasia 等）由约 800 条 Installomator 配方补上，配方每天在 GitHub Actions 上解析，Uptick 不会在你的 Mac 上运行 Installomator 的脚本。\n- 每行显示更新的发布时间（「来自 Sparkle · 2天前发布」），悬停看具体日期。Homebrew 没有日期，这些行不显示。\n- 更新进行时 Dock 图标显示进度条，角标显示待更新数量。\n- 下载的是厂商安装程序（例如罗技 G HUB）时，Uptick 核对开发者相同、签名有效后放进「下载」并打开。\n- 磁盘映像或 zip 里只有 .pkg 时交给安装器。\n- 没有更新来源的后台辅助程序不再列出。\n- 修复：Update All 时关掉窗口，第一个 app 装完 Uptick 就退出。\n"
-  },
-  {
-   "tag": "v0.5.1",
-   "date": "2026-12-06",
-   "url": "https://github.com/chengffei/uptick/releases/tag/v0.5.1",
-   "body": "- When an App Store update is listed only in the US store, not in your region's, the row now says so. The app may have been removed from your store, in which case the App Store refuses the update (Folo in China, for example). Switching to the developer's own download or Homebrew keeps it updatable.\n\n---\n\n- App Store 更新只在美区商店列出、你所在地区的商店没有时，那一行会提示。这通常说明 app 已从你所在地区下架，App Store 会拒绝更新（例如 Folo 在中国区）。改用开发者官网版或 Homebrew 版就能继续更新。\n"
   }
  ],
  "winnow": [
@@ -190,6 +190,12 @@
   }
  ],
  "rill": [
+  {
+   "tag": "v0.10.0",
+   "date": "2026-12-23",
+   "url": "https://github.com/chengffei/rill/releases/tag/v0.10.0",
+   "body": "## A panel you arrange yourself\n\nThe panel is now made of widgets. Click the slider button at the bottom, or right-click the menu bar icon and choose **Edit Widgets…**, to add, remove and drag them into order.\n\n**If you are updating:** the 10-minute chart and the battery and charger readings are now widgets too, and start hidden. Add them back from the same place; both also remain in the Dashboard.\n\n## Four new widgets\n\n- **Power Breakdown.** What the Mac draws, split into chip, display, USB and the rest. Sensors differ between chips, so some Macs may show fewer parts; so far this was checked on an M1 Pro.\n- **Sleep Drain.** How much charge the last sleep on battery cost, and the hourly rate, in orange when it is unusually fast. Until your first sleep of 30 minutes or more on battery, it estimates from recorded history in whole percents.\n- **Preventing Sleep.** The apps keeping your Mac or its display awake, and for how long. Click one to quit it; Rill asks first.\n- **Energy Today.** Watt-hours used today, against the same time of day over the last seven days.\n\nThey start hidden; add the ones you want.\n\n## Also\n\n- Memory and energy are separate cards.\n- With many widgets the panel stops at the screen height and scrolls.\n- Rill asks once, on the seventh day you use it, whether you'd like to star it on GitHub.\n- `install.sh` no longer reports a false \"unexpected signer\".\n\nRequires macOS 26 or later on Apple silicon.\n\n## Install\n\n```sh\ncurl -fsSL https://raw.githubusercontent.com/chengffei/rill/main/install.sh | bash\n```\n\nOr download `Rill-0.10.0.dmg` below and drag Rill into Applications. Rill is signed but not notarized: on first launch, close the warning, then click **Open Anyway** in *System Settings › Privacy & Security*. Existing users can use **Check for Updates…**.\n"
+  },
   {
    "tag": "v0.9.0",
    "date": "2026-11-26",
