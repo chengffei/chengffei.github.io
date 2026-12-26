@@ -77,6 +77,12 @@
  ],
  "clip": [
   {
+   "tag": "v0.14.0",
+   "date": "2026-12-26",
+   "url": "https://github.com/chengffei/clip/releases/tag/v0.14.0",
+   "body": "## What's new\n\n- **Three keys changed.** Before you select an area: **S** cycles the aspect ratio (was R), **B** brings back your last selection (was L), **G** switches the color format (was F). The old letters mean something else in the editor.\n- **Long screenshots work on a clicked window**, WeChat mini programs included, and the preview shows the whole page as you scroll. Only Return or Done ends one, so Space, arrows and Page Down can scroll. Esc still cancels.\n- **⌘C and Return copy the screenshot.** Redo is ⇧⌘Z. Right-click while editing opens a menu instead of closing the screenshot.\n- **Double-clicking outside the selection now discards, like Esc.** Every trigger takes a new screenshot. The one you left can be restored for 10 minutes.\n- **Messages with a button.** Restore an edit you left, or show a saved file in Finder.\n- **Recording controls in the menu bar.** Stop, pause or discard from the icon. When Clip asks for a format, Esc saves the recording; it no longer goes to the Trash.\n- **Reopen the last pin you closed**, for 10 minutes. If the menu bar icon is hidden, Settings can restore the mouse for click-through pins.\n- **Less memory when idle.** Full-screen surfaces are released after 30 seconds. On one Mac, memory after a screenshot went from 151 MB to 76 MB.\n- **For AI clients:** image replies include the scale to convert positions to the screen and the file. Text with positions is much shorter: one line per text line. Scripts that read the old `lines` field need a change.\n- Color dots are easier to hit, and quitting only asks while you are recording.\n\nIf an AI client is already running, restart its session to use the new version.\n\n---\n\n## 更新内容\n\n- **三个按键换了**：框选之前，**S** 切换比例（原 R），**B** 套用上次选区（原 L），**G** 切换色值格式（原 F）。原来的字母在编辑时另有用途，容易按错。\n- **点选窗口也能长截图**，微信小程序也可以；滚动时预览会显示完整页面。只有回车和「完成」会结束，空格、方向键、翻页键可以用来滚动，Esc 仍是取消。\n- **⌘C 和回车都能复制截图**，重做改为 ⇧⌘Z。编辑时点右键会弹出菜单，不再直接关掉截图。\n- **双击选区外改为放弃，和 Esc 一样**：每次触发都是新截图，离开的那张 10 分钟内可以找回。\n- **提示上有按钮了**：可以直接找回放弃的编辑，或在 Finder 中显示刚保存的文件。\n- **录屏时菜单栏可以控制**：点图标就能停止、暂停或放弃。询问格式时按 Esc 会保存录像，不再进废纸篓。\n- **关掉的钉图能找回**：保留最近一张，10 分钟内有效。隐藏了菜单栏图标时，可以在设置里恢复钉图的鼠标操作。\n- **闲置时更省内存**：全屏画面闲置 30 秒后释放。一台 Mac 上实测，截图后的内存从 151 MB 降到 76 MB。\n- **AI 客户端**：返回图片时附带换算比例，能对上屏幕和原图的位置；带位置的识别结果改为每行一条，短了很多。读取旧 `lines` 字段的脚本需要修改。\n- 颜色点更容易点中；只有录屏时退出才会询问。\n\n如果 AI 客户端正在运行，重开会话后才会用上新版本。\n"
+  },
+  {
    "tag": "v0.13.1",
    "date": "2026-12-25",
    "url": "https://github.com/chengffei/clip/releases/tag/v0.13.1",
@@ -105,12 +111,6 @@
    "date": "2026-11-29",
    "url": "https://github.com/chengffei/clip/releases/tag/v0.11.0",
    "body": "Clip now speaks eight languages: English, Simplified and Traditional Chinese, Japanese, Korean, German, French and Spanish. On first launch it follows your system language; change it any time in Settings › General.\n\nThe website is available in the same eight languages.\n\n---\n\nClip 现在支持 8 种界面语言：英文、简体中文、繁体中文、日文、韩文、德文、法文和西班牙文。首次启动跟随系统语言，可在「设置 › 通用」里随时切换。官网也有这 8 种语言。"
-  },
-  {
-   "tag": "v0.10.0",
-   "date": "2026-11-28",
-   "url": "https://github.com/chengffei/clip/releases/tag/v0.10.0",
-   "body": "## What's new\n\n- **Let your AI see your screen.** Clip now has a built-in MCP server for Claude Code and other AI clients. Say \"look at the screenshot I just took\" and it gets your latest capture with your annotations; it can ask you to frame a region, capture screens, windows or short sequences, read text with line positions, read a window's buttons and text, and pin a marked-up image back on your screen. Read-only, local, off until you turn it on in Settings › General. Set up with `claude mcp add clip -- /Applications/Clip.app/Contents/MacOS/Clip mcp`.\n- **Last selection.** Press L while capturing to reuse the previous selection: same screen, position and size.\n- **See-through pins.** Right-click a pin for Opacity, or press 1–9 (0 for 100%). Click Through lets clicks reach the window underneath, so you can trace over a design; restore it from the menu bar.\n- **Pin the clipboard.** Pin Clipboard Image in the menu bar (and an optional shortcut) pins copied image data or an image file from Finder.\n- **Show keys and clicks.** Turn it on in Settings › Recording and recordings show each click and shortcut. Plain typing is never shown.\n\n## 更新内容\n\n- **让 AI 看你的屏幕**：Clip 内置 MCP 服务，Claude Code 等 AI 客户端可以直接取你刚截的图（带标注），请你框选要看的地方，截屏幕、窗口或连拍几张，识别文字并给出每行位置，读取窗口里的按钮和文字，还能把标注好的图钉到你屏幕上。只读、在本机、默认关闭，在「设置 › 通用」打开。接入命令：`claude mcp add clip -- /Applications/Clip.app/Contents/MacOS/Clip mcp`。\n- **上次选区**：截图时按 L，套用上次选区的屏幕、位置和大小。\n- **半透明钉图**：右键钉图选不透明度，或按 1 到 9（0 回到 100%）。鼠标穿透后点击会落到下面的窗口，可以盖在页面上对照设计稿，在菜单栏恢复。\n- **钉住剪贴板图片**：菜单栏的「钉住剪贴板图片」（可设快捷键）能钉住复制的图片，或在访达里复制的图片文件。\n- **显示按键与点击**：在「设置 › 录屏」打开后，录屏里会画出每次点击和快捷键。普通打字不会显示。\n"
   }
  ],
  "uptick": [
