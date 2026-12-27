@@ -115,6 +115,12 @@
  ],
  "uptick": [
   {
+   "tag": "v0.10.1",
+   "date": "2026-12-27",
+   "url": "https://github.com/chengffei/uptick/releases/tag/v0.10.1",
+   "body": "**A new app icon.** It is still a U that turns into a rising arrow, now drawn as a folded ribbon in blue, teal and lime on deep blue.\n\n<img src=\"https://raw.githubusercontent.com/chengffei/uptick/main/docs/images/icon-256.png\" width=\"160\" alt=\"The new Uptick icon\">\n\n- The progress bar on the Dock icon matches the new colours and no longer touches the arrow.\n\nNothing else changed since 0.10.0. If the Dock still shows the old icon after updating, run `killall Dock` in Terminal.\n\n---\n\n**新的应用图标**：仍是 U 变成向上的箭头，改成蓝、青绿、黄绿三段折叠的丝带，配深蓝底。\n\n- Dock 图标上的更新进度条换成新配色，不再贴住箭头。\n\n其他功能与 0.10.0 相同。更新后如果 Dock 仍显示旧图标，在终端运行 `killall Dock`。\n"
+  },
+  {
    "tag": "v0.10.0",
    "date": "2026-12-27",
    "url": "https://github.com/chengffei/uptick/releases/tag/v0.10.0",
@@ -143,12 +149,6 @@
    "date": "2026-12-19",
    "url": "https://github.com/chengffei/uptick/releases/tag/v0.8.0",
    "body": "**Ignore apps and versions**\n\n- Right-click an app and choose **Ignore**, and Uptick stops offering updates for it.\n- Or choose **Skip Version**: only that version is hidden, and the next one is offered again.\n- Ignored apps move to a collapsed **Ignored** group at the bottom. Right-click one there to stop ignoring it.\n- Ignored apps stay out of Update All, the Dock badge and `uptick --updates`.\n\n---\n\n**忽略 app 和版本**\n\n- 右键点 app 选「忽略」，Uptick 不再提示它的更新。\n- 也可以选「跳过版本」：只隐藏这一个版本，下一个版本出来时照常提示。\n- 被忽略的 app 归到列表底部的「已忽略」分组，默认收起；在那里右键可以取消忽略。\n- 被忽略的 app 不计入「全部更新」、Dock 角标和 `uptick --updates`。\n"
-  },
-  {
-   "tag": "v0.7.0",
-   "date": "2026-12-17",
-   "url": "https://github.com/chengffei/uptick/releases/tag/v0.7.0",
-   "body": "**More apps covered**\n\n- About 500 open-source apps from GitHub that no other source covered, such as Spotube, Sniffnet and CopyQ. The list is refreshed every week.\n- Apps that ship only a vendor installer can now be matched through Homebrew, such as Logitech G HUB and Logi Tune.\n- Apps that publish only pre-releases on GitHub, such as AeroSpace.\n- An app no longer drops off the list when its vendor's page fails for a day: its last known version is kept for up to 14 days.\n\n**Updates**\n\n- If an app refuses to quit twice, Uptick offers **Force Quit and Update**, after asking you to confirm.\n- If the app's own updater is already installing the same update, Uptick waits for it instead of replacing the app at the same time.\n- Versions that look the same are told apart once Uptick has seen them, e.g. WeChat 4.2.1.98 → 4.2.1.99 instead of 4.2.1 → 4.2.1.99.\n\n**Fixes and changes**\n\n- Homebrew entries that are no longer maintained no longer make an app look up to date. Apps known only from such an entry may now show as Not Found.\n- The Up to Date group can be collapsed, and stays that way.\n\n---\n\n**支持更多 app**\n\n- 新增约 500 个来自 GitHub 的开源 app，例如 Spotube、Sniffnet、CopyQ，清单每周更新。\n- 只提供厂商安装程序的 app 现在可以通过 Homebrew 查到，例如罗技 G HUB、Logi Tune。\n- 支持只在 GitHub 发布预发布版的 app，例如 AeroSpace。\n- 厂商页面偶尔出错时，app 不再从清单里消失，上次查到的版本最多保留 14 天。\n\n**更新过程**\n\n- app 连续两次拒绝退出时，可以选择「强制退出并更新」，点后会先确认。\n- app 自带的更新器正在安装同一个更新时，Uptick 会等它完成，不再同时替换。\n- Uptick 处理过的版本能区分得更细，例如微信显示 4.2.1.98 → 4.2.1.99，而不是 4.2.1 → 4.2.1.99。\n\n**修复与改动**\n\n- Homebrew 已停止维护的条目不再让 app 显示为「已是最新」。只有这类来源的 app 现在可能归到「查不到」。\n- 「已是最新」分组可以收起，并会记住状态。\n"
   }
  ],
  "winnow": [
