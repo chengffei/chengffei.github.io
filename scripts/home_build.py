@@ -41,8 +41,6 @@ WHY = {
 APPS = {
     "leaf": dict(name="Leaf", repo="leaf", en="docs/index.html", zh="docs/zh/index.html", href="leaf/",
                  tag={"en": "Ebook reader for EPUB, MOBI and TXT", "zh": "电子书阅读器，支持 EPUB、MOBI、TXT"}),
-    "nib": dict(name="Nib", repo="nib", en="docs/index.html", zh="docs/zh/index.html", href="nib/",
-                tag={"en": "Read what AI writes", "zh": "读 AI 写的文档"}),
     "clip": dict(name="Clip", repo="clip", en="docs/index.html", zh="docs/zh/index.html", href="clip/",
                  tag={"en": "Screenshots, recording, OCR and MCP", "zh": "截图、录屏、文字识别和 MCP"}),
     "uptick": dict(name="Uptick", repo="uptick", en="docs/index.html", zh="docs/zh/index.html", href="uptick/",
@@ -56,7 +54,7 @@ APPS = {
                     tag={"en": "3D globe, Chinese interface", "zh": "原生 3D 地球仪"}),
 }
 GROUPS = [
-    ({"en": "Read and write", "zh": "读与写"}, ["leaf", "nib"]),
+    ({"en": "Read and write", "zh": "读与写"}, ["leaf"]),
     ({"en": "Capture", "zh": "截图与录屏"}, ["clip"]),
     ({"en": "Look after your Mac", "zh": "照看你的 Mac"}, ["uptick", "winnow", "rill"]),
 ]
@@ -80,7 +78,7 @@ MORE = [
                "zh": "12 张 Kindle Paperwhite 5 墨水屏壁纸，只用 16 级灰，另附 KOReader 配置笔记。"},
          meta={"en": "Free · MIT and CC BY 4.0", "zh": "免费 · MIT 与 CC BY 4.0"}),
 ]
-DOCK = ["leaf", "nib", "clip", "uptick", "winnow", "rill", "shanhai"]
+DOCK = ["leaf", "clip", "uptick", "winnow", "rill", "shanhai"]
 
 PRINCIPLES = [
     ("native", {"en": ("Native and light", "Built with Apple’s own frameworks. Small downloads, quick to open, at home on your Mac."),
@@ -105,7 +103,7 @@ GLYPHS = {
 T = {
     "en": dict(
         title="Free, Open-Source Mac Apps by Felix Atelier",
-        description="Small, native, open-source Mac apps: Leaf for ebooks, Nib for reading what AI writes, Clip for screenshots, Uptick for updates, Winnow for duplicate files, Rill for power. No account, no telemetry.",
+        description="Small, native, open-source Mac apps: Leaf for ebooks, Clip for screenshots, Uptick for updates, Winnow for duplicate files, Rill for power. No account, no telemetry.",
         h1="Small, free Mac apps.", lead="Native, open source, no telemetry. Each one does one job well.",
         apps="Apps", more="More", principles_h="What they have in common", principles_lead="Every app here makes the same promises.",
         shipped_h="Recently shipped", shipped_lead="Straight from GitHub releases.",
@@ -117,7 +115,7 @@ T = {
         og="images/og.png", locale="en_US"),
     "zh": dict(
         title="Felix Atelier 的免费开源 Mac 应用",
-        description="小巧的原生开源 Mac 应用：电子书阅读器 Leaf、读 AI 文档的 Nib、截图工具 Clip、应用更新工具 Uptick、重复文件清理 Winnow、功率监视器 Rill。不用账号，不收集数据。",
+        description="小巧的原生开源 Mac 应用：电子书阅读器 Leaf、截图工具 Clip、应用更新工具 Uptick、重复文件清理 Winnow、功率监视器 Rill。不用账号，不收集数据。",
         h1="免费开源的 Mac 小工具。", lead="原生、开源、不收集数据。每个只做好一件事。",
         apps="应用", more="更多", principles_h="它们的共同点", principles_lead="这里每个应用都做同样的承诺。",
         shipped_h="最近发布", shipped_lead="直接取自 GitHub 的发布记录。",
@@ -356,7 +354,7 @@ SCRIPTS = r"""<script>
   }
   if (!dir) return;
   for (const a of document.querySelectorAll('a[href]')) {
-    const m = a.getAttribute('href').match(/^((?:\.\.\/)?(?:clip|leaf|nib|uptick|rill|spool|winnow)\/)(?:zh\/)?$/);
+    const m = a.getAttribute('href').match(/^((?:\.\.\/)?(?:clip|leaf|uptick|rill|spool|winnow)\/)(?:zh\/)?$/);
     if (m) a.setAttribute('href', m[1] + dir);
   }
 })();

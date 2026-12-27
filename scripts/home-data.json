@@ -37,44 +37,6 @@
    "body": "## 0.5.0\n\n**Highlights, notes and bookmarks.** Select text and pick one of four colors; add a note to any highlight. ⌘D bookmarks the page. The new Notes panel (⇧⌘N) lists everything by chapter, and clicking an entry takes you there. Everything is stored in Leaf's own folder, keyed by the book's content, never in the book file. Settings › General can delete it all.\n\n**Export.** Notes › Export as Markdown, or as Kindle's My Clippings format, which Readwise, the Obsidian Kindle plugins and Clippings.io read directly.\n\n**Look up in one step.** Select a word and press ⌃⌘D, or use the bar that appears above the selection. Uses the macOS dictionary, offline.\n\n**About the book.** The description from the book's metadata now shows at the top of the panel.\n\nFixes: the keyboard keeps working after jumping from the panel; highlights in very long chapters draw correctly.\n\n---\n\n**高亮、笔记、书签。** 选中文字，选一种颜色就是高亮，可以附笔记。⌘D 给当前页加书签。新的「标注」面板（⇧⌘N）按章节列出全部，点一条就跳过去。这些都存在 Leaf 自己的目录里，按书的内容识别，不碰书文件。设置「通用」里可以一键全删。\n\n**导出。** 菜单「标注」可以导出 Markdown，或 Kindle 的 My Clippings 格式，Readwise、Obsidian 的 Kindle 插件和 Clippings.io 直接能读。\n\n**一步查词。** 选中词按 ⌃⌘D，或点选区上方小条里的「查询」，用系统词典，离线。\n\n**关于本书。** 书里元数据的简介显示在面板顶部。\n\n修复：从面板跳转后键盘仍可翻页；超长章节里的高亮能正常显示。\n\nRequires macOS 15 or later. Leaf isn't notarized: open it once, then allow it in System Settings › Privacy & Security.\n"
   }
  ],
- "nib": [
-  {
-   "tag": "v0.20.0",
-   "date": "2026-12-25",
-   "url": "https://github.com/chengffei/nib/releases/tag/v0.20.0",
-   "body": "## 0.20.0: Comment on a document and send it all to Claude\n\n- Select a passage while reading, write what should change (`⇧⌘M`), and send every comment to Claude's input at once, with line numbers. Nothing is written to the file.\n- Footnotes and GitHub alerts (`> [!NOTE]`) are rendered, in print and export too.\n- Each row in the inbox shows the agent's last step, its reply or its error.\n- The sidebar's pin is now a show and hide button, the same as `⌃⌘S`.\n- A new branch icon, and the bars at the top line up with the window's buttons.\n\n---\n\n## 0.20.0：边读边批注，一次发给 Claude\n\n- 阅读时选中一段，写下要怎么改（`⇧⌘M`），读完把所有批注带着行号一次填进 Claude 的输入框。原文件里不会写入任何东西。\n- 脚注和 GitHub 提示块（`> [!NOTE]`）可以正常显示，打印和导出也支持。\n- 收件箱每行写出最后一步、最后一条回复或出错原因。\n- 侧边栏的图钉换成显示和隐藏按钮，和 `⌃⌘S` 作用一样。\n- 换了新的分支图标，顶部各栏和窗口按钮对齐。\n"
-  },
-  {
-   "tag": "v0.19.0",
-   "date": "2026-12-24",
-   "url": "https://github.com/chengffei/nib/releases/tag/v0.19.0",
-   "body": "## 0.19.0: See images in the terminal with a click, check for updates\n\n- Click an image path in Claude Code's output, or an `[Image #1]` you pasted, and it opens over the window. Esc or a click elsewhere puts it away.\n- Nib › Check for Updates… tells you when there is a new version and takes you to the download.\n- Fixed a crash that could happen when folding a folder in the sidebar with other folders open inside it.\n- The copy button on Claude Code's last answer uses far less memory in long sessions.\n\n---\n\n## 0.19.0：终端里点一下就能看图，可以检查更新\n\n- 点 Claude Code 输出里的图片路径，或者你贴进去的 `[Image #1]`，图片就浮在窗口上。按 Esc 或点别处收起。\n- 「Nib › 检查更新…」会告诉你有没有新版本，并带你去下载。\n- 修复侧栏里收起文件夹时可能出现的闪退（里面还有展开的子文件夹时）。\n- 会话很长时，Claude Code 回答末尾的复制按钮占用的内存少了很多。\n"
-  },
-  {
-   "tag": "v0.18.0",
-   "date": "2026-12-24",
-   "url": "https://github.com/chengffei/nib/releases/tag/v0.18.0",
-   "body": "## 0.18.0: Copy just the draft, follow the system's light and dark\n\n- Hover the copy button at the end of Claude Code's answer to copy one quote or code block alone, without the text around it. ⌥⌘C copies the last one.\n- The theme can follow macOS again, and now the whole window does: document, sidebar and terminal. Pick it in Settings › Appearance.\n- ⇧⌘[ and ⇧⌘] switch terminal tabs with a Chinese input method on.\n- ⌃⇥ and ⌃⇧⇥ switch document tabs too.\n\n---\n\n## 0.18.0：只复制草稿，主题跟随系统\n\n- 指针移到 Claude Code 回答末尾的复制按钮上，可以只复制其中一段引用或代码块，不带前后的说明。⌥⌘C 直接复制最后一段。\n- 主题可以跟随系统了，文档、侧栏和终端一起变。在「设置 › 外观」里选。\n- 开着中文输入法时，⇧⌘[ 和 ⇧⌘] 也能切换终端标签。\n- ⌃⇥ 和 ⌃⇧⇥ 也能切换文档标签。\n"
-  },
-  {
-   "tag": "v0.17.1",
-   "date": "2026-12-23",
-   "url": "https://github.com/chengffei/nib/releases/tag/v0.17.1",
-   "body": "## 0.17.1: Fixes for the terminal, tabs fill the bar\n\n- Going to a terminal from the inbox or the sessions list no longer brings up a blank window over your document.\n- Hiding a maximized terminal shows the document at once, without a blank flash.\n- A document opened while the terminal is maximized now shows, instead of staying hidden behind it.\n- Tabs fill the bar again.\n\n---\n\n## 0.17.1：修复终端问题，标签占满标签栏\n\n- 从收件箱或会话列表跳到终端时，不再弹出空白窗口盖住文档。\n- 收起最大化的终端时，文档直接显示，不再闪白。\n- 终端最大化时打开文档，文档会显示出来，不再藏在后面。\n- 标签重新占满标签栏。\n"
-  },
-  {
-   "tag": "v0.17.0",
-   "date": "2026-12-22",
-   "url": "https://github.com/chengffei/nib/releases/tag/v0.17.0",
-   "body": "## 0.17.0: No flicker on tab switches, the model in the usage card, a shorter inbox\n\n- **Switching tabs.** The sidebar and the tab bar no longer flash, and a switch takes 20–50 ms instead of 110–370. The same goes for documents opened from the terminal.\n- **Usage card.** Shows the current model; click it to have `/model` typed in the terminal. Context and each limit are bars now, with a mark for how much of the time has passed.\n- **One name per session.** Rename a tab or its row in the list, and the other follows.\n- **Inbox.** Open tabs are one group, and can be flagged to follow up and renamed right there. Below them, only the three most recent sessions.\n- Fixes: clicking a file in the sidebar no longer flashes blue; showing the sidebar again no longer blanks the commit list; open folders stay open when you open the first document in a window or close the last one.\n\n---\n\n## 0.17.0：切换不再闪动、用量卡片显示模型、收件箱更短\n\n- **切换标签。**侧栏和标签栏不再闪，切换从 110–370 毫秒降到 20–50 毫秒。从终端打开文档也一样。\n- **用量卡片。**显示当前模型，点一下在终端里填好 `/model`；上下文和各项限额改成进度条，并标出时间过了多少。\n- **一个会话一个名字。**改标签名或列表里的名字，另一处同步。\n- **收件箱。**打开的标签页归成一组，可以直接插旗待继续、改名；下面只留最近 3 个会话。\n- 修复：点侧栏文件不再闪蓝色；重新显示侧栏时提交列表不再空白；打开第一篇或关掉最后一篇文档时，展开的文件夹会保留。\n"
-  },
-  {
-   "tag": "v0.16.0",
-   "date": "2026-12-22",
-   "url": "https://github.com/chengffei/nib/releases/tag/v0.16.0",
-   "body": "## 0.16.0: One window per tab group, half the memory, follow-ups\n\n- **Half the memory.** A tab group is now one window, and its documents share one editor engine instead of one web process each. Seven documents and seven used terminal tabs: 476 MB → 243 MB. Switching tabs is faster (20–100 ms), and a closed document is freed.\n- **Follow up.** In the bell's popover, flag a session to come back to and write its next step. Flagged sessions sit in their own group, oldest first, and say when Claude Code is about to delete their record.\n- **Commits view.** Uncommitted changes on top, with a diff against the last commit; a button to see only the commits that touched the document you are reading.\n- **Cards, evened out.** The same 4 pt margin on every side and between cards, corners that follow the window's, and a clear accent edge on the card that has the keyboard. With the terminal maximized it fills the window, and you can drag it back down from its top edge.\n- **Easier to move.** Tabs no longer stretch across the bar: the empty part drags the window and a double-click zooms it, as a title bar does. The margin above the cards does too.\n- **Sidebar.** Files and Commits are two equal icons, switched with ⌃⌘1 and ⌃⌘2.\n- **Too many tabs.** When document or terminal tabs no longer fit, a menu lists them all, and the selected tab stays in view.\n- Fixes: quitting with several unsaved documents asks about each over its own tab; a renamed document's tab updates at once; long file names in the Commits view no longer squeeze out their status.\n\n---\n\n## 0.16.0：一组标签一个窗口、内存减半、待继续\n\n- **内存减半。**一组标签现在是一个窗口，里面的文档共用一个编辑内核，不再每篇一个网页进程。7 篇文档加 7 个用过的终端标签：476 MB 降到 243 MB。切换标签更快（20–100 毫秒），关掉的文档会被释放。\n- **待继续。**在铃铛弹窗里给会话插旗，顺手写下一步。插旗的会话单独成组，先标的在上，Claude Code 快要删掉会话记录时会提醒。\n- **提交视图。**最上面列出未提交的改动，可以和上次提交对比；一个按钮只看动过当前文档的提交。\n- **卡片更匀称。**四边外圈和卡片之间都是 4 pt，圆角跟着窗口走；有键盘焦点的卡片描一圈清楚的强调色。终端最大化时铺满窗口，从它的上沿可以拖回来。\n- **更好拖动。**标签不再撑满整条栏：空白处按住拖动窗口、双击缩放，和标题栏一样；卡片上方那条外圈也可以。\n- **侧栏。**文件和提交两个图标平级，⌃⌘1、⌃⌘2 切换。\n- **标签太多时。**文档或终端标签放不下，会出现一个列出全部标签的菜单，选中的标签始终在视野里。\n- 修复：有多篇未保存时退出，逐篇切到对应标签再问；改名后标签名立即更新；提交视图里的长文件名不再挤掉状态字母。\n"
-  }
- ],
  "clip": [
   {
    "tag": "v0.14.0",
