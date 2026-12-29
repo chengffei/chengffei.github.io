@@ -77,6 +77,12 @@
  ],
  "uptick": [
   {
+   "tag": "v0.10.2",
+   "date": "2026-12-29",
+   "url": "https://github.com/chengffei/uptick/releases/tag/v0.10.2",
+   "body": "**A security release.** Uptick now checks more before anything it downloaded is installed.\n\n- **Installer packages are verified.** A `.pkg` used to be handed to Installer with no check. It must now be signed, and by the same developer as the app you have. An unsigned package, or one from another developer, is refused.\n- **Signatures are checked more strictly.** The frameworks and helpers inside an app are verified along with the app, and the certificate must be issued by Apple to the same team as the installed copy.\n- **Uptick asks when it cannot verify the developer.** If the installed copy carries no developer ID (ad-hoc signed or unsigned), there is nothing to compare the download with. Uptick now says so and installs only if you choose Install Anyway. On the command line, `uptick install` needs `--allow-unverified` for these.\n\nFound in a code review; there is no known case of these being abused.\n\n---\n\n**安全更新**：下载的东西在装进去之前，Uptick 现在多查几项。\n\n- **安装器包会验签**。以前 `.pkg` 不做任何检查就交给系统安装器。现在必须有签名，并且和已装 app 是同一个开发者；没签名或开发者不同的包会被拒绝。\n- **签名检查更严**。app 里的框架和辅助程序一起验证，证书必须由 Apple 签发给与已装副本相同的团队。\n- **无法核实开发者时先问你**。已装的那份没有开发者 ID（ad-hoc 签名或未签名）时，下载包无从比对。Uptick 会说明情况，选「仍要安装」才装。命令行 `uptick install` 遇到这种更新要加 `--allow-unverified`。\n\n这些问题来自一次代码检查，目前没有发现被利用的情况。\n"
+  },
+  {
    "tag": "v0.10.1",
    "date": "2026-12-27",
    "url": "https://github.com/chengffei/uptick/releases/tag/v0.10.1",
@@ -105,15 +111,15 @@
    "date": "2026-12-23",
    "url": "https://github.com/chengffei/uptick/releases/tag/v0.8.1",
    "body": "**Fixes for Intel Macs**\n\n- Homebrew downloads now match your Mac's processor and macOS version. Before, Uptick could pick the Apple silicon build of apps such as LibreOffice on an Intel Mac.\n- If a downloaded app cannot run on an Intel Mac, Uptick stops before replacing the copy you have.\n- The one-line install no longer fails at random with \"unexpected signer\".\n\nThanks to @enginalper for the Intel fix and @MiserlyMo for the install report.\n\n---\n\n**Intel Mac 修复**\n\n- Homebrew 来源的下载会按处理器和 macOS 版本选包。之前在 Intel Mac 上，LibreOffice 等 app 可能下到 Apple 芯片版。\n- 下载的 app 不能在 Intel Mac 上运行时，会在替换旧版之前停下。\n- 一行安装命令不再偶发误报 \"unexpected signer\"。\n\n感谢 @enginalper 修复 Intel 问题，感谢 @MiserlyMo 反馈安装问题。\n"
-  },
-  {
-   "tag": "v0.8.0",
-   "date": "2026-12-19",
-   "url": "https://github.com/chengffei/uptick/releases/tag/v0.8.0",
-   "body": "**Ignore apps and versions**\n\n- Right-click an app and choose **Ignore**, and Uptick stops offering updates for it.\n- Or choose **Skip Version**: only that version is hidden, and the next one is offered again.\n- Ignored apps move to a collapsed **Ignored** group at the bottom. Right-click one there to stop ignoring it.\n- Ignored apps stay out of Update All, the Dock badge and `uptick --updates`.\n\n---\n\n**忽略 app 和版本**\n\n- 右键点 app 选「忽略」，Uptick 不再提示它的更新。\n- 也可以选「跳过版本」：只隐藏这一个版本，下一个版本出来时照常提示。\n- 被忽略的 app 归到列表底部的「已忽略」分组，默认收起；在那里右键可以取消忽略。\n- 被忽略的 app 不计入「全部更新」、Dock 角标和 `uptick --updates`。\n"
   }
  ],
  "winnow": [
+  {
+   "tag": "v0.5.1",
+   "date": "2026-12-29",
+   "url": "https://github.com/chengffei/winnow/releases/tag/v0.5.1",
+   "body": "**A safety release.** Winnow is more careful about what it removes.\n\n## Safer cleanup\n\n- **Scans by size and name now compare content.** Two files with the same name and size are not always copies, and these results could be deleted for good without ever being read. Before cleanup, Winnow now compares the first, middle and last megabyte of each marked file with a kept copy, and skips what does not match. This is a sample, not a full comparison, so the notice in the sheet stays.\n- **The same file under two paths is not a duplicate.** A hard link, or a file seen both under `/Users` and `/System/Volumes/Data/Users` when scanning the whole disk, was grouped with itself. Removing one path would have removed the only file. These are now skipped.\n- **Everything is checked again right before it is touched.** The sheet used to check once, when it opened. If it stayed open while files changed, or a long cleanup on a network drive was under way, the old result was still used. Each item and the kept copies of its group are now looked at again just before the item is moved or deleted.\n- **An empty folder is only removed while it is empty.** Deleting used to remove the folder with whatever had appeared in it since the scan. Now a folder that has gained a file is left alone. A symbolic link inside a folder counts as content.\n\n## Also\n\n- After the third cleanup that moved or removed something, Winnow asks once for a GitHub star. It never asks again.\n- `install.sh` no longer reports a false \"unexpected signer\".\n\nFound in a code review; there is no known case of data lost to these.\n\n## Install\n\n```sh\ncurl -fsSL https://raw.githubusercontent.com/chengffei/winnow/main/install.sh | bash\n```\n\nOr download a disk image below: `Winnow-0.5.1.dmg` (universal) or `Winnow-0.5.1-AppleSilicon.dmg` (Apple silicon only). macOS 26 or later.\n"
+  },
   {
    "tag": "v0.5.0",
    "date": "2026-12-21",
@@ -143,12 +149,6 @@
    "date": "2026-11-03",
    "url": "https://github.com/chengffei/winnow/releases/tag/v0.1.1",
    "body": "Adds the app icon: a duplicate page crumbling into grains while the front page stays.\n\nNo other changes since 0.1.0. Install with `curl -fsSL https://raw.githubusercontent.com/chengffei/winnow/main/install.sh | bash`, or download the dmg (Apple silicon, macOS 14 or later).\n"
-  },
-  {
-   "tag": "v0.1.0",
-   "date": "2026-11-02",
-   "url": "https://github.com/chengffei/winnow/releases/tag/v0.1.0",
-   "body": "First release. Duplicate files and empty folders, on local and network (SMB/NAS) drives. Interface in Simplified Chinese. macOS 14 or later, Apple silicon.\n\n- Pick locations, mark some as compare-only, compare by content or by size and name.\n- Staged scan progress with speed and time left; unreadable folders are listed.\n- Results sorted by space freed, keep or remove per copy, four auto-marking rules.\n- A final check re-reads every marked file before anything moves. Default action moves files to a staging folder on the same drive, undoable in one click.\n\nInstall: `curl -fsSL https://raw.githubusercontent.com/chengffei/winnow/main/install.sh | bash`, or download the dmg. The app is signed but not notarized; see the README for the first launch.\n\nBundles czkawka_cli 12.0.2 (MIT) unmodified. Not yet tested on a large real NAS scan; please report problems as issues.\n"
   }
  ],
  "rill": [
