@@ -1,6 +1,12 @@
 {
  "leaf": [
   {
+   "tag": "v0.5.6",
+   "date": "2026-12-30",
+   "url": "https://github.com/chengffei/leaf/releases/tag/v0.5.6",
+   "body": "**Books can no longer run scripts or reach the network**, and notes are saved as you type. Findings from a code review of the whole app.\n\n- **Scripts inside a book never run, and nothing in a book is loaded from the internet.** Until now a book made for the purpose could read and delete your notes on it, or tell its maker when you opened it. Links you click still open in your browser.\n- **Notes are saved while you type**, not only when you click elsewhere. Closing the window or quitting in the middle of a note keeps it.\n- **Two copies of the same book** open at once share their highlights and notes instead of overwriting each other's.\n- **Your place is kept** when a stored position no longer matches the book: it is replaced only once you turn a page.\n- Text files in UTF-8 with a few damaged bytes are no longer read as garbled text.\n- A PDF that cannot be read says so instead of showing an empty window.\n- A highlight deleted in the Notes panel disappears from the page at once.\n\nThere is no known case of a book abusing this. Updating is recommended.\n\n**Downloads:** `Leaf.dmg` runs on any Mac; `Leaf-AppleSilicon.dmg` is smaller and for Apple silicon only.\n\n---\n\n**书里的脚本不再执行，书也不再联网**，笔记边写边存。来自一次全面的代码检查。\n\n- **书里的脚本一律不执行，书的内容也不从网上加载**。以前，专门做过手脚的书可以读取、删除你在这本书里的笔记，或者让制作者知道你打开了它。你点的链接照常在浏览器里打开。\n- **笔记边写边存**，不用再点别处。写到一半关窗或退出也不会丢。\n- **同一本书的两份副本同时打开**，高亮和笔记会同步，不再互相覆盖。\n- **存的位置和书对不上时先保留**，等你翻页才更新。\n- 混了几个坏字节的 UTF-8 文本，不再整本乱码。\n- 读不了的 PDF 会说明，不再是一扇空窗口。\n- 在笔记面板删掉的高亮，会立刻从页面上消失。\n\n目前没有发现有书利用过这些问题。建议更新。\n\n**下载**：`Leaf.dmg` 适用于所有 Mac；`Leaf-AppleSilicon.dmg` 更小，只适用于 Apple 芯片。\n"
+  },
+  {
    "tag": "v0.5.5",
    "date": "2026-12-26",
    "url": "https://github.com/chengffei/leaf/releases/tag/v0.5.5",
@@ -29,15 +35,15 @@
    "date": "2026-11-23",
    "url": "https://github.com/chengffei/leaf/releases/tag/v0.5.1",
    "body": "## 0.5.1\n\n**Vertical writing.** Japanese books set for vertical text (縦書き) open vertically, with ruby, and the next page is on the left: arrow keys, click zones and trackpad swipes all follow the reading direction. Settings › Layout › Writing Direction can force vertical or horizontal for any book, and the page reopens at the same position.\n\n**Japanese and Korean fonts.** The built-in sans-serif, serif and Literata options now use Hiragino and Apple SD Gothic Neo for books in those languages, so kana and hangul no longer fall back to Chinese fonts.\n\n---\n\n**竖排。** 原书竖排的日文书打开就是竖排，带 ruby，左边是下一页：方向键、点击区、触控板都按阅读方向走。设置「版式 › 排版方向」可以把任何书强制竖排或横排，切换后在原位置重开。\n\n**日文、韩文字体。** 内置的黑体、宋体、Literata 对日文和韩文书改用 Hiragino 和 Apple SD Gothic Neo，假名和谚文不再掉到中文字体。\n\nRequires macOS 15 or later. Leaf isn't notarized: open it once, then allow it in System Settings › Privacy & Security.\n"
-  },
-  {
-   "tag": "v0.5.0",
-   "date": "2026-11-23",
-   "url": "https://github.com/chengffei/leaf/releases/tag/v0.5.0",
-   "body": "## 0.5.0\n\n**Highlights, notes and bookmarks.** Select text and pick one of four colors; add a note to any highlight. ⌘D bookmarks the page. The new Notes panel (⇧⌘N) lists everything by chapter, and clicking an entry takes you there. Everything is stored in Leaf's own folder, keyed by the book's content, never in the book file. Settings › General can delete it all.\n\n**Export.** Notes › Export as Markdown, or as Kindle's My Clippings format, which Readwise, the Obsidian Kindle plugins and Clippings.io read directly.\n\n**Look up in one step.** Select a word and press ⌃⌘D, or use the bar that appears above the selection. Uses the macOS dictionary, offline.\n\n**About the book.** The description from the book's metadata now shows at the top of the panel.\n\nFixes: the keyboard keeps working after jumping from the panel; highlights in very long chapters draw correctly.\n\n---\n\n**高亮、笔记、书签。** 选中文字，选一种颜色就是高亮，可以附笔记。⌘D 给当前页加书签。新的「标注」面板（⇧⌘N）按章节列出全部，点一条就跳过去。这些都存在 Leaf 自己的目录里，按书的内容识别，不碰书文件。设置「通用」里可以一键全删。\n\n**导出。** 菜单「标注」可以导出 Markdown，或 Kindle 的 My Clippings 格式，Readwise、Obsidian 的 Kindle 插件和 Clippings.io 直接能读。\n\n**一步查词。** 选中词按 ⌃⌘D，或点选区上方小条里的「查询」，用系统词典，离线。\n\n**关于本书。** 书里元数据的简介显示在面板顶部。\n\n修复：从面板跳转后键盘仍可翻页；超长章节里的高亮能正常显示。\n\nRequires macOS 15 or later. Leaf isn't notarized: open it once, then allow it in System Settings › Privacy & Security.\n"
   }
  ],
  "clip": [
+  {
+   "tag": "v0.14.2",
+   "date": "2026-12-30",
+   "url": "https://github.com/chengffei/clip/releases/tag/v0.14.2",
+   "body": "**Safer for AI clients, lighter on memory.** Findings from a code review of the whole app.\n\n- **You can see when an AI client captures the screen.** The menu bar icon turns into a camera for a second, and every MCP request is logged with the program behind it. Turning MCP off now also stops requests in progress. A capture you take yourself while an AI request is waiting is never handed to the AI. Your MCP setup needs no change.\n- **Long GIFs use far less memory** while they are saved: in a test with 150 frames, 0.7 GB instead of 2.5 GB. Long GIFs can come out larger than before.\n- **Long scrolling captures** need about half the extra memory when they are stitched.\n- **Quitting waits for an image that is still being saved.**\n- **Only one copy of Clip runs at a time.** Opening a second copy brings up the settings of the one already running.\n- A recording that another copy of Clip is still writing is no longer taken for a leftover. Fixed a crash with no display connected.\n\n---\n\n**AI 截屏看得见，内存占用更低**。来自一次全面的代码检查。\n\n- **AI 截屏时看得到**：菜单栏图标会变成相机 1 秒，每次 MCP 请求都记日志，写明是哪个程序发起的。关掉 MCP 开关后，进行中的请求也会停。AI 等待期间你自己截的图，不会交给 AI。MCP 配置不用改。\n- **保存长 GIF 省很多内存**：150 帧的测试里，从 2.5 GB 降到 0.7 GB。长 GIF 的文件可能比以前大。\n- **长截图拼接时**，额外占用的内存减少约一半。\n- **图片还没存完时退出**，Clip 会等它存完。\n- **同时只运行一份 Clip**：再打开另一份时，会调出已在运行那份的设置窗口。\n- 另一份 Clip 正在录的文件，不再被当成遗留录像。修复没有连接显示器时的一处崩溃。\n"
+  },
   {
    "tag": "v0.14.1",
    "date": "2026-12-27",
@@ -67,15 +73,15 @@
    "date": "2026-12-06",
    "url": "https://github.com/chengffei/clip/releases/tag/v0.12.1",
    "body": "## What's new\n\n- **Toolbar settings name every tool.** Each tile now shows the tool's name under its icon, with its shortcut in the corner. Before, the label under the icon was the shortcut, and tools without one showed \"N/A\".\n- The confirm button's double-tap shortcut shows as ⌘⌘ instead of a cut-off phrase.\n\n## 更新内容\n\n- **工具栏设置写出工具名**：每个格子图标下写工具名，快捷键挪到右上角。之前图标下面是快捷键，没绑快捷键的工具显示 N/A。\n- 确认键的双击快捷键显示为 ⌘⌘，不再被截断。\n"
-  },
-  {
-   "tag": "v0.12.0",
-   "date": "2026-11-29",
-   "url": "https://github.com/chengffei/clip/releases/tag/v0.12.0",
-   "body": "## What's new\n\n- **Long screenshots for your AI.** Ask Claude Code (or any MCP client) to read a page, chat or document longer than your screen: Clip asks you to open it and double-tap ⌘, you frame it and scroll, and the long screenshot goes straight to your AI. Tall images now arrive as readable pieces instead of one shrunken strip.\n- **No more frozen screen.** When your AI asks for a screenshot, Clip now shows a hint and waits: go to the right page first, then double-tap ⌘ to frame it.\n- **Your AI knows what is covered.** Window lists say how much of each window is visible, and screen or region captures say which windows are actually in the picture.\n- **Reads long text in full.** Reading a window's interface can now return long text areas in full, names the title-bar buttons and skips invisible elements.\n- **Steadier sequences.** Short capture sequences keep the interval you asked for.\n- Clip asks once, after your 30th screenshot, whether you would star it on GitHub. It never asks again.\n\n## 更新内容\n\n- **AI 可以请你截长图**：让 Claude Code 等 MCP 客户端读一整页网页、聊天记录或文档时，Clip 会请你先切到那一页、按两下 ⌘，框好区域往下滚，长图直接交给 AI。很长的图会切成几段返回，不再缩成看不清的细条。\n- **不再冻屏**：AI 请你截图时，Clip 先在屏幕顶部提示并等你，切到对的页面后按两下 ⌘ 再框选。\n- **AI 知道窗口被挡住了**：窗口列表会给出每个窗口露出的比例，截屏幕或区域时会说明画面里实际是哪几个窗口。\n- **能读完整长文本**：读取窗口界面时可以返回完整的长文本，标题栏按钮有了名字，看不见的元素不再列出。\n- **连拍间隔更准**：连续截图按你要的间隔进行。\n- 截满 30 张后，Clip 会问一次要不要在 GitHub 点个 Star，之后不再出现。\n"
   }
  ],
  "uptick": [
+  {
+   "tag": "v0.10.3",
+   "date": "2026-12-30",
+   "url": "https://github.com/chengffei/uptick/releases/tag/v0.10.3",
+   "body": "**A second round of safety work.** The rest of the findings from the same code review as 0.10.2.\n\n- **Uptick asks when notarization is lost.** If Apple notarized the version you have but not the download, Uptick says so and installs only if you choose to. Apps that never were notarized are not asked about.\n- **Downloads are compared with their published checksum** when Homebrew gives one that can be relied on, and for Uptick's own updates. Only https addresses are used.\n- **Generated recipes come last.** Recipes made automatically from GitHub releases used to come before the update feed an app declares itself. Now they are tried after it, and skipped when your copy is signed by another developer.\n- **Replacing an app is safer.** The new version is copied beside the old one and swapped in, so an interrupted copy never leaves half an app. If the old version cannot be put back, Uptick says it is in the Trash.\n- An app Uptick quit for an update is reopened if the update fails. Quitting Uptick during an install waits for it to finish.\n- Fixed crashes with an empty Homebrew version and with a download cancelled at the wrong moment.\n\n---\n\n**第二轮安全改进**，处理完 0.10.2 那次代码检查剩下的问题。\n\n- **失去公证时先问你**。已装的版本经过 Apple 公证、下载包却没有时，Uptick 会说明情况，你选了才装。从没公证过的 app 不会问。\n- **下载包会核对公布的校验值**：Homebrew 给了可靠校验值的，以及 Uptick 自己的更新。下载地址只用 https。\n- **自动生成的配方排到最后**。由 GitHub 发布自动生成的配方，以前排在 app 自带的更新源前面。现在排在后面，已装那份由别的开发者签名时直接跳过。\n- **替换 app 更稳**。新版先拷到旧版旁边再换上，中断也不会留下半个 app。旧版放不回去时，会告诉你它在废纸篓。\n- 更新失败时，会重新打开刚才退出的 app。安装途中退出 Uptick，会等装完。\n- 修复两处崩溃：Homebrew 版本号为空，以及在特定时刻取消下载。\n"
+  },
   {
    "tag": "v0.10.2",
    "date": "2026-12-29",
@@ -105,15 +111,15 @@
    "date": "2026-12-23",
    "url": "https://github.com/chengffei/uptick/releases/tag/v0.9.0",
    "body": "**New**\n\n- **Background checks**, off by default. Turn them on in Settings, daily or weekly. Uptick checks without opening a window, sends one notification if there is something new, and quits.\n- **Check for Updates…** in the Uptick menu checks for a new version of Uptick itself and always tells you the result.\n\n**Better**\n\n- A calmer list. Up to Date, Updates Itself, Not Found and Ignored are now four plain rows below the updates, and their notes show only when you open them.\n- Fewer apps in Needs a Look. If an app's past downloads always matched the version its source announced, Uptick no longer asks again each time the major version changes.\n\n---\n\n**新增**\n\n- **后台检查**，默认关闭。在设置里可选每天或每周。检查时不打开窗口，有新的更新就发一条通知，然后退出。\n- Uptick 菜单里的**检查更新…**：检查 Uptick 自己有没有新版，每次都会告诉你结果。\n\n**改进**\n\n- 列表更清爽：「已是最新」「自行更新」「查不到」「已忽略」改成更新列表下方的四行，说明在展开后才显示。\n- 「需确认」里的 app 更少：某个 app 以往下载的版本都和更新源写的一致，以后跨大版本就不再反复要求核实。\n"
-  },
-  {
-   "tag": "v0.8.1",
-   "date": "2026-12-23",
-   "url": "https://github.com/chengffei/uptick/releases/tag/v0.8.1",
-   "body": "**Fixes for Intel Macs**\n\n- Homebrew downloads now match your Mac's processor and macOS version. Before, Uptick could pick the Apple silicon build of apps such as LibreOffice on an Intel Mac.\n- If a downloaded app cannot run on an Intel Mac, Uptick stops before replacing the copy you have.\n- The one-line install no longer fails at random with \"unexpected signer\".\n\nThanks to @enginalper for the Intel fix and @MiserlyMo for the install report.\n\n---\n\n**Intel Mac 修复**\n\n- Homebrew 来源的下载会按处理器和 macOS 版本选包。之前在 Intel Mac 上，LibreOffice 等 app 可能下到 Apple 芯片版。\n- 下载的 app 不能在 Intel Mac 上运行时，会在替换旧版之前停下。\n- 一行安装命令不再偶发误报 \"unexpected signer\"。\n\n感谢 @enginalper 修复 Intel 问题，感谢 @MiserlyMo 反馈安装问题。\n"
   }
  ],
  "winnow": [
+  {
+   "tag": "v0.5.2",
+   "date": "2026-12-30",
+   "url": "https://github.com/chengffei/winnow/releases/tag/v0.5.2",
+   "body": "**Undo you can rely on**, and the rest of the findings from the same code review as 0.5.1.\n\n## Undo\n\n- Every move is noted before it is made. If Winnow or the Mac stops halfway through a cleanup, a rename or unwrapping folders, what was moved can still be put back.\n- Undo keeps what it could not put back, so you can try again. A run in which nothing moved no longer replaces the record of the one before.\n\n## Scans\n\n- A folder whose listing breaks off halfway, as on a drive that goes away, is reported as unreadable instead of being shown as complete.\n- Scans by size and name leave out other disks mounted below a location. Add a disk as a location to scan it.\n- Deleting for good after a scan by content first compares the files in full when \"remember fingerprints\" is on. This takes longer for large files, so a running cleanup can now be stopped.\n\n## Also\n\n- Renaming no longer blocks the window, and changing the limit while folders are being looked for no longer mixes old and new results.\n- History opens faster and uses less memory. Older scans are summarized once in the background.\n\n## Install\n\n```sh\ncurl -fsSL https://raw.githubusercontent.com/chengffei/winnow/main/install.sh | bash\n```\n\nOr download a disk image below: `Winnow-0.5.2.dmg` (universal) or `Winnow-0.5.2-AppleSilicon.dmg` (Apple silicon only). macOS 26 or later.\n\n---\n\n**撤销更可靠**，并处理完 0.5.1 那次代码检查剩下的问题。\n\n- **中途停下也能撤销**。每移动一个文件前先记一笔，清理、改名或拆套娃文件夹做到一半时 Winnow 退出或断电，已移动的仍能放回。\n- **撤销失败的项会留着**，可以再试。什么都没移动的一次操作，不再冲掉上一次的撤销记录。\n- **读到一半出错的文件夹**会标为读不了，不再当成完整结果。\n- **按大小和名称扫描时，跳过位置之下挂载的其他磁盘**。要扫哪个磁盘，就把它加为位置。\n- **永久删除按内容扫描的结果前，会先全文比对**（开着「记住指纹」时）。大文件会慢一些，所以清理途中可以停止。\n- 改名不再卡住窗口；历史页打开更快、更省内存，旧记录会在后台整理一次。\n"
+  },
   {
    "tag": "v0.5.1",
    "date": "2026-12-29",
@@ -143,15 +149,15 @@
    "date": "2026-11-03",
    "url": "https://github.com/chengffei/winnow/releases/tag/v0.2.0",
    "body": "## Languages\n\nWinnow now speaks 8 languages: English, 简体中文, 繁體中文, 日本語, 한국어, Français, Deutsch, Español.\n\nIt follows your system language by default. To choose another, open **Winnow › Settings › General** (⌘,) and restart Winnow. Dates, durations, sizes and lists are formatted for your region. Corrections from native speakers are welcome: see [Translations](https://github.com/chengffei/winnow#translations).\n\n## New\n\n- **Settings window** (⌘,)\n  - Language: follow the system or pick one of the eight.\n  - Processor use: all cores, half, or one, so long scans leave the Mac responsive.\n  - Hash cache: remember fingerprints of unchanged files between scans; clear it if results look out of date.\n  - Always skip: names (`node_modules`) or patterns (`*.tmp`) skipped in every scan.\n- **Scan conditions** under *More Conditions*: minimum file size, file types (photos, videos, music, documents, archives), and subfolders to exclude per location.\n\n## Changed\n\n- The staging folder is now named `_Winnow-Staging-<date>`. Folders made by 0.1 (`_待清理_<date>`) are still recognized and can be restored.\n\n## Install\n\n```sh\ncurl -fsSL https://raw.githubusercontent.com/chengffei/winnow/main/install.sh | bash\n```\n\nOr download `Winnow-0.2.0.dmg` below. Apple silicon, macOS 14 or later.\n"
-  },
-  {
-   "tag": "v0.1.1",
-   "date": "2026-11-03",
-   "url": "https://github.com/chengffei/winnow/releases/tag/v0.1.1",
-   "body": "Adds the app icon: a duplicate page crumbling into grains while the front page stays.\n\nNo other changes since 0.1.0. Install with `curl -fsSL https://raw.githubusercontent.com/chengffei/winnow/main/install.sh | bash`, or download the dmg (Apple silicon, macOS 14 or later).\n"
   }
  ],
  "rill": [
+  {
+   "tag": "v0.10.1",
+   "date": "2026-12-30",
+   "url": "https://github.com/chengffei/rill/releases/tag/v0.10.1",
+   "body": "**Lighter in the background, and more careful when ending a process.**\n\n- **Closing the main window frees its memory.** It used to stay in memory, hidden, and could take up about half of what Rill uses. The window opens again at the same place and page.\n- **Rill slows down when nobody is looking.** With the display off or the screen locked it takes a reading every ten seconds. History keeps the same detail.\n- **Quit and End check again** that the process is still the one you picked before acting on it.\n- An open menu or alert no longer leaves a gap in the history.\n- Icons of apps that are gone are dropped from memory. Macs without a battery are asked about one less often.\n\n---\n\n**后台更省，结束进程更谨慎。**\n\n- **关掉主窗口就释放内存**。以前它只是隐藏着，约占 Rill 内存的一半。再打开时，位置和页面不变。\n- **没人看的时候慢下来**：熄屏或锁屏后，每 10 秒读一次数，历史记录的精度不变。\n- **退出应用、结束进程前会再核对一次**，确认还是你选的那个进程。\n- 菜单或提示框开着时，历史记录不再缺一段。\n- 已经不在的应用，图标会从内存里清掉；没有电池的 Mac 上，不再频繁查询电池。\n"
+  },
   {
    "tag": "v0.10.0",
    "date": "2026-12-23",
@@ -184,6 +190,12 @@
   }
  ],
  "shanhai": [
+  {
+   "tag": "v0.1.1",
+   "date": "2026-12-30",
+   "url": "https://github.com/chengffei/shanhai/releases/tag/v0.1.1",
+   "body": "**Clicks land where you see them.** Twelve fixes; the app itself is in Chinese.\n\n- **Clicks and labels follow the terrain.** With relief shown at an angle, a click on a plateau could land two hundred kilometres away.\n- **Cleaner poles and mountains.** The spike at the North Pole is gone, and borders in the Himalayas are no longer broken up.\n- Searching for a city selects its province. The monsoon uses less power in the background. There is one window only, and Close is in the Window menu.\n\nRequires macOS 26 and Apple silicon.\n\n---\n\n**点到哪就是哪**，这一版修好了 12 处问题。\n\n- **点选和标签跟着地形走**：地形风格倾斜着看时，以前点高原会偏出两百公里，现在按看到的山面来算。\n- **两极和山区更干净**：北极的尖刺没有了，喜马拉雅一带断断续续的国界线接上了。\n- **搜索城市，直接选中它所在的省**。跨日期变更线的地区，搜索后也能停在合适的高度。\n- **季风更省电**：应用在后台时降低帧率，窗口被挡住就不画。关窗再打开，季风照常播放。\n- **只有一个窗口**：以前按 ⌘N 会开出第二个窗口，把第一个冻住。「关闭」挪到了「窗口」菜单。\n- 底图加载失败会提示，切换风格时会再试一次。\n\n## 安装\n\n需要 macOS 26 和 Apple 芯片。\n\n```sh\ncurl -fsSL https://raw.githubusercontent.com/chengffei/shanhai/main/install.sh | bash\n```\n\n也可以下载下面的 dmg。App 用开发者证书签名，没有经过 Apple 公证，dmg 版第一次打开要到「系统设置 › 隐私与安全性」里点「仍要打开」。\n"
+  },
   {
    "tag": "v0.1.0",
    "date": "2026-11-08",
