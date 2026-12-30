@@ -1,6 +1,12 @@
 {
  "leaf": [
   {
+   "tag": "v0.5.7",
+   "date": "2026-12-30",
+   "url": "https://github.com/chengffei/leaf/releases/tag/v0.5.7",
+   "body": "**Reading aloud goes on after a pause between chapters**, and damaged Chinese text files stay readable.\n\n- Pausing just as Leaf moved to the next chapter left it silent when you resumed. It now goes on from the new chapter.\n- One damaged byte in a GBK or Big5 text file used to turn tens of thousands of characters into question marks. Now only a few characters on that line are lost.\n- A layout preset of your own can have the same name as a built-in one, and both can be chosen.\n\nIf you are coming from 0.5.5 or earlier, 0.5.6 also stopped books from running scripts and reaching the network, and saves notes as you type.\n\n**Downloads:** `Leaf.dmg` runs on any Mac; `Leaf-AppleSilicon.dmg` is smaller and for Apple silicon only.\n\n---\n\n**朗读在章节之间暂停后能接着念**，有坏字节的中文文本也能正常读。\n\n- 正要进入下一章时按暂停，再继续会没有声音。现在会从新的一章接着念。\n- GBK 或 Big5 文本里有一个坏字节，以前会让几万个字变成问号。现在只丢那一行里的几个字。\n- 自己存的排版预设可以和内置的同名，两个都能选中。\n\n从 0.5.5 或更早的版本升级的话，0.5.6 还让书里的脚本不再执行、书不再联网，笔记也改成边写边存。\n\n**下载**：`Leaf.dmg` 适用于所有 Mac；`Leaf-AppleSilicon.dmg` 更小，只适用于 Apple 芯片。\n"
+  },
+  {
    "tag": "v0.5.6",
    "date": "2026-12-30",
    "url": "https://github.com/chengffei/leaf/releases/tag/v0.5.6",
@@ -29,12 +35,6 @@
    "date": "2026-12-08",
    "url": "https://github.com/chengffei/leaf/releases/tag/v0.5.2",
    "body": "## 0.5.2\n\n**Window dragging on macOS 15.** The reader window can be dragged by its title bar again. The page now starts below the toolbar, and the title bar takes the colour of the reading theme, so the window still reads as one surface. Thanks to @lukatao for the report and the fix (#1, #2).\n\n---\n\n**macOS 15 上可以拖动窗口了。** 阅读窗口又能按住标题栏拖动。正文改为从工具栏下方开始，标题栏跟随阅读主题的底色，窗口看起来仍是一整块。感谢 @lukatao 报告并修复（#1、#2）。\n\nRequires macOS 15 or later. Leaf isn't notarized: open it once, then allow it in System Settings › Privacy & Security.\n"
-  },
-  {
-   "tag": "v0.5.1",
-   "date": "2026-11-23",
-   "url": "https://github.com/chengffei/leaf/releases/tag/v0.5.1",
-   "body": "## 0.5.1\n\n**Vertical writing.** Japanese books set for vertical text (縦書き) open vertically, with ruby, and the next page is on the left: arrow keys, click zones and trackpad swipes all follow the reading direction. Settings › Layout › Writing Direction can force vertical or horizontal for any book, and the page reopens at the same position.\n\n**Japanese and Korean fonts.** The built-in sans-serif, serif and Literata options now use Hiragino and Apple SD Gothic Neo for books in those languages, so kana and hangul no longer fall back to Chinese fonts.\n\n---\n\n**竖排。** 原书竖排的日文书打开就是竖排，带 ruby，左边是下一页：方向键、点击区、触控板都按阅读方向走。设置「版式 › 排版方向」可以把任何书强制竖排或横排，切换后在原位置重开。\n\n**日文、韩文字体。** 内置的黑体、宋体、Literata 对日文和韩文书改用 Hiragino 和 Apple SD Gothic Neo，假名和谚文不再掉到中文字体。\n\nRequires macOS 15 or later. Leaf isn't notarized: open it once, then allow it in System Settings › Privacy & Security.\n"
   }
  ],
  "clip": [
